@@ -293,7 +293,7 @@ def phrase_score(accept, reject, response):
     return 100 if any(has(a) for a in accept) and not any(has(b) for b in reject or []) else 0
 
 
-EMPATHY = re.compile(r"\b(i'?m (so |really |truly |very )?sorry|that sounds|it sounds like|i can (only )?imagine|i hear you|that must (be|have been)|"
+EMPATHY = re.compile(r"\b((i'?m|i am) (so |really |truly |very |deeply )?sorry|sorry (for your loss|to hear|you'?re going through)|that sounds|it sounds like|i can (only )?imagine|i hear you|that must (be|have been)|"
                      r"it'?s (completely |totally |perfectly )?(understandable|okay|ok|normal|natural|valid)|you'?re not alone|"
                      r"your feelings|you feel|feeling (this|that) way|so hard|so painful|heartbreaking|i understand|be gentle with yourself|"
                      r"give yourself|take care of yourself|you deserve|it'?s not your fault|grief|grieving)\b", re.I)
