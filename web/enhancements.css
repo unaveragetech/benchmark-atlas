@@ -36,3 +36,9 @@
 .board-table td{position:relative}
 .board-table .bar{position:absolute;left:0;bottom:0;height:3px;width:var(--w);background:#61bb78}
 .board-table tr.partial-row{opacity:.6}
+
+/* chained reasoning steps */
+.chain{grid-column:1/-1;display:grid;gap:4px;margin:6px 0}
+.chain-step{display:grid;grid-template-columns:70px 1fr;gap:2px 10px;padding:6px 8px;border-radius:6px;background:rgba(0,0,0,.03)}
+.chain-step small{grid-column:2;color:#4a4a42}
+.chain-step.ok b{color:#2e7d4f}.chain-step.bad b{color:#b23b3b}

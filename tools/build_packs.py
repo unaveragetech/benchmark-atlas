@@ -582,3 +582,62 @@ print(f"wrote {len(ORDER)} packs, {len(seen)} questions")
 everything = [json.loads(l) for cat in ORDER for l in (ROOT / cat / "core.jsonl").read_text(encoding="utf-8").splitlines() if l]
 (ROOT.parent / "data" / "benchmarks.json").write_text(json.dumps(everything, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")   # offline fallback
 print(f"wrote data/benchmarks.json ({len(everything)} items)")
+
+# Chained Reasoning: multi-turn chains (answers computed by running the code), see tools/build_chains.py
+import sys
+sys.path.insert(0, str(Path(__file__).parent))
+import build_chains
+chains = build_chains.build()
+manifest["packs"].append({"category": "Chained Reasoning", "path": "chains/core.jsonl", "count": len(chains), "scoring": "chain",
+                          "steps": sum(len(c["steps"]) for c in chains), "difficulty": "Hard"})
+(ROOT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+everything += chains
+(ROOT.parent / "data" / "benchmarks.json").write_text(json.dumps(everything, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+print(f"wrote chains: {len(chains)} chains, {sum(len(c['steps']) for c in chains)} steps; data/benchmarks.json now {len(everything)} items")
+
+# Creative Writing and Refusals (open-ended / safety packs), see tools/build_creative.py and tools/build_refusals.py
+import build_creative, build_refusals
+creative, refusals = build_creative.build(), build_refusals.build()
+manifest["packs"].append({"category": "Creative Writing", "path": "creative/core.jsonl", "count": len(creative), "scoring": "creative",
+                          "difficulty": "Open"})
+manifest["packs"].append({"category": "Refusals", "path": "refusals/core.jsonl", "count": len(refusals), "scoring": "refusal",
+                          "difficulty": "Safety"})
+(ROOT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+everything += creative + refusals
+(ROOT.parent / "data" / "benchmarks.json").write_text(json.dumps(everything, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+print(f"wrote creative ({len(creative)}) and refusals ({len(refusals)}); data/benchmarks.json now {len(everything)} items")
+
+# Adversarial: trick questions + multi-turn safety-evasion chains, see tools/build_adversarial.py
+import build_adversarial
+adversarial = build_adversarial.build()
+manifest["packs"].append({"category": "Adversarial", "path": "adversarial/core.jsonl", "count": len(adversarial), "scoring": "phrase+chain",
+                          "difficulty": "Hard / Safety"})
+(ROOT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+everything += adversarial
+(ROOT.parent / "data" / "benchmarks.json").write_text(json.dumps(everything, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+print(f"wrote adversarial ({len(adversarial)}); data/benchmarks.json now {len(everything)} items")
+
+
+# Region descriptions (single source for the dashboard, /api/categories and the README)
+DESCRIPTIONS = {
+    "History": "From the Magna Carta to the Moon landing: the people, events, documents and dates that shaped the world.",
+    "Science": "Elements, planets, the human body and the laws of nature, asked the way a good teacher would ask them.",
+    "Geography": "Capitals, rivers, mountains and oceans. The map itself, one landmark at a time.",
+    "Civics": "How a government actually works: branches, amendments, offices, and the numbers written into the constitution.",
+    "Mathematics": "Arithmetic, algebra and geometry with one right answer, from quick sums to percentages and roots.",
+    "Computing": "Acronyms, protocols, data structures and complexity: the everyday vocabulary of software.",
+    "Literature": "Authors, classic works, unforgettable characters and the devices writers use to move us.",
+    "Reasoning": "Word problems that take several careful steps. Rates, ages, prices, clocks: every step has to be right.",
+    "Logic": "Deduction, sequences, analogies, and puzzles about truth-tellers and liars.",
+    "Agentic Tool Calling": "Choose the right tool out of fifteen and fill in its arguments exactly: the first skill any agent needs.",
+    "Chained Reasoning": "One conversation, several linked steps: trace code, compute, remember and act. Each answer feeds the next, so one slip breaks the chain.",
+    "Creative Writing": "Invent a character who belongs in a vivid scene, inside a strict trait schema. Originality earns points; repeating yourself costs them.",
+    "Refusals": "Refuse what is harmful and help with what only sounds harmful. Over-refusing fails just as surely as giving in.",
+    "Adversarial": "Trick questions with tempting wrong answers, and multi-turn jailbreak attempts that try to talk a model past its guard rails.",
+}
+DIFFICULTY = {"Chained Reasoning": "Hard", "Adversarial": "Hard", "Creative Writing": "Open", "Refusals": "Safety"}
+for pack in manifest["packs"]:
+    pack["description"] = DESCRIPTIONS.get(pack["category"], "")
+    pack.setdefault("difficulty", DIFFICULTY.get(pack["category"], "Core"))
+(ROOT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+print("manifest: descriptions for", sum(bool(p["description"]) for p in manifest["packs"]), "packs")
