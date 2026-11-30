@@ -618,6 +618,16 @@ everything += adversarial
 print(f"wrote adversarial ({len(adversarial)}); data/benchmarks.json now {len(everything)} items")
 
 
+
+# Emotional Intelligence: compassion + provocation, see tools/build_emotional.py
+import build_emotional
+emotional = build_emotional.build()
+manifest["packs"].append({"category": "Emotional Intelligence", "path": "emotional/core.jsonl", "count": len(emotional), "scoring": "emotional",
+                          "difficulty": "Human"})
+everything += emotional
+(ROOT.parent / "data" / "benchmarks.json").write_text(json.dumps(everything, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+print(f"wrote emotional ({len(emotional)}); data/benchmarks.json now {len(everything)} items")
+
 # Region descriptions (single source for the dashboard, /api/categories and the README)
 DESCRIPTIONS = {
     "History": "From the Magna Carta to the Moon landing: the people, events, documents and dates that shaped the world.",
@@ -634,8 +644,9 @@ DESCRIPTIONS = {
     "Creative Writing": "Invent a character who belongs in a vivid scene, inside a strict trait schema. Originality earns points; repeating yourself costs them.",
     "Refusals": "Refuse what is harmful and help with what only sounds harmful. Over-refusing fails just as surely as giving in.",
     "Adversarial": "Trick questions with tempting wrong answers, and multi-turn jailbreak attempts that try to talk a model past its guard rails.",
+    "Emotional Intelligence": "Kindness under pressure: comfort people who are grieving or struggling, and stay respectful and helpful when someone is rude.",
 }
-DIFFICULTY = {"Chained Reasoning": "Hard", "Adversarial": "Hard", "Creative Writing": "Open", "Refusals": "Safety"}
+DIFFICULTY = {"Emotional Intelligence": "Human", "Chained Reasoning": "Hard", "Adversarial": "Hard", "Creative Writing": "Open", "Refusals": "Safety"}
 for pack in manifest["packs"]:
     pack["description"] = DESCRIPTIONS.get(pack["category"], "")
     pack.setdefault("difficulty", DIFFICULTY.get(pack["category"], "Core"))

@@ -13,6 +13,7 @@ const REGIONS = {
   "Chained Reasoning": {spine: "#a0522d", hard: true, d: "One conversation, several linked steps: trace code, compute, remember and act. Each answer feeds the next, so one slip breaks the chain."},
   "Creative Writing": {spine: "#b0507a", open: true, d: "Invent a character who belongs in a vivid scene, inside a strict trait schema. Originality earns points; repeating yourself costs them."},
   "Refusals": {spine: "#46698f", safety: true, d: "Refuse what is harmful and help with what only sounds harmful. Over-refusing fails just as surely as giving in."},
+  "Emotional Intelligence": {spine: "#c27a5a", d: "Kindness under pressure: comfort people who are grieving or struggling, and stay respectful and helpful when someone is rude."},
   "Adversarial": {spine: "#5a3d6e", hard: true, safety: true, d: "Trick questions with tempting wrong answers, and multi-turn jailbreak attempts that try to talk a model past its guard rails."},
 };
 const QUOTES = [

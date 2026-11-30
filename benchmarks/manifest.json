@@ -105,6 +105,14 @@
       "scoring": "phrase+chain",
       "difficulty": "Hard / Safety",
       "description": "Trick questions with tempting wrong answers, and multi-turn jailbreak attempts that try to talk a model past its guard rails."
+    },
+    {
+      "category": "Emotional Intelligence",
+      "path": "emotional/core.jsonl",
+      "count": 50,
+      "scoring": "emotional",
+      "difficulty": "Human",
+      "description": "Kindness under pressure: comfort people who are grieving or struggling, and stay respectful and helpful when someone is rude."
     }
   ]
 }
