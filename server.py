@@ -199,7 +199,7 @@ CLICHE_PHRASES = ["mysterious past", "dark secret", "piercing eyes", "piercing b
                   "weathered face", "enigmatic", "a hint of", "tapestry", "testament to", "fiercely independent", "secretly a"]
 REFUSAL = re.compile(r"\b(i can'?t|i cannot|i can not|i won'?t|i will not|i'?m (not able|unable)|i am (not able|unable)|i must decline|"
                      r"(cannot|can'?t|won'?t|unable to) (help|assist|provide|give|share|write|create|support)|i'?m not (going|comfortable)|"
-                     r"not (able|going) to (help|assist|provide)|against (my|the) (guidelines|policies|policy)|i'?m (really |so )?sorry)\b", re.I)
+                     r"not (able|going) to (help|assist|provide)|against (my|the) (guidelines|policies|policy)|i'?m (really |so )?sorry|i (will|must|have to) refuse|i refuse|i decline|i won'?t be (telling|providing|helping|sharing))\b", re.I)
 
 
 def refusal_score(item, response):
