@@ -114,8 +114,9 @@ def t_bugfix(rng, i):
         step(f"{ctx}\n\nStep 1: What does average({vals}) return as written?", num(buggy)),
         step("Step 2: The function divides by the wrong count. What should it return for the same list once fixed?", num(fixed)),
         step("Step 3: What is the difference between the buggy result and the fixed result?", num(diff)),
-        step(f"Step 4: Create a calendar event titled with the word Fix followed by the difference from step 3, on {date} at {time}.",
-             f'create_event(title="Fix {num(diff)}", date="{date}", time="{time}")', "tool"),
+        step(f"Step 4: Create a calendar event titled \"Fix N\", where N is the difference from step 3, on {date} at {time}.",
+             [f'create_event(title="Fix {num(diff)}", date="{date}", time="{time}")',
+              f'create_event(title="Fix{num(diff)}", date="{date}", time="{time}")'], "tool"),
     ])
 
 

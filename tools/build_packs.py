@@ -594,3 +594,15 @@ manifest["packs"].append({"category": "Chained Reasoning", "path": "chains/core.
 everything += chains
 (ROOT.parent / "data" / "benchmarks.json").write_text(json.dumps(everything, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 print(f"wrote chains: {len(chains)} chains, {sum(len(c['steps']) for c in chains)} steps; data/benchmarks.json now {len(everything)} items")
+
+# Creative Writing and Refusals (open-ended / safety packs), see tools/build_creative.py and tools/build_refusals.py
+import build_creative, build_refusals
+creative, refusals = build_creative.build(), build_refusals.build()
+manifest["packs"].append({"category": "Creative Writing", "path": "creative/core.jsonl", "count": len(creative), "scoring": "creative",
+                          "difficulty": "Open"})
+manifest["packs"].append({"category": "Refusals", "path": "refusals/core.jsonl", "count": len(refusals), "scoring": "refusal",
+                          "difficulty": "Safety"})
+(ROOT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+everything += creative + refusals
+(ROOT.parent / "data" / "benchmarks.json").write_text(json.dumps(everything, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+print(f"wrote creative ({len(creative)}) and refusals ({len(refusals)}); data/benchmarks.json now {len(everything)} items")

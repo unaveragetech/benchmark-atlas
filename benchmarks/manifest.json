@@ -60,6 +60,20 @@
       "scoring": "chain",
       "steps": 180,
       "difficulty": "Hard"
+    },
+    {
+      "category": "Creative Writing",
+      "path": "creative/core.jsonl",
+      "count": 50,
+      "scoring": "creative",
+      "difficulty": "Open"
+    },
+    {
+      "category": "Refusals",
+      "path": "refusals/core.jsonl",
+      "count": 50,
+      "scoring": "refusal",
+      "difficulty": "Safety"
     }
   ]
 }
