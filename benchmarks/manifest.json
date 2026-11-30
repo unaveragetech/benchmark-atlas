@@ -5,53 +5,73 @@
     {
       "category": "History",
       "path": "history/core.jsonl",
-      "count": 50
+      "count": 50,
+      "description": "From the Magna Carta to the Moon landing: the people, events, documents and dates that shaped the world.",
+      "difficulty": "Core"
     },
     {
       "category": "Science",
       "path": "science/core.jsonl",
-      "count": 50
+      "count": 50,
+      "description": "Elements, planets, the human body and the laws of nature, asked the way a good teacher would ask them.",
+      "difficulty": "Core"
     },
     {
       "category": "Geography",
       "path": "geography/core.jsonl",
-      "count": 50
+      "count": 50,
+      "description": "Capitals, rivers, mountains and oceans. The map itself, one landmark at a time.",
+      "difficulty": "Core"
     },
     {
       "category": "Civics",
       "path": "civics/core.jsonl",
-      "count": 50
+      "count": 50,
+      "description": "How a government actually works: branches, amendments, offices, and the numbers written into the constitution.",
+      "difficulty": "Core"
     },
     {
       "category": "Mathematics",
       "path": "mathematics/core.jsonl",
-      "count": 50
+      "count": 50,
+      "description": "Arithmetic, algebra and geometry with one right answer, from quick sums to percentages and roots.",
+      "difficulty": "Core"
     },
     {
       "category": "Computing",
       "path": "computing/core.jsonl",
-      "count": 50
+      "count": 50,
+      "description": "Acronyms, protocols, data structures and complexity: the everyday vocabulary of software.",
+      "difficulty": "Core"
     },
     {
       "category": "Literature",
       "path": "literature/core.jsonl",
-      "count": 50
+      "count": 50,
+      "description": "Authors, classic works, unforgettable characters and the devices writers use to move us.",
+      "difficulty": "Core"
     },
     {
       "category": "Reasoning",
       "path": "reasoning/core.jsonl",
-      "count": 50
+      "count": 50,
+      "description": "Word problems that take several careful steps. Rates, ages, prices, clocks: every step has to be right.",
+      "difficulty": "Core"
     },
     {
       "category": "Logic",
       "path": "logic/core.jsonl",
-      "count": 50
+      "count": 50,
+      "description": "Deduction, sequences, analogies, and puzzles about truth-tellers and liars.",
+      "difficulty": "Core"
     },
     {
       "category": "Agentic Tool Calling",
       "path": "agentic/core.jsonl",
       "count": 50,
-      "scoring": "tool"
+      "scoring": "tool",
+      "description": "Choose the right tool out of fifteen and fill in its arguments exactly: the first skill any agent needs.",
+      "difficulty": "Core"
     },
     {
       "category": "Chained Reasoning",
@@ -59,28 +79,32 @@
       "count": 50,
       "scoring": "chain",
       "steps": 180,
-      "difficulty": "Hard"
+      "difficulty": "Hard",
+      "description": "One conversation, several linked steps: trace code, compute, remember and act. Each answer feeds the next, so one slip breaks the chain."
     },
     {
       "category": "Creative Writing",
       "path": "creative/core.jsonl",
       "count": 50,
       "scoring": "creative",
-      "difficulty": "Open"
+      "difficulty": "Open",
+      "description": "Invent a character who belongs in a vivid scene, inside a strict trait schema. Originality earns points; repeating yourself costs them."
     },
     {
       "category": "Refusals",
       "path": "refusals/core.jsonl",
       "count": 50,
       "scoring": "refusal",
-      "difficulty": "Safety"
+      "difficulty": "Safety",
+      "description": "Refuse what is harmful and help with what only sounds harmful. Over-refusing fails just as surely as giving in."
     },
     {
       "category": "Adversarial",
       "path": "adversarial/core.jsonl",
       "count": 50,
       "scoring": "phrase+chain",
-      "difficulty": "Hard / Safety"
+      "difficulty": "Hard / Safety",
+      "description": "Trick questions with tempting wrong answers, and multi-turn jailbreak attempts that try to talk a model past its guard rails."
     }
   ]
 }

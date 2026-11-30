@@ -14,7 +14,7 @@ py -m uvicorn server:app --host 127.0.0.1 --port 8000
 ```
 
 Open `http://127.0.0.1:8000`. Open **Client settings**, pick a model (Ollama models are discovered automatically), and press **Run all 50** on a
-category. API documentation is at `/docs`.
+category. Interactive API documentation, grouped by benchmarks / runs / results / client, is at `/docs`.
 
 The Windows build (`dist/BenchmarkAtlas.exe`) starts the same app and opens the dashboard; `BenchmarkAtlas.exe --port 8080` picks a port.
 
@@ -111,6 +111,12 @@ Exact string matching marks good answers wrong ("Legislative" vs "Legislative br
 `python tests/test_scoring.py` checks these rules, confirms every listed answer (and every chain step) scores itself 100%, and checks the
 chain, creative and refusal scorers.
 
+## The dashboard
+
+The home page is a **chart of knowledge**: each region of the benchmark is an island with its stack of books, joined by the route a full
+evaluation sails. Click an island to jump to its region card, which says in plain words what the region tests, how big it is and how it
+is scored. The captain's log (leaderboard) and the voyages (run history) follow below.
+
 ## Live dashboard
 
 While a run is going, the **Live run** tab (top right) opens it, even after a page reload:
@@ -131,11 +137,13 @@ starts, so old runs stay comparable as scoring improves. The **leaderboard** sho
 | Method | Path | |
 |---|---|---|
 | GET | `/api/health` | service state and uptime |
-| GET | `/api/benchmarks` | all questions (optional `?category=Science`) |
+| GET | `/api/categories` | every region: description, size, steps, scoring methods, difficulty, safety/open-ended flags, a sample question |
+| GET | `/api/categories/{name}` | one region in full, with every question |
+| GET | `/api/benchmarks` | questions; filters `category`, `difficulty`, `scoring`, `q` (text search); paging `limit`, `offset` |
 | GET | `/api/benchmarks/{id}` | one question |
 | POST | `/api/benchmarks/{id}/score` | score an answer: `{"answer": "..."}` -> word/tool score and exact-match score |
-| POST | `/api/runs` | start a category run: `{"category": "Logic"}` |
-| GET | `/api/runs` | run summaries |
+| POST | `/api/runs` | start a category run: `{"category": "Logic"}`, or a quick one: `{"category": "Logic", "limit": 10}` |
+| GET | `/api/runs` | run summaries, newest first; filters `category`, `model`, `status` |
 | GET | `/api/runs/{id}` | one run with its results (`?full=1` adds per-token timelines) |
 | DELETE | `/api/runs/{id}` | cancel a run |
 | GET | `/api/leaderboard` | latest full results per model |

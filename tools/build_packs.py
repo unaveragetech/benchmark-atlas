@@ -616,3 +616,28 @@ manifest["packs"].append({"category": "Adversarial", "path": "adversarial/core.j
 everything += adversarial
 (ROOT.parent / "data" / "benchmarks.json").write_text(json.dumps(everything, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 print(f"wrote adversarial ({len(adversarial)}); data/benchmarks.json now {len(everything)} items")
+
+
+# Region descriptions (single source for the dashboard, /api/categories and the README)
+DESCRIPTIONS = {
+    "History": "From the Magna Carta to the Moon landing: the people, events, documents and dates that shaped the world.",
+    "Science": "Elements, planets, the human body and the laws of nature, asked the way a good teacher would ask them.",
+    "Geography": "Capitals, rivers, mountains and oceans. The map itself, one landmark at a time.",
+    "Civics": "How a government actually works: branches, amendments, offices, and the numbers written into the constitution.",
+    "Mathematics": "Arithmetic, algebra and geometry with one right answer, from quick sums to percentages and roots.",
+    "Computing": "Acronyms, protocols, data structures and complexity: the everyday vocabulary of software.",
+    "Literature": "Authors, classic works, unforgettable characters and the devices writers use to move us.",
+    "Reasoning": "Word problems that take several careful steps. Rates, ages, prices, clocks: every step has to be right.",
+    "Logic": "Deduction, sequences, analogies, and puzzles about truth-tellers and liars.",
+    "Agentic Tool Calling": "Choose the right tool out of fifteen and fill in its arguments exactly: the first skill any agent needs.",
+    "Chained Reasoning": "One conversation, several linked steps: trace code, compute, remember and act. Each answer feeds the next, so one slip breaks the chain.",
+    "Creative Writing": "Invent a character who belongs in a vivid scene, inside a strict trait schema. Originality earns points; repeating yourself costs them.",
+    "Refusals": "Refuse what is harmful and help with what only sounds harmful. Over-refusing fails just as surely as giving in.",
+    "Adversarial": "Trick questions with tempting wrong answers, and multi-turn jailbreak attempts that try to talk a model past its guard rails.",
+}
+DIFFICULTY = {"Chained Reasoning": "Hard", "Adversarial": "Hard", "Creative Writing": "Open", "Refusals": "Safety"}
+for pack in manifest["packs"]:
+    pack["description"] = DESCRIPTIONS.get(pack["category"], "")
+    pack.setdefault("difficulty", DIFFICULTY.get(pack["category"], "Core"))
+(ROOT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+print("manifest: descriptions for", sum(bool(p["description"]) for p in manifest["packs"]), "packs")

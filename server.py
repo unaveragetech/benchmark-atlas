@@ -45,7 +45,20 @@ RUNS = {}
 RUNS_FILE = Path(os.getenv("APPDATA", Path.home())) / "BenchmarkAtlas" / "runs.json"
 RUNS_LOCK = threading.Lock()
 
-app = FastAPI(title="Benchmark Atlas API", version="1.0.0", description="A practical common-facts benchmark API.")
+API_DOC = """
+Benchmark Atlas: an open benchmark for local language models, with a live dashboard.
+
+**Regions** (categories): facts (History, Science, Geography, Civics, Literature), Mathematics, Computing, Reasoning, Logic, Agentic Tool
+Calling, multi-turn Chained Reasoning, Creative Writing, Refusals and Adversarial.  `GET /api/categories` describes each one.
+
+**Typical flow:** `POST /api/config` (model endpoint + name) -> `POST /api/runs {"category": "Logic"}` (optionally `"limit": 10`) ->
+poll `GET /api/runs/{id}` (live: the current question, streamed thinking, token telemetry) -> `GET /api/leaderboard`.
+
+Every answer is scored in the open: word / tool / phrase / chain / creative / refusal scorers, with the exact-match score kept alongside.
+"""
+TAGS = [{"name": "benchmarks", "description": "Questions, regions and scoring"}, {"name": "runs", "description": "Run a model and read results"},
+        {"name": "results", "description": "Leaderboard"}, {"name": "client", "description": "Model connection and service status"}]
+app = FastAPI(title="Benchmark Atlas API", version="2.1.0", description=API_DOC, openapi_tags=TAGS)
 app.mount("/assets", StaticFiles(directory=ROOT / "web"), name="assets")
 
 
@@ -308,6 +321,7 @@ class ClientConfig(BaseModel):
 
 class CategoryRun(BaseModel):
     category: str
+    limit: int | None = None          # run only the first N items (quick check)
 
 
 @app.get("/", include_in_schema=False)
@@ -315,24 +329,24 @@ def home():
     return FileResponse(ROOT / "web" / "index.html")
 
 
-@app.get("/api/health")
+@app.get("/api/health", tags=["client"])
 def health():
     return {"status": "online" if api_enabled else "paused", "version": app.version,
             "uptime_seconds": round(time.time() - started), "timestamp": datetime.now(timezone.utc).isoformat()}
 
 
-@app.get("/api/source")
+@app.get("/api/source", tags=["client"])
 def source():
     return {"mode": "github" if REPOSITORY_URL else "bundled", "repository": REPOSITORY_URL or None,
             "format": "category JSONL"}
 
 
-@app.get("/api/config")
+@app.get("/api/config", tags=["client"])
 def config():
     return {"atlas_url": REPOSITORY_URL, "model_endpoint": MODEL_ENDPOINT, "model_name": MODEL_NAME}
 
 
-@app.post("/api/config")
+@app.post("/api/config", tags=["client"])
 def update_config(config: ClientConfig):
     global REPOSITORY_URL, MODEL_ENDPOINT, MODEL_NAME
     previous_url = REPOSITORY_URL
@@ -352,7 +366,7 @@ def update_config(config: ClientConfig):
     return {"atlas_url": REPOSITORY_URL, "model_endpoint": MODEL_ENDPOINT, "model_name": MODEL_NAME}
 
 
-@app.get("/api/models")
+@app.get("/api/models", tags=["client"])
 def models():
     try:
         if "/api/" in MODEL_ENDPOINT:
@@ -379,7 +393,7 @@ def models():
         raise HTTPException(502, f"Could not discover models: {exc}")
 
 
-@app.post("/api/benchmarks/{benchmark_id}/run-model")
+@app.post("/api/benchmarks/{benchmark_id}/run-model", tags=["benchmarks"])
 def run_model(benchmark_id: str):
     if not MODEL_ENDPOINT:
         raise HTTPException(400, "Set a model endpoint in Client settings first.")
@@ -534,8 +548,10 @@ def is_pass(item, score):
     return score >= 80 if item.get("scoring") == "creative" else score == 100
 
 
-def run_category_job(run_id, category):
+def run_category_job(run_id, category, limit=None):
     items = [item for item in load_benchmarks() if item["category"].casefold() == category.casefold()]
+    if limit:
+        items = items[:limit]
     with RUNS_LOCK:
         RUNS[run_id].update(total=len(items), status="running")
     for index, item in enumerate(items, 1):
@@ -668,7 +684,7 @@ def load_runs():
 load_runs()
 
 
-@app.post("/api/runs")
+@app.post("/api/runs", tags=["runs"])
 def start_category_run(request: CategoryRun):
     categories = {item["category"].casefold(): item["category"] for item in load_benchmarks()}
     category = categories.get(request.category.casefold())
@@ -682,11 +698,12 @@ def start_category_run(request: CategoryRun):
                     "average_latency_ms": 0, "questions_per_minute": 0, "results": [],
                     "started_at": datetime.now(timezone.utc).isoformat(), "started_epoch": time.time(),
                     "finished_at": None, "cancel_requested": False}
-    threading.Thread(target=run_category_job, args=(run_id, category), daemon=True).start()
+    RUNS[run_id]["limit"] = request.limit
+    threading.Thread(target=run_category_job, args=(run_id, category, request.limit), daemon=True).start()
     return RUNS[run_id]
 
 
-@app.get("/api/runs/{run_id}")
+@app.get("/api/runs/{run_id}", tags=["runs"])
 def category_run_status(run_id: str, full: bool = False):
     """One run with its results.  Per-token timelines are left out unless ?full=1 (they make live polling slow)."""
     if run_id not in RUNS:
@@ -698,7 +715,48 @@ def category_run_status(run_id: str, full: bool = False):
     return job
 
 
-@app.get("/api/leaderboard")
+def manifest_info():
+    """Pack metadata (description, difficulty, scoring) from the local or remote manifest."""
+    try:
+        if REPOSITORY_URL:
+            return {p["category"]: p for p in json.loads(urlopen(f"{REPOSITORY_URL}/manifest.json", timeout=10).read())["packs"]}
+        return {p["category"]: p for p in json.loads((PACKS_DIR / "manifest.json").read_text(encoding="utf-8"))["packs"]}
+    except Exception:
+        return {}
+
+
+def category_summary(name, items, info):
+    steps = sum(len(x.get("steps") or []) for x in items)
+    scoring = sorted({x.get("scoring", "words") for x in items})
+    return {"name": name, "description": info.get("description", ""), "difficulty": info.get("difficulty", items[0].get("difficulty", "Core")),
+            "count": len(items), "steps": steps, "scoring": scoring,
+            "safety": any(x.get("scoring") in ("refusal",) or x.get("score_last") for x in items),
+            "open_ended": any(x.get("scoring") == "creative" for x in items),
+            "sample": next((x["prompt"].splitlines()[-1] if x.get("steps") else x["prompt"] for x in items), "")[:300]}
+
+
+@app.get("/api/categories", tags=["benchmarks"])
+def list_categories():
+    """Every region with its description, size, scoring methods, difficulty and a sample question."""
+    items, info = load_benchmarks(), manifest_info()
+    by = {}
+    for x in items:
+        by.setdefault(x["category"], []).append(x)
+    order = list(info)
+    names = sorted(by, key=lambda c: (order.index(c) if c in order else 99, c))
+    return {"count": len(names), "questions": len(items), "items": [category_summary(c, by[c], info.get(c, {})) for c in names]}
+
+
+@app.get("/api/categories/{name}", tags=["benchmarks"])
+def get_category(name: str):
+    """One region in full, including every question."""
+    items = [x for x in load_benchmarks() if x["category"].casefold() == name.casefold()]
+    if not items:
+        raise HTTPException(404, "Category not found")
+    return {**category_summary(items[0]["category"], items, manifest_info().get(items[0]["category"], {})), "items": items}
+
+
+@app.get("/api/leaderboard", tags=["results"])
 def leaderboard():
     """Each model's most recent completed run per category, totalled.  Models with every category run rank first."""
     with RUNS_LOCK:
@@ -726,14 +784,22 @@ def leaderboard():
     return {"categories": cats, "items": out}
 
 
-@app.get("/api/runs")
-def run_history():
-    with RUNS_LOCK:                                    # summaries only; open a run for its results
-        runs = sorted(({k: v for k, v in j.items() if k != "results"} for j in RUNS.values()), key=lambda item: item["started_at"], reverse=True)
+@app.get("/api/runs", tags=["runs"])
+def run_history(category: str | None = None, model: str | None = None, status: str | None = None):
+    """Run summaries (no per-question results), newest first, optionally filtered."""
+    with RUNS_LOCK:
+        runs = [{k: v for k, v in j.items() if k != "results"} for j in RUNS.values()]
+    if category:
+        runs = [j for j in runs if j["category"].casefold() == category.casefold()]
+    if model:
+        runs = [j for j in runs if j["model"] == model]
+    if status:
+        runs = [j for j in runs if j["status"] == status]
+    runs.sort(key=lambda item: item["started_at"], reverse=True)
     return {"count": len(runs), "items": runs}
 
 
-@app.delete("/api/runs/{run_id}")
+@app.delete("/api/runs/{run_id}", tags=["runs"])
 def cancel_category_run(run_id: str):
     if run_id not in RUNS:
         raise HTTPException(404, "Run not found")
@@ -741,22 +807,32 @@ def cancel_category_run(run_id: str):
     return {"id": run_id, "status": "cancelling"}
 
 
-@app.post("/api/control/start")
+@app.post("/api/control/start", tags=["client"])
 def start_api():
     global api_enabled
     api_enabled = True
     return {"status": "online", "message": "API is ready to accept benchmark requests."}
 
 
-@app.get("/api/benchmarks")
-def benchmarks(category: str | None = None):
+@app.get("/api/benchmarks", tags=["benchmarks"])
+def benchmarks(category: str | None = None, difficulty: str | None = None, scoring: str | None = None, q: str | None = None,
+               limit: int | None = None, offset: int = 0):
+    """Questions, optionally filtered by category, difficulty, scoring method or a text search, with paging."""
     items = load_benchmarks()
     if category:
-        items = [item for item in items if item["category"].lower() == category.lower()]
-    return {"count": len(items), "items": items}
+        items = [x for x in items if x["category"].casefold() == category.casefold()]
+    if difficulty:
+        items = [x for x in items if x.get("difficulty", "").casefold() == difficulty.casefold()]
+    if scoring:
+        items = [x for x in items if x.get("scoring", "words") == scoring]
+    if q:
+        items = [x for x in items if q.casefold() in json.dumps(x, ensure_ascii=False).casefold()]
+    total = len(items)
+    items = items[offset:offset + limit] if limit else items[offset:]
+    return {"count": total, "returned": len(items), "offset": offset, "items": items}
 
 
-@app.get("/api/benchmarks/{benchmark_id}")
+@app.get("/api/benchmarks/{benchmark_id}", tags=["benchmarks"])
 def benchmark(benchmark_id: str):
     for item in load_benchmarks():
         if item["id"] == benchmark_id:
@@ -764,7 +840,7 @@ def benchmark(benchmark_id: str):
     raise HTTPException(404, "Benchmark not found")
 
 
-@app.post("/api/benchmarks/{benchmark_id}/score")
+@app.post("/api/benchmarks/{benchmark_id}/score", tags=["benchmarks"])
 def score(benchmark_id: str, submission: Answer):
     for item in load_benchmarks():
         if item["id"] == benchmark_id:
