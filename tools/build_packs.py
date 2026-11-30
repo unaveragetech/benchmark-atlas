@@ -582,3 +582,15 @@ print(f"wrote {len(ORDER)} packs, {len(seen)} questions")
 everything = [json.loads(l) for cat in ORDER for l in (ROOT / cat / "core.jsonl").read_text(encoding="utf-8").splitlines() if l]
 (ROOT.parent / "data" / "benchmarks.json").write_text(json.dumps(everything, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")   # offline fallback
 print(f"wrote data/benchmarks.json ({len(everything)} items)")
+
+# Chained Reasoning: multi-turn chains (answers computed by running the code), see tools/build_chains.py
+import sys
+sys.path.insert(0, str(Path(__file__).parent))
+import build_chains
+chains = build_chains.build()
+manifest["packs"].append({"category": "Chained Reasoning", "path": "chains/core.jsonl", "count": len(chains), "scoring": "chain",
+                          "steps": sum(len(c["steps"]) for c in chains), "difficulty": "Hard"})
+(ROOT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+everything += chains
+(ROOT.parent / "data" / "benchmarks.json").write_text(json.dumps(everything, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+print(f"wrote chains: {len(chains)} chains, {sum(len(c['steps']) for c in chains)} steps; data/benchmarks.json now {len(everything)} items")

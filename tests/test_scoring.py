@@ -39,14 +39,33 @@ def test_cases():
 
 
 def test_every_answer_scores_itself():
-    bad = [i for i, x in ITEMS.items() if max(server.score_item({**x, "answer": [a]}, a) for a in x["answer"]) < 100]
+    bad = [i for i, x in ITEMS.items() if not x.get("steps") and max(server.score_item({**x, "answer": [a]}, a) for a in x["answer"]) < 100]
     assert not bad, bad
 
 
 def test_packs():
-    assert len(ITEMS) == 500 and len({x["prompt"] for x in ITEMS.values()}) == 500
+    plain = [x for x in ITEMS.values() if not x.get("steps")]
+    chains = [x for x in ITEMS.values() if x.get("steps")]
+    assert len(plain) == 500 and len({x["prompt"] for x in plain}) == 500
+    assert len(chains) == 50 and all(3 <= len(c["steps"]) <= 4 for c in chains)
+
+
+def test_chain_steps_score_themselves():
+    bad = []
+    for c in (x for x in ITEMS.values() if x.get("steps")):
+        steps = [{"response": st["answer"][0]} for st in c["steps"]]
+        if server.chain_summary(c, steps) != 100:
+            bad.append(c["id"])
+    assert not bad, bad
+
+
+def test_chain_step_rules():
+    c = ITEMS["chains-001"]
+    assert server.step_score(c, c["steps"][0], "transform returns " + c["steps"][0]["answer"][0]) == 100   # numbers from the code are fine
+    assert server.step_score(c, c["steps"][0], "0") == 0
+    assert server.step_score(c, c["steps"][2], 'read_file(path="x.txt")') == 0
 
 
 if __name__ == "__main__":
-    for t in (test_cases, test_every_answer_scores_itself, test_packs):
+    for t in (test_cases, test_every_answer_scores_itself, test_packs, test_chain_steps_score_themselves, test_chain_step_rules):
         t(); print("ok", t.__name__)

@@ -3,7 +3,8 @@
 A self-contained benchmark suite for local language models, with a live dashboard, a fair answer checker and a JSON API.
 Point it at any Ollama or OpenAI-compatible model and watch every question, every thinking token and every answer as the run happens.
 
-**v2:** 500 questions in 10 categories, smarter scoring, live token telemetry, a leaderboard, and saved run history.
+**v2:** 500 questions in 10 categories plus 50 multi-turn **Chained Reasoning** tasks, smarter scoring, live token telemetry, a
+leaderboard, and saved run history.
 
 ## Run
 
@@ -31,8 +32,26 @@ The Windows build (`dist/BenchmarkAtlas.exe`) starts the same app and opens the 
 | Reasoning | multi-step word problems | words |
 | Logic | deduction, sequences, analogies, liars and truth-tellers | words |
 | Agentic Tool Calling | choose the right tool and arguments from 15 tools | tool |
+| **Chained Reasoning** | multi-turn chains: code tracing, arithmetic, recall and tool calls, each step building on the last | chain |
 
 Every category has 50 **distinct** questions (v1 asked 25 facts twice). Each question lists every accepted spelling of its answer.
+
+### Chained Reasoning (hard)
+
+50 multi-turn chains (180 steps) that combine multi-step reasoning and agentic coding. Each chain is **one conversation**:
+
+- the first message gives the context (a Python function, a dictionary, a buggy function, or a short scenario) and a tool list, plus the
+  first question;
+- every later step builds on earlier answers ("multiply your previous answer by 2", "use the value you just found as a key") or on details
+  given **only** in the first message (a manager's email, a warehouse's name, the tool list), **without restating them**, so the model must
+  carry results forward and recall them from the conversation;
+- steps mix code tracing, arithmetic, parity and logic, recall, and tool calls built from discovered values (save the computed result
+  to a file, run the test file named after the result, email the manager the final count).
+
+An early mistake breaks the rest of the chain, so these are harder than single questions by design. Five templates x 10 seeded
+variants; every answer is computed by **running the code** when the pack is built (`tools/build_chains.py`), so the key cannot contain
+arithmetic mistakes. Scoring: each step must contain the expected value (word steps) or be the right tool call (tool steps); the chain's
+score is the mean of its steps and it counts as correct only when every step is. The dashboard shows each step with the model's answer.
 
 ### How answers are scored
 
@@ -50,7 +69,8 @@ Exact string matching marks good answers wrong ("Legislative" vs "Legislative br
   the tool's signature in the question, and free-text arguments (search queries) are checked by their key words.
 - The old **exact-match** score is still recorded beside every answer for comparison.
 
-`python tests/test_scoring.py` checks these rules and confirms every listed answer scores itself 100%.
+`python tests/test_scoring.py` checks these rules, confirms every listed answer (and every chain step) scores itself 100%, and checks the
+chain step rules.
 
 ## Live dashboard
 
@@ -97,6 +117,7 @@ OpenAI-compatible chat-completions endpoint also works (one request per question
 {"id":"civics-020","title":"Civics question 20","category":"Civics","difficulty":"Core","prompt":"Which amendment abolished slavery?","answer":["Thirteenth Amendment","13th Amendment"]}
 ```
 
-`python tools/build_packs.py` regenerates every pack, the manifest and the offline fallback `data/benchmarks.json`, and checks that each
-category has 50 distinct questions. To load packs from GitHub instead of the bundled copy, set `BENCHMARK_REPOSITORY_URL` to the raw
+`python tools/build_packs.py` regenerates every pack (including the chains), the manifest and the offline fallback `data/benchmarks.json`,
+and checks that each category has 50 distinct questions. Chain rows add `"scoring": "chain"` and a `steps` list, each step with its own
+`prompt`, `answer` and `scoring`. To load packs from GitHub instead of the bundled copy, set `BENCHMARK_REPOSITORY_URL` to the raw
 root of a `benchmarks/` folder (the default is this repository's `master` branch).

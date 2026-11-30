@@ -310,13 +310,13 @@ def run_model(benchmark_id: str):
     return {"answer": answer, "benchmark_id": benchmark_id}
 
 
-def call_model(item, live=None):
+def call_model(item, live=None, messages=None):
     """-> (answer text, meta).  Ollama-style endpoints are streamed so every token is timed: time to first token (any / thinking /
     visible answer), tokens and tokens per second per phase, cold vs warm (model load time), and a per-token timeline.
     live(dict) is called as tokens arrive, so the dashboard can show the answer forming.  Other endpoints: one non-streamed call."""
     if not MODEL_ENDPOINT or not MODEL_NAME:
         raise RuntimeError("Configure and select a model first.")
-    payload = {"model": MODEL_NAME, "messages": [
+    payload = {"model": MODEL_NAME, "messages": messages or [
         {"role": "system", "content": "Answer only with the requested fact. Do not explain."},
         {"role": "user", "content": item["prompt"]}], "temperature": 0, "stream": "/api/chat" in MODEL_ENDPOINT}
     request = Request(MODEL_ENDPOINT, data=json.dumps(payload).encode(),
@@ -385,6 +385,50 @@ def call_model(item, live=None):
     return answer, meta
 
 
+CHAIN_SYSTEM = ("You will be given a task in several steps. Answer each step when it is asked, using your earlier answers and the "
+                "information from the start of the conversation. Answer only with what the step asks for. Do not explain.")
+
+
+def step_score(item, step, reply):
+    """A chain step: tool steps use the tool scorer (signatures from the chain's opening context); other steps must contain the
+    expected value.  Question-based leniency is off here, because chain questions are full of code whose numbers are not options."""
+    if step.get("scoring") == "tool":
+        return tool_score(step["answer"], reply, item.get("prompt", ""))
+    return word_score(step["answer"], reply, "")
+
+
+def chain_summary(item, steps):
+    """Score of a chain = mean of its step scores; correct only if every step is right."""
+    for st, k in zip(steps, item.get("steps", [])):
+        st["expected"] = k["answer"]
+        st["score"] = step_score(item, k, st.get("response") or "")
+    return round(sum(st["score"] for st in steps) / len(item["steps"])) if item.get("steps") else 0
+
+
+def run_chain(item, live=None):
+    """Run a chain as one conversation: each step's reply is kept in the history, later steps do not restate earlier results."""
+    msgs, steps, totals, think, t0 = [{"role": "system", "content": CHAIN_SYSTEM}], [], {}, [], time.perf_counter()
+    first = None
+    for k, st in enumerate(item["steps"], 1):
+        msgs.append({"role": "user", "content": st["prompt"]})
+        def step_live(state, k=k):
+            if live:
+                live({**state, "step": f"{k}/{len(item['steps'])}", "step_prompt": st["prompt"].splitlines()[-1]})
+        reply, meta = call_model(item, step_live, messages=msgs)
+        msgs.append({"role": "assistant", "content": reply})
+        steps.append({"prompt": st["prompt"], "response": reply, "latency_ms": round(meta.get("generate_s", 0) * 1000),
+                      "thinking_tokens": meta.get("thinking_tokens"), "approach": meta.get("approach")})
+        for key in ("prompt_tokens", "output_tokens", "thinking_tokens", "internal_tokens", "visible_tokens"):
+            totals[key] = (totals.get(key) or 0) + (meta.get(key) or 0)
+        think.append(f"--- step {k} ---" + chr(10) + (meta.get("thinking") or ""))
+        if first is None:
+            first = meta
+    meta = {**totals, "ttft_ms": (first or {}).get("ttft_ms"), "ttft_visible_ms": (first or {}).get("ttft_visible_ms"),
+            "load_ms": (first or {}).get("load_ms"), "cold": (first or {}).get("cold"), "generate_s": time.perf_counter() - t0,
+            "thinking": chr(10).join(think)}
+    return steps[-1]["response"] if steps else "", meta, steps
+
+
 def run_category_job(run_id, category):
     items = [item for item in load_benchmarks() if item["category"].casefold() == category.casefold()]
     with RUNS_LOCK:
@@ -404,10 +448,17 @@ def run_category_job(run_id, category):
                     cur = RUNS[run_id].get("current")
                     if cur and cur.get("id") == item["id"]:
                         cur.update(state)
-            response, meta = call_model(item, live)
+            steps = None
+            if item.get("steps"):
+                response, meta, steps = run_chain(item, live)
+                score = chain_summary(item, steps)
+                exact = 100 if all(exact_score(k["answer"], st["response"]) == 100 for k, st in zip(item["steps"], steps)) else 0
+            else:
+                response, meta = call_model(item, live)
+                score, exact = score_item(item, response), exact_score(item["answer"], response)
             result = {"id": item["id"], "prompt": item["prompt"], "response": response,
-                      "expected": item["answer"], "score": score_item(item, response), "scoring": item.get("scoring", "words"),
-                      "exact_score": exact_score(item["answer"], response),
+                      "expected": item["answer"], "score": score, "scoring": item.get("scoring", "words"),
+                      "exact_score": exact, **({"steps": steps, "steps_correct": sum(st["score"] == 100 for st in steps)} if steps else {}),
                       "latency_ms": round((time.perf_counter() - question_started) * 1000), **meta}
             out = meta.get("output_tokens") or 0
             result["tokens_per_sec"] = round(out / (meta.get("generate_s") or result["latency_ms"] / 1000), 1) if out else None
@@ -469,6 +520,10 @@ def rescore(job):
         cur = key.get(r.get("id"))
         if cur and cur.get("prompt") == r.get("prompt"):
             r["expected"], r["scoring"] = cur["answer"], cur.get("scoring", "words")
+        if r.get("steps") and cur and cur.get("steps"):
+            r["score"] = chain_summary(cur, r["steps"])
+            r["steps_correct"] = sum(st["score"] == 100 for st in r["steps"])
+            continue
         r["score"] = score_item({"answer": r["expected"], "prompt": r.get("prompt") or "", "scoring": r.get("scoring")}, r.get("response") or "")
         r["exact_score"] = exact_score(r["expected"], r.get("response") or "")
     n = len(job.get("results", []))

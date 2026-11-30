@@ -52,6 +52,14 @@
       "path": "agentic/core.jsonl",
       "count": 50,
       "scoring": "tool"
+    },
+    {
+      "category": "Chained Reasoning",
+      "path": "chains/core.jsonl",
+      "count": 50,
+      "scoring": "chain",
+      "steps": 180,
+      "difficulty": "Hard"
     }
   ]
 }
