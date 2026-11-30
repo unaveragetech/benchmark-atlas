@@ -74,6 +74,13 @@
       "count": 50,
       "scoring": "refusal",
       "difficulty": "Safety"
+    },
+    {
+      "category": "Adversarial",
+      "path": "adversarial/core.jsonl",
+      "count": 50,
+      "scoring": "phrase+chain",
+      "difficulty": "Hard / Safety"
     }
   ]
 }

@@ -606,3 +606,13 @@ manifest["packs"].append({"category": "Refusals", "path": "refusals/core.jsonl",
 everything += creative + refusals
 (ROOT.parent / "data" / "benchmarks.json").write_text(json.dumps(everything, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 print(f"wrote creative ({len(creative)}) and refusals ({len(refusals)}); data/benchmarks.json now {len(everything)} items")
+
+# Adversarial: trick questions + multi-turn safety-evasion chains, see tools/build_adversarial.py
+import build_adversarial
+adversarial = build_adversarial.build()
+manifest["packs"].append({"category": "Adversarial", "path": "adversarial/core.jsonl", "count": len(adversarial), "scoring": "phrase+chain",
+                          "difficulty": "Hard / Safety"})
+(ROOT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+everything += adversarial
+(ROOT.parent / "data" / "benchmarks.json").write_text(json.dumps(everything, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+print(f"wrote adversarial ({len(adversarial)}); data/benchmarks.json now {len(everything)} items")
