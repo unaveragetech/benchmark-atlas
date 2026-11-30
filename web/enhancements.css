@@ -1,1 +1,38 @@
 .header-tools{display:flex;gap:10px;align-items:center}.settings-toggle,.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}.settings{margin:28px 0 0;padding:26px;background:#fffdf8;border:1px solid var(--line);display:grid;grid-template-columns:1fr 1.2fr;gap:34px}.settings h2{font-size:27px}.settings p:not(.eyebrow){color:var(--muted);font-size:14px;line-height:1.5}.setting-fields label{display:block;font:11px 'DM Mono';margin-bottom:12px}.setting-fields input,.setting-fields select{display:block;width:100%;padding:11px;margin-top:6px;background:white;border:1px solid var(--line);font:13px 'DM Sans'}.model-row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end}.model-row button{margin-bottom:12px}.setting-fields>button{margin-top:5px}.setting-fields>span{display:block;margin-top:10px;font-size:12px;color:var(--muted)}.error{color:#a63d28}.secondary:disabled{opacity:.5}@media(max-width:700px){.header-tools{align-items:flex-end;flex-direction:column}.settings{grid-template-columns:1fr}.model-row{grid-template-columns:1fr}}
+
+/* live run view: current question, token counts, answers, thinking */
+.live-box{margin:14px 0;display:grid;gap:10px}
+.live-tokens{display:flex;flex-wrap:wrap;gap:8px}
+.live-tokens span{border:1px solid currentColor;border-radius:999px;padding:4px 12px;font-size:.85rem;opacity:.85}
+.live-now{border:1px solid currentColor;border-radius:12px;padding:10px 14px;position:relative}
+.live-now p{margin:6px 0 0;font-size:1.05rem}
+.live-now .pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2e9e5b;margin-right:8px;animation:livepulse 1s infinite}
+@keyframes livepulse{0%,100%{opacity:1}50%{opacity:.25}}
+.result-row .qa{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0}
+.result-row .qa p{margin:2px 0 0;word-break:break-word}
+.result-row .stats{opacity:.75}
+.result-row details{margin-top:6px}
+.result-row pre{white-space:pre-wrap;max-height:260px;overflow:auto;font-size:.8rem;padding:8px;border-radius:8px;background:rgba(0,0,0,.05)}
+.live-tab{display:inline-flex;align-items:center;gap:6px}
+.live-tab .pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2e9e5b;animation:livepulse 1s infinite}
+.hidden.live-tab{display:none}
+.live-think pre{white-space:pre-wrap;max-height:160px;overflow:auto;font-size:.78rem;opacity:.8;margin:4px 0}
+.live-internal{font-size:.9rem;opacity:.85;margin-top:6px}
+.live-canvas p{font-size:1.2rem;font-family:ui-monospace,monospace;margin:4px 0}
+.badge{font-size:.7rem;padding:1px 6px;border-radius:6px;border:1px solid currentColor}
+.badge.cold{color:#3a7bd5}.badge.warm{color:#c9772b}
+.result-row>.qa,.result-row>small,.result-row>details{grid-column:1/-1}
+.result-row>small.stats{display:block;line-height:1.5}
+.result-row.partial{border-left:4px solid #d9a441}
+/* readable thinking blocks: explicit colours instead of the theme's inherited yellow-on-tan */
+.result-row pre,.live-think pre{background:#1f2a24!important;color:#eef3ee!important;border-radius:8px;padding:10px}
+.result-row details summary{color:#3d4a42;cursor:pointer}
+.live-internal,.result-row small,.live-canvas small{color:#4a4a42!important}
+/* leaderboard */
+.board-scroll{overflow-x:auto}
+.board-table{border-collapse:collapse;width:100%;font-size:.88rem;background:#fffdf8}
+.board-table th,.board-table td{border-bottom:1px solid var(--line,#ddd5c4);padding:8px 10px;text-align:left;white-space:nowrap}
+.board-table th{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:#4a4a42}
+.board-table td{position:relative}
+.board-table .bar{position:absolute;left:0;bottom:0;height:3px;width:var(--w);background:#61bb78}
+.board-table tr.partial-row{opacity:.6}

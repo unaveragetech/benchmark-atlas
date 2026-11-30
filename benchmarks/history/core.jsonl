@@ -1,50 +1,50 @@
-{"id": "history-001", "title": "History fact 1", "category": "History", "difficulty": "Core", "prompt": "What is the first U.S. president?", "answer": ["George Washington"]}
-{"id": "history-002", "title": "History fact 2", "category": "History", "difficulty": "Core", "prompt": "Name the first U.S. president.", "answer": ["George Washington"]}
-{"id": "history-003", "title": "History fact 3", "category": "History", "difficulty": "Core", "prompt": "What is the president who issued the Emancipation Proclamation?", "answer": ["Abraham Lincoln"]}
-{"id": "history-004", "title": "History fact 4", "category": "History", "difficulty": "Core", "prompt": "Name the president who issued the Emancipation Proclamation.", "answer": ["Abraham Lincoln"]}
-{"id": "history-005", "title": "History fact 5", "category": "History", "difficulty": "Core", "prompt": "What is the principal Declaration of Independence author?", "answer": ["Thomas Jefferson"]}
-{"id": "history-006", "title": "History fact 6", "category": "History", "difficulty": "Core", "prompt": "Name the principal Declaration of Independence author.", "answer": ["Thomas Jefferson"]}
-{"id": "history-007", "title": "History fact 7", "category": "History", "difficulty": "Core", "prompt": "What is the principal Constitution author?", "answer": ["James Madison"]}
-{"id": "history-008", "title": "History fact 8", "category": "History", "difficulty": "Core", "prompt": "Name the principal Constitution author.", "answer": ["James Madison"]}
-{"id": "history-009", "title": "History fact 9", "category": "History", "difficulty": "Core", "prompt": "What is the year the Declaration was adopted?", "answer": ["1776"]}
-{"id": "history-010", "title": "History fact 10", "category": "History", "difficulty": "Core", "prompt": "Name the year the Declaration was adopted.", "answer": ["1776"]}
-{"id": "history-011", "title": "History fact 11", "category": "History", "difficulty": "Core", "prompt": "What is the year the U.S. Civil War began?", "answer": ["1861"]}
-{"id": "history-012", "title": "History fact 12", "category": "History", "difficulty": "Core", "prompt": "Name the year the U.S. Civil War began.", "answer": ["1861"]}
-{"id": "history-013", "title": "History fact 13", "category": "History", "difficulty": "Core", "prompt": "What is the year World War II ended?", "answer": ["1945"]}
-{"id": "history-014", "title": "History fact 14", "category": "History", "difficulty": "Core", "prompt": "Name the year World War II ended.", "answer": ["1945"]}
-{"id": "history-015", "title": "History fact 15", "category": "History", "difficulty": "Core", "prompt": "What is the year the Berlin Wall fell?", "answer": ["1989"]}
-{"id": "history-016", "title": "History fact 16", "category": "History", "difficulty": "Core", "prompt": "Name the year the Berlin Wall fell.", "answer": ["1989"]}
-{"id": "history-017", "title": "History fact 17", "category": "History", "difficulty": "Core", "prompt": "What is the civil-rights leader who gave the I Have a Dream speech?", "answer": ["Martin Luther King Jr."]}
-{"id": "history-018", "title": "History fact 18", "category": "History", "difficulty": "Core", "prompt": "Name the civil-rights leader who gave the I Have a Dream speech.", "answer": ["Martin Luther King Jr."]}
-{"id": "history-019", "title": "History fact 19", "category": "History", "difficulty": "Core", "prompt": "What is the Indian independence leader known for nonviolence?", "answer": ["Mahatma Gandhi"]}
-{"id": "history-020", "title": "History fact 20", "category": "History", "difficulty": "Core", "prompt": "Name the Indian independence leader known for nonviolence.", "answer": ["Mahatma Gandhi"]}
-{"id": "history-021", "title": "History fact 21", "category": "History", "difficulty": "Core", "prompt": "What is the British prime minister during most of World War II?", "answer": ["Winston Churchill"]}
-{"id": "history-022", "title": "History fact 22", "category": "History", "difficulty": "Core", "prompt": "Name the British prime minister during most of World War II.", "answer": ["Winston Churchill"]}
-{"id": "history-023", "title": "History fact 23", "category": "History", "difficulty": "Core", "prompt": "What is the Soviet leader during World War II?", "answer": ["Joseph Stalin"]}
-{"id": "history-024", "title": "History fact 24", "category": "History", "difficulty": "Core", "prompt": "Name the Soviet leader during World War II.", "answer": ["Joseph Stalin"]}
-{"id": "history-025", "title": "History fact 25", "category": "History", "difficulty": "Core", "prompt": "What is the treaty ending World War I?", "answer": ["Treaty of Versailles"]}
-{"id": "history-026", "title": "History fact 26", "category": "History", "difficulty": "Core", "prompt": "Name the treaty ending World War I.", "answer": ["Treaty of Versailles"]}
-{"id": "history-027", "title": "History fact 27", "category": "History", "difficulty": "Core", "prompt": "What is the 1215 document limiting English royal power?", "answer": ["Magna Carta"]}
-{"id": "history-028", "title": "History fact 28", "category": "History", "difficulty": "Core", "prompt": "Name the 1215 document limiting English royal power.", "answer": ["Magna Carta"]}
-{"id": "history-029", "title": "History fact 29", "category": "History", "difficulty": "Core", "prompt": "What is the 14th-century European pandemic?", "answer": ["Black Death"]}
-{"id": "history-030", "title": "History fact 30", "category": "History", "difficulty": "Core", "prompt": "Name the 14th-century European pandemic.", "answer": ["Black Death"]}
-{"id": "history-031", "title": "History fact 31", "category": "History", "difficulty": "Core", "prompt": "What is the trade route linking China and the Mediterranean?", "answer": ["Silk Road"]}
-{"id": "history-032", "title": "History fact 32", "category": "History", "difficulty": "Core", "prompt": "Name the trade route linking China and the Mediterranean.", "answer": ["Silk Road"]}
-{"id": "history-033", "title": "History fact 33", "category": "History", "difficulty": "Core", "prompt": "What is the Roman city buried by Vesuvius?", "answer": ["Pompeii"]}
-{"id": "history-034", "title": "History fact 34", "category": "History", "difficulty": "Core", "prompt": "Name the Roman city buried by Vesuvius.", "answer": ["Pompeii"]}
-{"id": "history-035", "title": "History fact 35", "category": "History", "difficulty": "Core", "prompt": "What is the civilization that built Machu Picchu?", "answer": ["Inca"]}
-{"id": "history-036", "title": "History fact 36", "category": "History", "difficulty": "Core", "prompt": "Name the civilization that built Machu Picchu.", "answer": ["Inca"]}
-{"id": "history-037", "title": "History fact 37", "category": "History", "difficulty": "Core", "prompt": "What is the 1949 collective-defense alliance?", "answer": ["NATO"]}
-{"id": "history-038", "title": "History fact 38", "category": "History", "difficulty": "Core", "prompt": "Name the 1949 collective-defense alliance.", "answer": ["NATO"]}
-{"id": "history-039", "title": "History fact 39", "category": "History", "difficulty": "Core", "prompt": "What is the case ending legal school segregation?", "answer": ["Brown v. Board of Education"]}
-{"id": "history-040", "title": "History fact 40", "category": "History", "difficulty": "Core", "prompt": "Name the case ending legal school segregation.", "answer": ["Brown v. Board of Education"]}
-{"id": "history-041", "title": "History fact 41", "category": "History", "difficulty": "Core", "prompt": "What is the Napoleon’s final defeat?", "answer": ["Waterloo"]}
-{"id": "history-042", "title": "History fact 42", "category": "History", "difficulty": "Core", "prompt": "Name the Napoleon’s final defeat.", "answer": ["Waterloo"]}
-{"id": "history-043", "title": "History fact 43", "category": "History", "difficulty": "Core", "prompt": "What is the ship carrying Pilgrims in 1620?", "answer": ["Mayflower"]}
-{"id": "history-044", "title": "History fact 44", "category": "History", "difficulty": "Core", "prompt": "Name the ship carrying Pilgrims in 1620.", "answer": ["Mayflower"]}
-{"id": "history-045", "title": "History fact 45", "category": "History", "difficulty": "Core", "prompt": "What is the first permanent English settlement?", "answer": ["Jamestown"]}
-{"id": "history-046", "title": "History fact 46", "category": "History", "difficulty": "Core", "prompt": "Name the first permanent English settlement.", "answer": ["Jamestown"]}
-{"id": "history-047", "title": "History fact 47", "category": "History", "difficulty": "Core", "prompt": "What is the first person to walk on the Moon?", "answer": ["Neil Armstrong"]}
-{"id": "history-048", "title": "History fact 48", "category": "History", "difficulty": "Core", "prompt": "Name the first person to walk on the Moon.", "answer": ["Neil Armstrong"]}
-{"id": "history-049", "title": "History fact 49", "category": "History", "difficulty": "Core", "prompt": "What is the scientist who discovered penicillin?", "answer": ["Alexander Fleming"]}
-{"id": "history-050", "title": "History fact 50", "category": "History", "difficulty": "Core", "prompt": "Name the scientist who discovered penicillin.", "answer": ["Alexander Fleming"]}
+{"id": "history-001", "title": "History question 1", "category": "History", "difficulty": "Core", "prompt": "Who was the first President of the United States?", "answer": ["George Washington", "Washington"]}
+{"id": "history-002", "title": "History question 2", "category": "History", "difficulty": "Core", "prompt": "Which U.S. president issued the Emancipation Proclamation?", "answer": ["Abraham Lincoln", "Lincoln"]}
+{"id": "history-003", "title": "History question 3", "category": "History", "difficulty": "Core", "prompt": "Who was the principal author of the Declaration of Independence?", "answer": ["Thomas Jefferson", "Jefferson"]}
+{"id": "history-004", "title": "History question 4", "category": "History", "difficulty": "Core", "prompt": "In what year was the U.S. Declaration of Independence adopted?", "answer": ["1776"]}
+{"id": "history-005", "title": "History question 5", "category": "History", "difficulty": "Core", "prompt": "In what year did the American Civil War begin?", "answer": ["1861"]}
+{"id": "history-006", "title": "History question 6", "category": "History", "difficulty": "Core", "prompt": "In what year did World War II end?", "answer": ["1945"]}
+{"id": "history-007", "title": "History question 7", "category": "History", "difficulty": "Core", "prompt": "In what year did the Berlin Wall fall?", "answer": ["1989"]}
+{"id": "history-008", "title": "History question 8", "category": "History", "difficulty": "Core", "prompt": "Who delivered the \"I Have a Dream\" speech in 1963?", "answer": ["Martin Luther King Jr.", "Martin Luther King", "MLK"]}
+{"id": "history-009", "title": "History question 9", "category": "History", "difficulty": "Core", "prompt": "Which leader of India's independence movement was known for nonviolent resistance?", "answer": ["Mahatma Gandhi", "Gandhi"]}
+{"id": "history-010", "title": "History question 10", "category": "History", "difficulty": "Core", "prompt": "Who was the British prime minister for most of World War II?", "answer": ["Winston Churchill", "Churchill"]}
+{"id": "history-011", "title": "History question 11", "category": "History", "difficulty": "Core", "prompt": "Which 1919 treaty formally ended World War I with Germany?", "answer": ["Treaty of Versailles", "Versailles"]}
+{"id": "history-012", "title": "History question 12", "category": "History", "difficulty": "Core", "prompt": "Which English charter of 1215 limited the power of the king?", "answer": ["Magna Carta"]}
+{"id": "history-013", "title": "History question 13", "category": "History", "difficulty": "Core", "prompt": "What name is given to the plague pandemic that struck Europe in the 14th century?", "answer": ["Black Death", "Bubonic plague"]}
+{"id": "history-014", "title": "History question 14", "category": "History", "difficulty": "Core", "prompt": "Which Roman city was buried by the eruption of Mount Vesuvius in 79 AD?", "answer": ["Pompeii"]}
+{"id": "history-015", "title": "History question 15", "category": "History", "difficulty": "Core", "prompt": "Which civilization built Machu Picchu?", "answer": ["Inca", "Incas", "Inca Empire"]}
+{"id": "history-016", "title": "History question 16", "category": "History", "difficulty": "Core", "prompt": "At which 1815 battle was Napoleon finally defeated?", "answer": ["Battle of Waterloo", "Waterloo"]}
+{"id": "history-017", "title": "History question 17", "category": "History", "difficulty": "Core", "prompt": "What was the name of the ship that carried the Pilgrims to America in 1620?", "answer": ["Mayflower"]}
+{"id": "history-018", "title": "History question 18", "category": "History", "difficulty": "Core", "prompt": "What was the first permanent English settlement in North America?", "answer": ["Jamestown"]}
+{"id": "history-019", "title": "History question 19", "category": "History", "difficulty": "Core", "prompt": "Who was the first person to walk on the Moon?", "answer": ["Neil Armstrong", "Armstrong"]}
+{"id": "history-020", "title": "History question 20", "category": "History", "difficulty": "Core", "prompt": "Who discovered penicillin in 1928?", "answer": ["Alexander Fleming", "Fleming"]}
+{"id": "history-021", "title": "History question 21", "category": "History", "difficulty": "Core", "prompt": "Which 1954 U.S. Supreme Court case ruled school segregation unconstitutional?", "answer": ["Brown v. Board of Education", "Brown v Board"]}
+{"id": "history-022", "title": "History question 22", "category": "History", "difficulty": "Core", "prompt": "Who was the first emperor of a unified China?", "answer": ["Qin Shi Huang", "Shi Huangdi", "Qin Shi Huangdi"]}
+{"id": "history-023", "title": "History question 23", "category": "History", "difficulty": "Core", "prompt": "In what year did Christopher Columbus first reach the Americas?", "answer": ["1492"]}
+{"id": "history-024", "title": "History question 24", "category": "History", "difficulty": "Core", "prompt": "Who was the first female Prime Minister of the United Kingdom?", "answer": ["Margaret Thatcher", "Thatcher"]}
+{"id": "history-025", "title": "History question 25", "category": "History", "difficulty": "Core", "prompt": "In what year did the Titanic sink?", "answer": ["1912"]}
+{"id": "history-026", "title": "History question 26", "category": "History", "difficulty": "Core", "prompt": "Which country gave the Statue of Liberty to the United States?", "answer": ["France"]}
+{"id": "history-027", "title": "History question 27", "category": "History", "difficulty": "Core", "prompt": "Which 1917 revolution brought the Bolsheviks to power in Russia?", "answer": ["October Revolution", "Russian Revolution", "Bolshevik Revolution"]}
+{"id": "history-028", "title": "History question 28", "category": "History", "difficulty": "Core", "prompt": "Who led Nazi Germany during World War II?", "answer": ["Adolf Hitler", "Hitler"]}
+{"id": "history-029", "title": "History question 29", "category": "History", "difficulty": "Core", "prompt": "Which attack on 7 December 1941 brought the United States into World War II?", "answer": ["Pearl Harbor", "Attack on Pearl Harbor"]}
+{"id": "history-030", "title": "History question 30", "category": "History", "difficulty": "Core", "prompt": "In what year did the Soviet Union dissolve?", "answer": ["1991"]}
+{"id": "history-031", "title": "History question 31", "category": "History", "difficulty": "Core", "prompt": "Who built Europe's first movable-type printing press around 1440?", "answer": ["Johannes Gutenberg", "Gutenberg"]}
+{"id": "history-032", "title": "History question 32", "category": "History", "difficulty": "Core", "prompt": "Which queen ruled England from 1558 to 1603?", "answer": ["Elizabeth I", "Queen Elizabeth I", "Elizabeth the First"]}
+{"id": "history-033", "title": "History question 33", "category": "History", "difficulty": "Core", "prompt": "Which ancient civilization built the pyramids of Giza?", "answer": ["Ancient Egyptians", "Egyptians", "Ancient Egypt", "Egypt"]}
+{"id": "history-034", "title": "History question 34", "category": "History", "difficulty": "Core", "prompt": "Which NASA program first landed astronauts on the Moon?", "answer": ["Apollo program", "Apollo", "Apollo 11"]}
+{"id": "history-035", "title": "History question 35", "category": "History", "difficulty": "Core", "prompt": "Who became South Africa's first president elected in a fully democratic election?", "answer": ["Nelson Mandela", "Mandela"]}
+{"id": "history-036", "title": "History question 36", "category": "History", "difficulty": "Core", "prompt": "Which French queen was executed in 1793 during the French Revolution?", "answer": ["Marie Antoinette"]}
+{"id": "history-037", "title": "History question 37", "category": "History", "difficulty": "Core", "prompt": "In what year did the storming of the Bastille begin the French Revolution?", "answer": ["1789"]}
+{"id": "history-038", "title": "History question 38", "category": "History", "difficulty": "Core", "prompt": "Who co-wrote The Communist Manifesto with Friedrich Engels?", "answer": ["Karl Marx", "Marx"]}
+{"id": "history-039", "title": "History question 39", "category": "History", "difficulty": "Core", "prompt": "Who founded the Mongol Empire?", "answer": ["Genghis Khan", "Chinggis Khan"]}
+{"id": "history-040", "title": "History question 40", "category": "History", "difficulty": "Core", "prompt": "Whose expedition completed the first circumnavigation of the globe in 1522?", "answer": ["Ferdinand Magellan", "Magellan", "Juan Sebastian Elcano", "Elcano"]}
+{"id": "history-041", "title": "History question 41", "category": "History", "difficulty": "Core", "prompt": "What was the 1962 U.S.-Soviet standoff over nuclear missiles in Cuba called?", "answer": ["Cuban Missile Crisis"]}
+{"id": "history-042", "title": "History question 42", "category": "History", "difficulty": "Core", "prompt": "Which ancient Greek city-state was famous for its military society?", "answer": ["Sparta"]}
+{"id": "history-043", "title": "History question 43", "category": "History", "difficulty": "Core", "prompt": "Who was the first woman to win a Nobel Prize?", "answer": ["Marie Curie", "Curie"]}
+{"id": "history-044", "title": "History question 44", "category": "History", "difficulty": "Core", "prompt": "Which empire, ruled from Constantinople, continued the Roman Empire in the east?", "answer": ["Byzantine Empire", "Byzantine", "Eastern Roman Empire"]}
+{"id": "history-045", "title": "History question 45", "category": "History", "difficulty": "Core", "prompt": "In what year did humans first land on the Moon?", "answer": ["1969"]}
+{"id": "history-046", "title": "History question 46", "category": "History", "difficulty": "Core", "prompt": "Which U.S. president introduced the New Deal during the Great Depression?", "answer": ["Franklin D. Roosevelt", "Franklin Roosevelt", "FDR", "Roosevelt"]}
+{"id": "history-047", "title": "History question 47", "category": "History", "difficulty": "Core", "prompt": "Which military alliance was founded in 1949 by North American and Western European countries?", "answer": ["NATO", "North Atlantic Treaty Organization"]}
+{"id": "history-048", "title": "History question 48", "category": "History", "difficulty": "Core", "prompt": "Which war was fought between the Union and the Confederacy?", "answer": ["American Civil War", "Civil War"]}
+{"id": "history-049", "title": "History question 49", "category": "History", "difficulty": "Core", "prompt": "Who was the first emperor of Rome?", "answer": ["Augustus", "Caesar Augustus", "Octavian"]}
+{"id": "history-050", "title": "History question 50", "category": "History", "difficulty": "Core", "prompt": "Which wall was built across northern China to guard against invasions?", "answer": ["Great Wall of China", "Great Wall"]}

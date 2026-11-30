@@ -1,50 +1,50 @@
-{"id": "science-001", "title": "Science fact 1", "category": "Science", "difficulty": "Core", "prompt": "What is the chemical symbol for gold?", "answer": ["Au"]}
-{"id": "science-002", "title": "Science fact 2", "category": "Science", "difficulty": "Core", "prompt": "Name the chemical symbol for gold.", "answer": ["Au"]}
-{"id": "science-003", "title": "Science fact 3", "category": "Science", "difficulty": "Core", "prompt": "What is the chemical symbol for sodium?", "answer": ["Na"]}
-{"id": "science-004", "title": "Science fact 4", "category": "Science", "difficulty": "Core", "prompt": "Name the chemical symbol for sodium.", "answer": ["Na"]}
-{"id": "science-005", "title": "Science fact 5", "category": "Science", "difficulty": "Core", "prompt": "What is the atomic number of carbon?", "answer": ["6"]}
-{"id": "science-006", "title": "Science fact 6", "category": "Science", "difficulty": "Core", "prompt": "Name the atomic number of carbon.", "answer": ["6"]}
-{"id": "science-007", "title": "Science fact 7", "category": "Science", "difficulty": "Core", "prompt": "What is the gas plants absorb for photosynthesis?", "answer": ["Carbon dioxide"]}
-{"id": "science-008", "title": "Science fact 8", "category": "Science", "difficulty": "Core", "prompt": "Name the gas plants absorb for photosynthesis.", "answer": ["Carbon dioxide"]}
-{"id": "science-009", "title": "Science fact 9", "category": "Science", "difficulty": "Core", "prompt": "What is the most abundant atmospheric gas?", "answer": ["Nitrogen"]}
-{"id": "science-010", "title": "Science fact 10", "category": "Science", "difficulty": "Core", "prompt": "Name the most abundant atmospheric gas.", "answer": ["Nitrogen"]}
-{"id": "science-011", "title": "Science fact 11", "category": "Science", "difficulty": "Core", "prompt": "What is the pH of a neutral solution?", "answer": ["7"]}
-{"id": "science-012", "title": "Science fact 12", "category": "Science", "difficulty": "Core", "prompt": "Name the pH of a neutral solution.", "answer": ["7"]}
-{"id": "science-013", "title": "Science fact 13", "category": "Science", "difficulty": "Core", "prompt": "What is the planet closest to the Sun?", "answer": ["Mercury"]}
-{"id": "science-014", "title": "Science fact 14", "category": "Science", "difficulty": "Core", "prompt": "Name the planet closest to the Sun.", "answer": ["Mercury"]}
-{"id": "science-015", "title": "Science fact 15", "category": "Science", "difficulty": "Core", "prompt": "What is the largest planet?", "answer": ["Jupiter"]}
-{"id": "science-016", "title": "Science fact 16", "category": "Science", "difficulty": "Core", "prompt": "Name the largest planet.", "answer": ["Jupiter"]}
-{"id": "science-017", "title": "Science fact 17", "category": "Science", "difficulty": "Core", "prompt": "What is the Red Planet?", "answer": ["Mars"]}
-{"id": "science-018", "title": "Science fact 18", "category": "Science", "difficulty": "Core", "prompt": "Name the Red Planet.", "answer": ["Mars"]}
-{"id": "science-019", "title": "Science fact 19", "category": "Science", "difficulty": "Core", "prompt": "What is the planet famous for rings?", "answer": ["Saturn"]}
-{"id": "science-020", "title": "Science fact 20", "category": "Science", "difficulty": "Core", "prompt": "Name the planet famous for rings.", "answer": ["Saturn"]}
-{"id": "science-021", "title": "Science fact 21", "category": "Science", "difficulty": "Core", "prompt": "What is the force keeping planets in orbit?", "answer": ["Gravity"]}
-{"id": "science-022", "title": "Science fact 22", "category": "Science", "difficulty": "Core", "prompt": "Name the force keeping planets in orbit.", "answer": ["Gravity"]}
-{"id": "science-023", "title": "Science fact 23", "category": "Science", "difficulty": "Core", "prompt": "What is the galaxy containing our solar system?", "answer": ["Milky Way"]}
-{"id": "science-024", "title": "Science fact 24", "category": "Science", "difficulty": "Core", "prompt": "Name the galaxy containing our solar system.", "answer": ["Milky Way"]}
-{"id": "science-025", "title": "Science fact 25", "category": "Science", "difficulty": "Core", "prompt": "What is the organ that pumps blood?", "answer": ["Heart"]}
-{"id": "science-026", "title": "Science fact 26", "category": "Science", "difficulty": "Core", "prompt": "Name the organ that pumps blood.", "answer": ["Heart"]}
-{"id": "science-027", "title": "Science fact 27", "category": "Science", "difficulty": "Core", "prompt": "What is the largest human organ?", "answer": ["Skin"]}
-{"id": "science-028", "title": "Science fact 28", "category": "Science", "difficulty": "Core", "prompt": "Name the largest human organ.", "answer": ["Skin"]}
-{"id": "science-029", "title": "Science fact 29", "category": "Science", "difficulty": "Core", "prompt": "What is the molecule carrying genetic instructions?", "answer": ["DNA"]}
-{"id": "science-030", "title": "Science fact 30", "category": "Science", "difficulty": "Core", "prompt": "Name the molecule carrying genetic instructions.", "answer": ["DNA"]}
-{"id": "science-031", "title": "Science fact 31", "category": "Science", "difficulty": "Core", "prompt": "What is the basic unit of life?", "answer": ["Cell"]}
-{"id": "science-032", "title": "Science fact 32", "category": "Science", "difficulty": "Core", "prompt": "Name the basic unit of life.", "answer": ["Cell"]}
-{"id": "science-033", "title": "Science fact 33", "category": "Science", "difficulty": "Core", "prompt": "What is the process plants use to make food?", "answer": ["Photosynthesis"]}
-{"id": "science-034", "title": "Science fact 34", "category": "Science", "difficulty": "Core", "prompt": "Name the process plants use to make food.", "answer": ["Photosynthesis"]}
-{"id": "science-035", "title": "Science fact 35", "category": "Science", "difficulty": "Core", "prompt": "What is the cell structure that contains DNA?", "answer": ["Nucleus"]}
-{"id": "science-036", "title": "Science fact 36", "category": "Science", "difficulty": "Core", "prompt": "Name the cell structure that contains DNA.", "answer": ["Nucleus"]}
-{"id": "science-037", "title": "Science fact 37", "category": "Science", "difficulty": "Core", "prompt": "What is the SI unit of force?", "answer": ["Newton"]}
-{"id": "science-038", "title": "Science fact 38", "category": "Science", "difficulty": "Core", "prompt": "Name the SI unit of force.", "answer": ["Newton"]}
-{"id": "science-039", "title": "Science fact 39", "category": "Science", "difficulty": "Core", "prompt": "What is the SI unit of electric current?", "answer": ["Ampere"]}
-{"id": "science-040", "title": "Science fact 40", "category": "Science", "difficulty": "Core", "prompt": "Name the SI unit of electric current.", "answer": ["Ampere"]}
-{"id": "science-041", "title": "Science fact 41", "category": "Science", "difficulty": "Core", "prompt": "What is the bending of light?", "answer": ["Refraction"]}
-{"id": "science-042", "title": "Science fact 42", "category": "Science", "difficulty": "Core", "prompt": "Name the bending of light.", "answer": ["Refraction"]}
-{"id": "science-043", "title": "Science fact 43", "category": "Science", "difficulty": "Core", "prompt": "What is the liquid-to-gas change?", "answer": ["Evaporation"]}
-{"id": "science-044", "title": "Science fact 44", "category": "Science", "difficulty": "Core", "prompt": "Name the liquid-to-gas change.", "answer": ["Evaporation"]}
-{"id": "science-045", "title": "Science fact 45", "category": "Science", "difficulty": "Core", "prompt": "What is the cloud type associated with thunderstorms?", "answer": ["Cumulonimbus"]}
-{"id": "science-046", "title": "Science fact 46", "category": "Science", "difficulty": "Core", "prompt": "Name the cloud type associated with thunderstorms.", "answer": ["Cumulonimbus"]}
-{"id": "science-047", "title": "Science fact 47", "category": "Science", "difficulty": "Core", "prompt": "What is the molten rock below Earth’s surface?", "answer": ["Magma"]}
-{"id": "science-048", "title": "Science fact 48", "category": "Science", "difficulty": "Core", "prompt": "Name the molten rock below Earth’s surface.", "answer": ["Magma"]}
-{"id": "science-049", "title": "Science fact 49", "category": "Science", "difficulty": "Core", "prompt": "What is the electrically neutral atomic particle?", "answer": ["Neutron"]}
-{"id": "science-050", "title": "Science fact 50", "category": "Science", "difficulty": "Core", "prompt": "Name the electrically neutral atomic particle.", "answer": ["Neutron"]}
+{"id": "science-001", "title": "Science question 1", "category": "Science", "difficulty": "Core", "prompt": "What is the chemical symbol for gold?", "answer": ["Au"]}
+{"id": "science-002", "title": "Science question 2", "category": "Science", "difficulty": "Core", "prompt": "What is the chemical symbol for sodium?", "answer": ["Na"]}
+{"id": "science-003", "title": "Science question 3", "category": "Science", "difficulty": "Core", "prompt": "What is the chemical symbol for iron?", "answer": ["Fe"]}
+{"id": "science-004", "title": "Science question 4", "category": "Science", "difficulty": "Core", "prompt": "What is the chemical symbol for potassium?", "answer": ["K"]}
+{"id": "science-005", "title": "Science question 5", "category": "Science", "difficulty": "Core", "prompt": "What is the chemical symbol for silver?", "answer": ["Ag"]}
+{"id": "science-006", "title": "Science question 6", "category": "Science", "difficulty": "Core", "prompt": "Which gas do plants absorb from the air for photosynthesis?", "answer": ["Carbon dioxide", "CO2"]}
+{"id": "science-007", "title": "Science question 7", "category": "Science", "difficulty": "Core", "prompt": "Which gas do humans need to breathe to survive?", "answer": ["Oxygen", "O2"]}
+{"id": "science-008", "title": "Science question 8", "category": "Science", "difficulty": "Core", "prompt": "What is the chemical formula for water?", "answer": ["H2O"]}
+{"id": "science-009", "title": "Science question 9", "category": "Science", "difficulty": "Core", "prompt": "Which planet is closest to the Sun?", "answer": ["Mercury"]}
+{"id": "science-010", "title": "Science question 10", "category": "Science", "difficulty": "Core", "prompt": "What is the largest planet in our solar system?", "answer": ["Jupiter"]}
+{"id": "science-011", "title": "Science question 11", "category": "Science", "difficulty": "Core", "prompt": "Which planet is known as the Red Planet?", "answer": ["Mars"]}
+{"id": "science-012", "title": "Science question 12", "category": "Science", "difficulty": "Core", "prompt": "Which planet has the most prominent ring system?", "answer": ["Saturn"]}
+{"id": "science-013", "title": "Science question 13", "category": "Science", "difficulty": "Core", "prompt": "How many planets are in our solar system?", "answer": ["8", "eight"]}
+{"id": "science-014", "title": "Science question 14", "category": "Science", "difficulty": "Core", "prompt": "What is the hardest naturally occurring mineral?", "answer": ["Diamond"]}
+{"id": "science-015", "title": "Science question 15", "category": "Science", "difficulty": "Core", "prompt": "Which part of a cell contains most of its genetic material?", "answer": ["Nucleus"]}
+{"id": "science-016", "title": "Science question 16", "category": "Science", "difficulty": "Core", "prompt": "Which organelle is known as the powerhouse of the cell?", "answer": ["Mitochondria", "Mitochondrion"]}
+{"id": "science-017", "title": "Science question 17", "category": "Science", "difficulty": "Core", "prompt": "Which molecule carries genetic information in most living things?", "answer": ["DNA", "Deoxyribonucleic acid"]}
+{"id": "science-018", "title": "Science question 18", "category": "Science", "difficulty": "Core", "prompt": "What force keeps the planets in orbit around the Sun?", "answer": ["Gravity", "Gravitation"]}
+{"id": "science-019", "title": "Science question 19", "category": "Science", "difficulty": "Core", "prompt": "At what temperature in degrees Celsius does water boil at sea level?", "answer": ["100"]}
+{"id": "science-020", "title": "Science question 20", "category": "Science", "difficulty": "Core", "prompt": "At what temperature in degrees Celsius does water freeze?", "answer": ["0", "zero"]}
+{"id": "science-021", "title": "Science question 21", "category": "Science", "difficulty": "Core", "prompt": "What is the SI unit of force?", "answer": ["Newton", "N"]}
+{"id": "science-022", "title": "Science question 22", "category": "Science", "difficulty": "Core", "prompt": "What is the SI unit of electric current?", "answer": ["Ampere", "Amp", "A"]}
+{"id": "science-023", "title": "Science question 23", "category": "Science", "difficulty": "Core", "prompt": "What is the unit of electrical resistance?", "answer": ["Ohm"]}
+{"id": "science-024", "title": "Science question 24", "category": "Science", "difficulty": "Core", "prompt": "Which gas makes up most of Earth's atmosphere?", "answer": ["Nitrogen", "N2"]}
+{"id": "science-025", "title": "Science question 25", "category": "Science", "difficulty": "Core", "prompt": "What is the atomic number of carbon?", "answer": ["6", "six"]}
+{"id": "science-026", "title": "Science question 26", "category": "Science", "difficulty": "Core", "prompt": "How many bones are in the adult human body?", "answer": ["206"]}
+{"id": "science-027", "title": "Science question 27", "category": "Science", "difficulty": "Core", "prompt": "Which organ pumps blood through the human body?", "answer": ["Heart"]}
+{"id": "science-028", "title": "Science question 28", "category": "Science", "difficulty": "Core", "prompt": "What is the largest organ of the human body?", "answer": ["Skin"]}
+{"id": "science-029", "title": "Science question 29", "category": "Science", "difficulty": "Core", "prompt": "Which blood cells carry oxygen?", "answer": ["Red blood cells", "Erythrocytes"]}
+{"id": "science-030", "title": "Science question 30", "category": "Science", "difficulty": "Core", "prompt": "Is a frog a mammal, amphibian, reptile or bird?", "answer": ["Amphibian"]}
+{"id": "science-031", "title": "Science question 31", "category": "Science", "difficulty": "Core", "prompt": "What are animals that eat only plants called?", "answer": ["Herbivores", "Herbivore"]}
+{"id": "science-032", "title": "Science question 32", "category": "Science", "difficulty": "Core", "prompt": "By what process do plants make food from sunlight?", "answer": ["Photosynthesis"]}
+{"id": "science-033", "title": "Science question 33", "category": "Science", "difficulty": "Core", "prompt": "Which subatomic particle has a negative charge?", "answer": ["Electron"]}
+{"id": "science-034", "title": "Science question 34", "category": "Science", "difficulty": "Core", "prompt": "Which subatomic particle has no electric charge?", "answer": ["Neutron"]}
+{"id": "science-035", "title": "Science question 35", "category": "Science", "difficulty": "Core", "prompt": "What is the pH of pure water at 25 degrees Celsius?", "answer": ["7", "seven"]}
+{"id": "science-036", "title": "Science question 36", "category": "Science", "difficulty": "Core", "prompt": "Which scientist developed the theory of general relativity?", "answer": ["Albert Einstein", "Einstein"]}
+{"id": "science-037", "title": "Science question 37", "category": "Science", "difficulty": "Core", "prompt": "Who formulated the three laws of motion?", "answer": ["Isaac Newton", "Newton"]}
+{"id": "science-038", "title": "Science question 38", "category": "Science", "difficulty": "Core", "prompt": "Who proposed evolution by natural selection?", "answer": ["Charles Darwin", "Darwin"]}
+{"id": "science-039", "title": "Science question 39", "category": "Science", "difficulty": "Core", "prompt": "What is the lightest chemical element?", "answer": ["Hydrogen", "H"]}
+{"id": "science-040", "title": "Science question 40", "category": "Science", "difficulty": "Core", "prompt": "Which noble gas glows red-orange in advertising signs?", "answer": ["Neon"]}
+{"id": "science-041", "title": "Science question 41", "category": "Science", "difficulty": "Core", "prompt": "Which layer of Earth's atmosphere contains the ozone layer?", "answer": ["Stratosphere"]}
+{"id": "science-042", "title": "Science question 42", "category": "Science", "difficulty": "Core", "prompt": "What is the name of the galaxy that contains our solar system?", "answer": ["Milky Way"]}
+{"id": "science-043", "title": "Science question 43", "category": "Science", "difficulty": "Core", "prompt": "Which star is at the centre of our solar system?", "answer": ["Sun", "The Sun"]}
+{"id": "science-044", "title": "Science question 44", "category": "Science", "difficulty": "Core", "prompt": "What is the outermost layer of the Earth called?", "answer": ["Crust"]}
+{"id": "science-045", "title": "Science question 45", "category": "Science", "difficulty": "Core", "prompt": "Which type of rock forms when magma or lava cools?", "answer": ["Igneous", "Igneous rock"]}
+{"id": "science-046", "title": "Science question 46", "category": "Science", "difficulty": "Core", "prompt": "Which vitamin does the skin produce in sunlight?", "answer": ["Vitamin D", "D"]}
+{"id": "science-047", "title": "Science question 47", "category": "Science", "difficulty": "Core", "prompt": "What is the study of living organisms called?", "answer": ["Biology"]}
+{"id": "science-048", "title": "Science question 48", "category": "Science", "difficulty": "Core", "prompt": "What is the chemical name for table salt?", "answer": ["Sodium chloride", "NaCl"]}
+{"id": "science-049", "title": "Science question 49", "category": "Science", "difficulty": "Core", "prompt": "What kind of energy is stored in a stretched spring?", "answer": ["Elastic potential energy", "Potential energy", "Elastic energy"]}
+{"id": "science-050", "title": "Science question 50", "category": "Science", "difficulty": "Core", "prompt": "Which element has the chemical symbol O?", "answer": ["Oxygen"]}

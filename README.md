@@ -1,6 +1,9 @@
 # Benchmark Atlas
 
-A self-contained common-facts benchmark suite with an interactive dashboard and documented JSON API.
+A self-contained benchmark suite for local language models, with a live dashboard, a fair answer checker and a JSON API.
+Point it at any Ollama or OpenAI-compatible model and watch every question, every thinking token and every answer as the run happens.
+
+**v2:** 500 questions in 10 categories, smarter scoring, live token telemetry, a leaderboard, and saved run history.
 
 ## Run
 
@@ -9,38 +12,91 @@ py -m pip install -r requirements.txt
 py -m uvicorn server:app --host 127.0.0.1 --port 8000
 ```
 
-Open `http://127.0.0.1:8000`. The dashboard displays live health data and includes an API-ready control. API documentation is at `/docs`.
+Open `http://127.0.0.1:8000`. Open **Client settings**, pick a model (Ollama models are discovered automatically), and press **Run all 50** on a
+category. API documentation is at `/docs`.
 
-## Windows executable
+The Windows build (`dist/BenchmarkAtlas.exe`) starts the same app and opens the dashboard; `BenchmarkAtlas.exe --port 8080` picks a port.
 
-The distributable is `dist/BenchmarkAtlas.exe`. Double-click it to start the local product (it opens the dashboard automatically), or run `BenchmarkAtlas.exe --port 8080` from a terminal.
+## The suite (v2)
+
+| Category | What it tests | Scoring |
+|---|---|---|
+| History | people, events, dates, documents | words |
+| Science | elements, planets, the body, units | words |
+| Geography | capitals, rivers, mountains, oceans | words |
+| Civics | U.S. government, amendments, offices | words |
+| Mathematics | arithmetic, algebra, geometry | words |
+| Computing | acronyms, protocols, data structures | words |
+| Literature | authors, works, literary devices | words |
+| Reasoning | multi-step word problems | words |
+| Logic | deduction, sequences, analogies, liars and truth-tellers | words |
+| Agentic Tool Calling | choose the right tool and arguments from 15 tools | tool |
+
+Every category has 50 **distinct** questions (v1 asked 25 facts twice). Each question lists every accepted spelling of its answer.
+
+### How answers are scored
+
+Exact string matching marks good answers wrong ("Legislative" vs "Legislative branch"), so v2 scores meaning, not spelling:
+
+- **Points per correct word.** The score is the share of the expected answer's content words found in the reply. Case, punctuation,
+  filler words (the, a, of) and plural "s" are ignored.
+- **Words the question already says are implied.** For "Which branch makes federal laws?", "Legislative" earns full marks.
+- **Numbers in any form.** `13th` = `Thirteenth`, `twenty-sixth` = `26th`, `six years` = `6 years`, `1,000` = `1000`, `79.20` = `79.2`,
+  `H₂O` = `H2O`.
+- **Acronyms** count as the full answer (`IaaS`), except when the question itself is the acronym ("What does RAM stand for?").
+- **Choice questions** (yes/no, true/false, lists, names in the question) score 0 if the reply also names a wrong option, so echoing the
+  question or listing every option never passes.
+- **Tool calls** (`scoring: "tool"`): the tool name must be exact, then points per correct argument value. Positional calls are mapped by
+  the tool's signature in the question, and free-text arguments (search queries) are checked by their key words.
+- The old **exact-match** score is still recorded beside every answer for comparison.
+
+`python tests/test_scoring.py` checks these rules and confirms every listed answer scores itself 100%.
+
+## Live dashboard
+
+While a run is going, the **Live run** tab (top right) opens it, even after a page reload:
+
+- the question being asked, with an elapsed timer;
+- the model's thinking as it streams, its internal conclusion if it reports one, and the visible answer forming token by token;
+- time to first token (any token, and the first visible answer token), tokens per second for each phase, and **cold vs warm**
+  answers (model load time);
+- per answer: tokens in, thinking tokens, visible tokens, latency, word or tool score and exact-match score, with the full thinking
+  in an expandable block.
+
+Finished runs are saved (`%APPDATA%/BenchmarkAtlas/runs.json`) and **re-scored with the current answer key and scorer** when the app
+starts, so old runs stay comparable as scoring improves. The **leaderboard** shows each model's latest full result per category.
+**Export JSON** downloads a run including its per-token timeline.
 
 ## API
 
-- `GET /api/health` — service state and uptime
-- `GET /api/benchmarks` — full benchmark library (optional `?category=Science`)
-- `GET /api/benchmarks/{id}` — an individual benchmark
-- `POST /api/benchmarks/{id}/score` — score a comma-separated submission: `{"answer":"Mercury, Venus, ..."}`
+| Method | Path | |
+|---|---|---|
+| GET | `/api/health` | service state and uptime |
+| GET | `/api/benchmarks` | all questions (optional `?category=Science`) |
+| GET | `/api/benchmarks/{id}` | one question |
+| POST | `/api/benchmarks/{id}/score` | score an answer: `{"answer": "..."}` -> word/tool score and exact-match score |
+| POST | `/api/runs` | start a category run: `{"category": "Logic"}` |
+| GET | `/api/runs` | run summaries |
+| GET | `/api/runs/{id}` | one run with its results (`?full=1` adds per-token timelines) |
+| DELETE | `/api/runs/{id}` | cancel a run |
+| GET | `/api/leaderboard` | latest full results per model |
+| GET/POST | `/api/config` | repository URL, model endpoint, model name |
 
-## Ollama model client
+## Model clients
 
-Benchmark Atlas defaults to Ollama at `http://127.0.0.1:11434/api/chat`. Open **Client settings** to automatically discover installed Ollama models, choose one, and save. Settings persist in `%APPDATA%/BenchmarkAtlas/settings.json`. OpenAI-compatible servers are also supported by entering their full chat-completions endpoint.
+Defaults to Ollama at `http://127.0.0.1:11434/api/chat`. Ollama endpoints are **streamed** so every token is timed. Any
+OpenAI-compatible chat-completions endpoint also works (one request per question, usage tokens recorded). Settings persist in
+`%APPDATA%/BenchmarkAtlas/settings.json`.
 
 ## Benchmark repository format
 
-The `benchmarks/` folder is repository-ready: each category has its own directory and a JSONL file with 50 entries. `benchmarks/manifest.json` is the discovery index. The library currently includes History, Science, Geography, Civics, Mathematics, Computing, and Literature (350 questions total). Newer manifest entries may include a `references` array of authoritative sources used to verify the pack.
-
-Each JSONL row uses the stable `benchmark-atlas-jsonl/v1` contract:
+`benchmarks/` holds one folder per category with a 50-row `core.jsonl`, and `benchmarks/manifest.json` indexes them. Rows use the
+`benchmark-atlas-jsonl/v1` schema, plus an optional `scoring` field:
 
 ```json
-{"id":"mathematics-001","title":"Mathematics question 1","category":"Mathematics","difficulty":"Core","prompt":"What is 12 multiplied by 12?","answer":["144"]}
+{"id":"civics-020","title":"Civics question 20","category":"Civics","difficulty":"Core","prompt":"Which amendment abolished slavery?","answer":["Thirteenth Amendment","13th Amendment"]}
 ```
 
-Run `python tools/build_packs.py` to regenerate the bundled packs and manifest. The generator asserts exactly 50 records per pack.
-
-To have the client pull packs from GitHub instead of its bundled copy, set `BENCHMARK_REPOSITORY_URL` to the repository's raw-content root, then run the app. For example:
-
-```powershell
-$env:BENCHMARK_REPOSITORY_URL = "https://raw.githubusercontent.com/OWNER/benchmark-atlas-data/main/benchmarks"
-.\dist\BenchmarkAtlas.exe
-```
+`python tools/build_packs.py` regenerates every pack, the manifest and the offline fallback `data/benchmarks.json`, and checks that each
+category has 50 distinct questions. To load packs from GitHub instead of the bundled copy, set `BENCHMARK_REPOSITORY_URL` to the raw
+root of a `benchmarks/` folder (the default is this repository's `master` branch).
