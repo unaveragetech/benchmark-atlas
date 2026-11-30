@@ -42,6 +42,7 @@ MODEL_NAME = os.getenv("MODEL_NAME", saved_settings.get("model_name", ""))
 started = time.time()
 api_enabled = True
 RUNS = {}
+RUNS_FILE = Path(os.getenv("APPDATA", Path.home())) / "BenchmarkAtlas" / "runs.json"
 RUNS_LOCK = threading.Lock()
 
 app = FastAPI(title="Benchmark Atlas API", version="1.0.0", description="A practical common-facts benchmark API.")
@@ -57,6 +58,149 @@ def load_benchmarks():
         return [json.loads(line) for path in PACKS_DIR.glob("*/*.jsonl")
                 for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
     return json.loads(DATA_FILE.read_text(encoding="utf-8"))
+
+
+STOP_WORDS = {"the", "a", "an", "of", "and", "to", "in", "is", "it", "its"}
+NUMBER_WORDS = {w: str(i) for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen "
+                                                  "fifteen sixteen seventeen eighteen nineteen twenty".split())}
+
+
+ORDINAL_WORDS = {w: f"{i}th" for i, w in enumerate(
+    "zeroth first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth "
+    "sixteenth seventeenth eighteenth nineteenth twentieth".split())}
+ORDINAL_WORDS.update(first="1th", second="2th", third="3th")          # 1st/2nd/3rd are normalised to the same "Nth" form below
+TENS = {"twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90}
+UNITS = {w: i for i, w in enumerate("zero one two three four five six seven eight nine".split())}
+UNIT_ORD = {w: i for i, w in enumerate("zeroth first second third fourth fifth sixth seventh eighth ninth".split())}
+
+
+def numbers(text):
+    """'1,000' -> '1000', '79.20' -> '79.2', '5.0' -> '5'; Unicode forms folded first ('H₂O' -> 'H2O', '²' -> '2')."""
+    import unicodedata
+    text = unicodedata.normalize("NFKC", text)
+    text = re.sub(r"(?<=\d),(?=\d{3}\b)", "", text)
+    return re.sub(r"\b(\d+)\.(\d*?)0+\b", lambda m: m.group(1) + ("." + m.group(2) if m.group(2) else ""), text)
+
+
+def _compounds(text):
+    """'twenty-sixth' -> '26th', 'thirty five' -> '35' (before splitting into words)."""
+    def ordinal(m):
+        return f"{TENS[m.group(1)] + UNIT_ORD[m.group(2)]}th"
+    def cardinal(m):
+        return str(TENS[m.group(1)] + UNITS[m.group(2)])
+    tens = "|".join(TENS)
+    text = numbers(text)
+    text = re.sub(rf"\b({tens})[- ]({'|'.join(UNIT_ORD)})\b", ordinal, text)
+    return re.sub(rf"\b({tens})[- ]({'|'.join(UNITS)})\b", cardinal, text)
+
+
+def words(text):
+    """Normalised content words: casefold, punctuation removed, filler words dropped, number and ordinal words -> digits
+    ('thirteenth' / '13th' -> '13th', 'six' -> '6'), plural 's' trimmed."""
+    out = []
+    for w in re.findall(r"[0-9]+(?:st|nd|rd|th)?(?:\.[0-9]+)?|[^\W_]+", _compounds(text.casefold())):
+        w = re.sub(r"^([0-9]+)(st|nd|rd|th)$", r"\1th", w)
+        w = ORDINAL_WORDS.get(w, NUMBER_WORDS.get(w, w))
+        if w in STOP_WORDS:
+            continue
+        if len(w) > 3 and w.endswith("s") and not w.endswith("ss"):
+            w = w[:-1]
+        out.append(w)
+    return out
+
+
+def acronym(text):
+    """Initials of every word: 'Infrastructure as a Service' -> 'iaas'."""
+    return "".join(w[0] for w in re.findall(r"[^\W_]+", text.casefold()))
+
+
+def options(question):
+    """Candidate answers a choice-style question offers: yes/no, true/false, items of comma/'or' lists, names, numbers."""
+    opts = {"yes", "no", "true", "false"}
+    item = r"[\w'.-]+(?: [\w'.-]+){0,2}"                   # a list item: one to three short words
+    last = r"[\w'.-]+"                                      # the item after 'or'/'and' is one word
+    lists = (rf"{item}(?:,\s*{item}){{2,}}(?:,?\s*(?:or|and)\s+{last})?"     # a, b, c (or d)
+             rf"|{item}(?:,\s*{item})*,?\s*\b(?:or|and)\s+{last}")          # a or b / a, b and c
+    for seg in re.findall(lists, question):
+        for part in re.split(r",|\bor\b|\band\b", seg):
+            opts.update(words(part)[-1:])                  # last word of each list item
+    for sent in re.split(r"[.?!:]\s+", question):         # capitalised names, skipping each sentence's first word
+        opts.update(w.casefold() for w in re.findall(r"(?<!^)\b[A-Z][a-z]*\b", sent.strip()))
+    opts.update(re.findall(r"\d+(?:\.\d+)?", numbers(question)))
+    return opts
+
+
+def word_score(expected, response, question=""):
+    """Points per correct word, tolerant of harmless variation:
+      * the share of the expected answer's content words found in the response (best over the accepted answers);
+      * words the question already names are implied, not required: for 'the longest river ...', 'Amazon' answers 'Amazon River';
+      * number/ordinal spellings match ('13th' = 'Thirteenth', 'twenty-sixth' = '26th', 'six years' = '6 years');
+      * the expected answer's acronym counts as the full answer ('IaaS' for 'Infrastructure as a Service'), unless the question
+        already contains it ('RAM' does not answer 'What does RAM stand for?');
+      * symbol answers ('{') are compared as written."""
+    got = set(words(response))
+    asked = set(words(question))
+    reply = re.sub(r"[^\w]", "", response.casefold())
+    best = 0.0
+    for e in expected:
+        ew = words(e)
+        if not ew:                                         # symbols only
+            best = max(best, float(response.strip().strip(".").strip() == e.strip()))
+            continue
+        need = [w for w in ew if w not in asked]           # words the question already names are implied
+        if not need:                                       # choice question: the answer is one of the question's own options,
+            wrong = (options(question) - set(ew)) & got    # so naming any other option (or echoing the question) scores 0
+            best = max(best, 0.0 if wrong else sum(w in got for w in ew) / len(ew))
+            continue
+        best = max(best, sum(w in got for w in need) / len(need))
+        if len(ew) > 1 and reply and reply == acronym(e) and reply not in asked:    # not when the question itself is the acronym
+            best = 1.0
+    return round(best * 100)
+
+
+CALL = re.compile(r"([A-Za-z_][\w.]*)\s*\(")
+ARG = re.compile(r"(\w+)\s*=\s*(\"[^\"]*\"|'[^']*'|[^,)]+)")
+
+
+def tool_score(expected, response, question=""):
+    """Tool calls: the first call in the response must name the right tool (else 0); then points per expected argument whose value
+    words all appear in the response's value for that argument (best over the accepted calls)."""
+    response = numbers(response)
+    m = CALL.search(response)
+    if not m:
+        return 0
+    name = m.group(1).split(".")[-1].casefold()
+    got = {k.casefold(): v.strip().strip("\"'") for k, v in ARG.findall(response[m.end():])}
+    best = 0.0
+    for e in expected:
+        em = CALL.search(e)
+        if not em or em.group(1).casefold() != name:
+            continue
+        args = {k.casefold(): v.strip().strip("\"'") for k, v in ARG.findall(e[em.end():])}
+        if not args:
+            best = 1.0; continue
+        if not got:                                        # positional call: map values by the tool's signature in the question
+            inner = response[m.end():].rsplit(")", 1)[0]
+            vals = [v.strip().strip("\"'") for v in re.findall(r"\"[^\"]*\"|'[^']*'|[^,]+", inner)]
+            sig = re.search(rf"\b{re.escape(name)}\s*\(([^)]*)\)", question, re.I)
+            params = [p.strip().casefold() for p in sig.group(1).split(",")] if sig else list(args)
+            got = dict(zip(params, vals)) if len(vals) > 1 or len(args) > 1 else {next(iter(args)): inner.strip().strip("\"'")}
+        ok = 0
+        for k, v in args.items():
+            need, have = set(words(v)) or {v.casefold()}, set(words(got.get(k, ""))) or {got.get(k, "").casefold()}
+            ok += need <= have
+        best = max(best, ok / len(args))
+    return round(best * 100)
+
+
+def score_item(item, response):
+    if item.get("scoring") == "tool":
+        return tool_score(item["answer"], response, item.get("prompt", ""))
+    return word_score(item["answer"], response, item.get("prompt", ""))
+
+
+def exact_score(expected, response):
+    return 100 if response.strip().casefold() in {e.strip().casefold() for e in expected} else 0
 
 
 class Answer(BaseModel):
@@ -166,17 +310,79 @@ def run_model(benchmark_id: str):
     return {"answer": answer, "benchmark_id": benchmark_id}
 
 
-def call_model(item):
+def call_model(item, live=None):
+    """-> (answer text, meta).  Ollama-style endpoints are streamed so every token is timed: time to first token (any / thinking /
+    visible answer), tokens and tokens per second per phase, cold vs warm (model load time), and a per-token timeline.
+    live(dict) is called as tokens arrive, so the dashboard can show the answer forming.  Other endpoints: one non-streamed call."""
     if not MODEL_ENDPOINT or not MODEL_NAME:
         raise RuntimeError("Configure and select a model first.")
     payload = {"model": MODEL_NAME, "messages": [
         {"role": "system", "content": "Answer only with the requested fact. Do not explain."},
-        {"role": "user", "content": item["prompt"]}], "temperature": 0, "stream": False}
+        {"role": "user", "content": item["prompt"]}], "temperature": 0, "stream": "/api/chat" in MODEL_ENDPOINT}
     request = Request(MODEL_ENDPOINT, data=json.dumps(payload).encode(),
                       headers={"Content-Type": "application/json"}, method="POST")
-    response = json.loads(urlopen(request, timeout=90).read())
-    return (response["message"]["content"] if "message" in response
-            else response["choices"][0]["message"]["content"]).strip()
+    t0 = time.perf_counter()
+    if not payload["stream"]:
+        response = json.loads(urlopen(request, timeout=90).read())
+        msg = response["choices"][0]["message"] if "choices" in response else response["message"]
+        usage = response.get("usage") or {}
+        return (msg.get("content") or "").strip(), {
+            "prompt_tokens": usage.get("prompt_tokens"), "output_tokens": usage.get("completion_tokens"),
+            "thinking_tokens": (usage.get("completion_tokens_details") or {}).get("reasoning_tokens"),
+            "thinking": msg.get("reasoning_content") or ""}
+    content, thinking, internal, canvas = "", "", "", ""
+    first, counts, span, timeline, final = {}, {"thinking": 0, "internal": 0, "visible": 0}, {}, [], {}
+    last_live = 0.0
+    with urlopen(request, timeout=180) as resp:
+        for raw in resp:
+            if not raw.strip():
+                continue
+            ev = json.loads(raw)
+            t = time.perf_counter() - t0
+            msg, ab = ev.get("message") or {}, ev.get("allby") or {}
+            phase = None
+            if msg.get("thinking"):
+                thinking += msg["thinking"]; phase = "thinking"
+            if ab.get("phase") == "brain_answer":
+                internal += ab.get("token") or ""; phase = "internal"
+            if ab.get("phase") == "body":
+                canvas = ab.get("canvas") or canvas; phase = "visible"
+            if msg.get("content"):
+                content += msg["content"]
+                phase = phase or "visible"
+            if phase:
+                counts[phase] += 1
+                first.setdefault(phase, t); first.setdefault("any", t)
+                span[phase] = t
+                timeline.append([round(t * 1000), phase])
+            if ev.get("done"):
+                final = ev
+                break
+            if live and t - last_live > 0.15:
+                last_live = t
+                live({"elapsed_ms": round(t * 1000), "thinking": thinking[-1500:], "internal": internal, "canvas": canvas or content,
+                      "counts": dict(counts), "ttft_ms": round(first["any"] * 1000) if "any" in first else None,
+                      "tps": round(sum(counts.values()) / t, 1) if t > 0 else None})
+    total = time.perf_counter() - t0
+    ab = final.get("allby") or {}
+    stats = ab.get("stats") or {}
+    answer = (ab.get("answer") if ab.get("answer") is not None else content).strip()
+    def rate(ph):
+        if counts[ph] < 2 or ph not in first:
+            return None
+        dt = span[ph] - first[ph]
+        return round((counts[ph] - 1) / dt, 1) if dt > 0 else None
+    load_s = (final.get("load_duration") or 0) / 1e9
+    meta = {"prompt_tokens": final.get("prompt_eval_count"), "output_tokens": final.get("eval_count"),
+            "thinking_tokens": stats.get("thinking_tokens", counts["thinking"]), "internal_tokens": counts["internal"],
+            "visible_tokens": stats.get("answer_tokens", counts["visible"]), "body_passes": stats.get("body_passes"),
+            "ttft_ms": round(first["any"] * 1000) if "any" in first else None,
+            "ttft_thinking_ms": round(first["thinking"] * 1000) if "thinking" in first else None,
+            "ttft_visible_ms": round(first["visible"] * 1000) if "visible" in first else None,
+            "thinking_tps": rate("thinking"), "internal_tps": rate("internal"), "visible_tps": rate("visible"),
+            "load_ms": round(load_s * 1000), "cold": load_s > 0.5 or bool(stats.get("cold")), "approach": stats.get("approach"),
+            "generate_s": total, "thinking": thinking, "internal": internal, "timeline": timeline}
+    return answer, meta
 
 
 def run_category_job(run_id, category):
@@ -190,14 +396,22 @@ def run_category_job(run_id, category):
                 RUNS[run_id]["finished_at"] = datetime.now(timezone.utc).isoformat()
                 return
         question_started = time.perf_counter()
+        with RUNS_LOCK:
+            RUNS[run_id]["current"] = {"id": item["id"], "prompt": item["prompt"], "started_epoch": time.time()}
         try:
-            response = call_model(item)
-            expected = [value.strip().casefold() for value in item["answer"]]
-            provided = [value.strip().casefold() for value in re.split(r"[;\n,]+", response) if value.strip()]
-            correct = sum(a == b for a, b in zip(expected, provided))
+            def live(state, run_id=run_id, item=item):
+                with RUNS_LOCK:
+                    cur = RUNS[run_id].get("current")
+                    if cur and cur.get("id") == item["id"]:
+                        cur.update(state)
+            response, meta = call_model(item, live)
             result = {"id": item["id"], "prompt": item["prompt"], "response": response,
-                      "expected": item["answer"], "score": round(correct / len(expected) * 100),
-                      "latency_ms": round((time.perf_counter() - question_started) * 1000)}
+                      "expected": item["answer"], "score": score_item(item, response), "scoring": item.get("scoring", "words"),
+                      "exact_score": exact_score(item["answer"], response),
+                      "latency_ms": round((time.perf_counter() - question_started) * 1000), **meta}
+            out = meta.get("output_tokens") or 0
+            result["tokens_per_sec"] = round(out / (meta.get("generate_s") or result["latency_ms"] / 1000), 1) if out else None
+            result["warm"] = not result.get("cold") and index > 1
         except Exception as exc:
             result = {"id": item["id"], "prompt": item["prompt"], "response": "",
                       "expected": item["answer"], "score": 0, "error": str(exc),
@@ -208,13 +422,74 @@ def run_category_job(run_id, category):
             job["completed"] = index
             job["score"] = round(sum(row["score"] for row in job["results"]) / index)
             job["correct"] = sum(row["score"] == 100 for row in job["results"])
+            job["exact_correct"] = sum(row.get("exact_score") == 100 for row in job["results"])
+            job["partial"] = sum(0 < row["score"] < 100 for row in job["results"])
             job["incorrect"] = index - job["correct"]
             job["average_latency_ms"] = round(sum(row["latency_ms"] for row in job["results"]) / index)
             elapsed = max(time.time() - job["started_epoch"], 0.001)
             job["questions_per_minute"] = round(index / elapsed * 60, 1)
+            job["current"] = None
+            job["tokens_in"] = sum(r.get("prompt_tokens") or 0 for r in job["results"])
+            job["tokens_out"] = sum(r.get("output_tokens") or 0 for r in job["results"])
+            job["tokens_thinking"] = sum(r.get("thinking_tokens") or 0 for r in job["results"])
+            rates = [r["tokens_per_sec"] for r in job["results"] if r.get("tokens_per_sec")]
+            job["avg_tokens_per_sec"] = round(sum(rates) / len(rates), 1) if rates else None
+            def avg(key, rows):
+                vals = [r[key] for r in rows if r.get(key) is not None]
+                return round(sum(vals) / len(vals)) if vals else None
+            warm = [r for r in job["results"] if r.get("warm")]
+            cold = [r for r in job["results"] if not r.get("warm")]
+            job["ttft_ms_avg"] = avg("ttft_ms", job["results"])
+            job["ttft_visible_ms_avg"] = avg("ttft_visible_ms", job["results"])
+            job["warm_latency_ms_avg"] = avg("latency_ms", warm)
+            job["cold_latency_ms_avg"] = avg("latency_ms", cold)
+            job["cold_count"] = len(cold)
+            job["thinking_tps_avg"] = avg("thinking_tps", job["results"])
     with RUNS_LOCK:
         RUNS[run_id]["status"] = "complete"
         RUNS[run_id]["finished_at"] = datetime.now(timezone.utc).isoformat()
+    save_runs()
+
+
+def save_runs():
+    """Finished runs persist across restarts (RUNS_FILE)."""
+    with RUNS_LOCK:
+        done = {k: v for k, v in RUNS.items() if v.get("status") in ("complete", "cancelled")}
+        RUNS_FILE.parent.mkdir(parents=True, exist_ok=True)
+        RUNS_FILE.write_text(json.dumps(done), encoding="utf-8")
+
+
+def rescore(job):
+    """Re-apply the current scorer to a stored run's responses, so old runs stay comparable when scoring improves."""
+    try:
+        key = {x["id"]: x for x in load_benchmarks()}            # current answer key, so corrected answers apply to old runs
+    except Exception:
+        key = {}
+    for r in job.get("results", []):
+        cur = key.get(r.get("id"))
+        if cur and cur.get("prompt") == r.get("prompt"):
+            r["expected"], r["scoring"] = cur["answer"], cur.get("scoring", "words")
+        r["score"] = score_item({"answer": r["expected"], "prompt": r.get("prompt") or "", "scoring": r.get("scoring")}, r.get("response") or "")
+        r["exact_score"] = exact_score(r["expected"], r.get("response") or "")
+    n = len(job.get("results", []))
+    if n:
+        job["score"] = round(sum(r["score"] for r in job["results"]) / n)
+        job["correct"] = sum(r["score"] == 100 for r in job["results"])
+        job["incorrect"] = n - job["correct"]
+        job["exact_correct"] = sum(r["exact_score"] == 100 for r in job["results"])
+        job["partial"] = sum(0 < r["score"] < 100 for r in job["results"])
+    return job
+
+
+def load_runs():
+    try:
+        for k, v in json.loads(RUNS_FILE.read_text(encoding="utf-8")).items():
+            RUNS[k] = rescore(v)
+    except (OSError, json.JSONDecodeError):
+        pass
+
+
+load_runs()
 
 
 @app.post("/api/runs")
@@ -236,15 +511,49 @@ def start_category_run(request: CategoryRun):
 
 
 @app.get("/api/runs/{run_id}")
-def category_run_status(run_id: str):
+def category_run_status(run_id: str, full: bool = False):
+    """One run with its results.  Per-token timelines are left out unless ?full=1 (they make live polling slow)."""
     if run_id not in RUNS:
         raise HTTPException(404, "Run not found")
-    return RUNS[run_id]
+    with RUNS_LOCK:
+        job = dict(RUNS[run_id])
+        if not full:
+            job["results"] = [{k: v for k, v in r.items() if k != "timeline"} for r in job["results"]]
+    return job
+
+
+@app.get("/api/leaderboard")
+def leaderboard():
+    """Each model's most recent completed run per category, totalled.  Models with every category run rank first."""
+    with RUNS_LOCK:
+        latest = {}
+        for j in RUNS.values():
+            if j.get("status") != "complete":
+                continue
+            key = (j["model"], j["category"])
+            if key not in latest or j["started_at"] > latest[key]["started_at"]:
+                latest[key] = j
+    cats = sorted({c for _, c in latest})
+    rows = {}
+    for (model, cat), j in latest.items():
+        r = rows.setdefault(model, {"model": model, "categories": {}, "correct": 0, "total": 0, "latency_ms": 0, "tokens_out": 0})
+        r["categories"][cat] = {"score": j["score"], "correct": j["correct"], "total": j["total"]}
+        r["correct"] += j["correct"]; r["total"] += j["total"]
+        r["latency_ms"] += j.get("average_latency_ms", 0) * j["total"]; r["tokens_out"] += j.get("tokens_out") or 0
+    out = []
+    for r in rows.values():
+        r["accuracy"] = round(100 * r["correct"] / r["total"], 1) if r["total"] else 0
+        r["avg_latency_ms"] = round(r.pop("latency_ms") / r["total"]) if r["total"] else None
+        r["complete"] = len(r["categories"]) == len(cats)
+        out.append(r)
+    out.sort(key=lambda r: (not r["complete"], -r["accuracy"]))
+    return {"categories": cats, "items": out}
 
 
 @app.get("/api/runs")
 def run_history():
-    runs = sorted(RUNS.values(), key=lambda item: item["started_at"], reverse=True)
+    with RUNS_LOCK:                                    # summaries only; open a run for its results
+        runs = sorted(({k: v for k, v in j.items() if k != "results"} for j in RUNS.values()), key=lambda item: item["started_at"], reverse=True)
     return {"count": len(runs), "items": runs}
 
 
@@ -283,12 +592,9 @@ def benchmark(benchmark_id: str):
 def score(benchmark_id: str, submission: Answer):
     for item in load_benchmarks():
         if item["id"] == benchmark_id:
-            expected = [x.strip().casefold() for x in item["answer"]]
-            separator = r"[;\n]+" if ";" in submission.answer or "\n" in submission.answer else r","
-            provided = [x.strip().casefold() for x in re.split(separator, submission.answer) if x.strip()]
-            correct = sum(a == b for a, b in zip(expected, provided))
-            return {"id": benchmark_id, "correct": correct, "total": len(expected),
-                    "score": round(correct / len(expected) * 100), "expected": item["answer"]}
+            sc = score_item(item, submission.answer)
+            return {"id": benchmark_id, "correct": int(sc == 100), "total": 1, "score": sc,
+                    "exact_score": exact_score(item["answer"], submission.answer), "expected": item["answer"]}
     raise HTTPException(404, "Benchmark not found")
 
 

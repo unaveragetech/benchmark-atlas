@@ -1,50 +1,50 @@
-{"id": "geography-001", "title": "Geography fact 1", "category": "Geography", "difficulty": "Core", "prompt": "What is the largest ocean?", "answer": ["Pacific Ocean"]}
-{"id": "geography-002", "title": "Geography fact 2", "category": "Geography", "difficulty": "Core", "prompt": "Name the largest ocean.", "answer": ["Pacific Ocean"]}
-{"id": "geography-003", "title": "Geography fact 3", "category": "Geography", "difficulty": "Core", "prompt": "What is the largest continent?", "answer": ["Asia"]}
-{"id": "geography-004", "title": "Geography fact 4", "category": "Geography", "difficulty": "Core", "prompt": "Name the largest continent.", "answer": ["Asia"]}
-{"id": "geography-005", "title": "Geography fact 5", "category": "Geography", "difficulty": "Core", "prompt": "What is the longest river in South America?", "answer": ["Amazon River"]}
-{"id": "geography-006", "title": "Geography fact 6", "category": "Geography", "difficulty": "Core", "prompt": "Name the longest river in South America.", "answer": ["Amazon River"]}
-{"id": "geography-007", "title": "Geography fact 7", "category": "Geography", "difficulty": "Core", "prompt": "What is the highest mountain above sea level?", "answer": ["Mount Everest"]}
-{"id": "geography-008", "title": "Geography fact 8", "category": "Geography", "difficulty": "Core", "prompt": "Name the highest mountain above sea level.", "answer": ["Mount Everest"]}
-{"id": "geography-009", "title": "Geography fact 9", "category": "Geography", "difficulty": "Core", "prompt": "What is the largest hot desert?", "answer": ["Sahara Desert"]}
-{"id": "geography-010", "title": "Geography fact 10", "category": "Geography", "difficulty": "Core", "prompt": "Name the largest hot desert.", "answer": ["Sahara Desert"]}
-{"id": "geography-011", "title": "Geography fact 11", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Japan?", "answer": ["Tokyo"]}
-{"id": "geography-012", "title": "Geography fact 12", "category": "Geography", "difficulty": "Core", "prompt": "Name the capital of Japan.", "answer": ["Tokyo"]}
-{"id": "geography-013", "title": "Geography fact 13", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Canada?", "answer": ["Ottawa"]}
-{"id": "geography-014", "title": "Geography fact 14", "category": "Geography", "difficulty": "Core", "prompt": "Name the capital of Canada.", "answer": ["Ottawa"]}
-{"id": "geography-015", "title": "Geography fact 15", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Australia?", "answer": ["Canberra"]}
-{"id": "geography-016", "title": "Geography fact 16", "category": "Geography", "difficulty": "Core", "prompt": "Name the capital of Australia.", "answer": ["Canberra"]}
-{"id": "geography-017", "title": "Geography fact 17", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Brazil?", "answer": ["Brasília"]}
-{"id": "geography-018", "title": "Geography fact 18", "category": "Geography", "difficulty": "Core", "prompt": "Name the capital of Brazil.", "answer": ["Brasília"]}
-{"id": "geography-019", "title": "Geography fact 19", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Egypt?", "answer": ["Cairo"]}
-{"id": "geography-020", "title": "Geography fact 20", "category": "Geography", "difficulty": "Core", "prompt": "Name the capital of Egypt.", "answer": ["Cairo"]}
-{"id": "geography-021", "title": "Geography fact 21", "category": "Geography", "difficulty": "Core", "prompt": "What is the largest country by area?", "answer": ["Russia"]}
-{"id": "geography-022", "title": "Geography fact 22", "category": "Geography", "difficulty": "Core", "prompt": "Name the largest country by area.", "answer": ["Russia"]}
-{"id": "geography-023", "title": "Geography fact 23", "category": "Geography", "difficulty": "Core", "prompt": "What is the boot-shaped country?", "answer": ["Italy"]}
-{"id": "geography-024", "title": "Geography fact 24", "category": "Geography", "difficulty": "Core", "prompt": "Name the boot-shaped country.", "answer": ["Italy"]}
-{"id": "geography-025", "title": "Geography fact 25", "category": "Geography", "difficulty": "Core", "prompt": "What is the country containing the Great Pyramids?", "answer": ["Egypt"]}
-{"id": "geography-026", "title": "Geography fact 26", "category": "Geography", "difficulty": "Core", "prompt": "Name the country containing the Great Pyramids.", "answer": ["Egypt"]}
-{"id": "geography-027", "title": "Geography fact 27", "category": "Geography", "difficulty": "Core", "prompt": "What is the country containing Machu Picchu?", "answer": ["Peru"]}
-{"id": "geography-028", "title": "Geography fact 28", "category": "Geography", "difficulty": "Core", "prompt": "Name the country containing Machu Picchu.", "answer": ["Peru"]}
-{"id": "geography-029", "title": "Geography fact 29", "category": "Geography", "difficulty": "Core", "prompt": "What is the river through London?", "answer": ["River Thames"]}
-{"id": "geography-030", "title": "Geography fact 30", "category": "Geography", "difficulty": "Core", "prompt": "Name the river through London.", "answer": ["River Thames"]}
-{"id": "geography-031", "title": "Geography fact 31", "category": "Geography", "difficulty": "Core", "prompt": "What is the river through Paris?", "answer": ["Seine"]}
-{"id": "geography-032", "title": "Geography fact 32", "category": "Geography", "difficulty": "Core", "prompt": "Name the river through Paris.", "answer": ["Seine"]}
-{"id": "geography-033", "title": "Geography fact 33", "category": "Geography", "difficulty": "Core", "prompt": "What is the sea between Europe and Africa?", "answer": ["Mediterranean Sea"]}
-{"id": "geography-034", "title": "Geography fact 34", "category": "Geography", "difficulty": "Core", "prompt": "Name the sea between Europe and Africa.", "answer": ["Mediterranean Sea"]}
-{"id": "geography-035", "title": "Geography fact 35", "category": "Geography", "difficulty": "Core", "prompt": "What is the waterway separating Alaska and Russia?", "answer": ["Bering Strait"]}
-{"id": "geography-036", "title": "Geography fact 36", "category": "Geography", "difficulty": "Core", "prompt": "Name the waterway separating Alaska and Russia.", "answer": ["Bering Strait"]}
-{"id": "geography-037", "title": "Geography fact 37", "category": "Geography", "difficulty": "Core", "prompt": "What is the deepest ocean trench?", "answer": ["Mariana Trench"]}
-{"id": "geography-038", "title": "Geography fact 38", "category": "Geography", "difficulty": "Core", "prompt": "Name the deepest ocean trench.", "answer": ["Mariana Trench"]}
-{"id": "geography-039", "title": "Geography fact 39", "category": "Geography", "difficulty": "Core", "prompt": "What is the waterfall on the Zambia-Zimbabwe border?", "answer": ["Victoria Falls"]}
-{"id": "geography-040", "title": "Geography fact 40", "category": "Geography", "difficulty": "Core", "prompt": "Name the waterfall on the Zambia-Zimbabwe border.", "answer": ["Victoria Falls"]}
-{"id": "geography-041", "title": "Geography fact 41", "category": "Geography", "difficulty": "Core", "prompt": "What is the continent entirely in the Southern Hemisphere?", "answer": ["Antarctica"]}
-{"id": "geography-042", "title": "Geography fact 42", "category": "Geography", "difficulty": "Core", "prompt": "Name the continent entirely in the Southern Hemisphere.", "answer": ["Antarctica"]}
-{"id": "geography-043", "title": "Geography fact 43", "category": "Geography", "difficulty": "Core", "prompt": "What is the line dividing the Northern and Southern Hemispheres?", "answer": ["Equator"]}
-{"id": "geography-044", "title": "Geography fact 44", "category": "Geography", "difficulty": "Core", "prompt": "Name the line dividing the Northern and Southern Hemispheres.", "answer": ["Equator"]}
-{"id": "geography-045", "title": "Geography fact 45", "category": "Geography", "difficulty": "Core", "prompt": "What is the line at zero degrees longitude?", "answer": ["Prime Meridian"]}
-{"id": "geography-046", "title": "Geography fact 46", "category": "Geography", "difficulty": "Core", "prompt": "Name the line at zero degrees longitude.", "answer": ["Prime Meridian"]}
-{"id": "geography-047", "title": "Geography fact 47", "category": "Geography", "difficulty": "Core", "prompt": "What is the largest U.S. state by area?", "answer": ["Alaska"]}
-{"id": "geography-048", "title": "Geography fact 48", "category": "Geography", "difficulty": "Core", "prompt": "Name the largest U.S. state by area.", "answer": ["Alaska"]}
-{"id": "geography-049", "title": "Geography fact 49", "category": "Geography", "difficulty": "Core", "prompt": "What is the conventional Europe-Asia boundary range?", "answer": ["Ural Mountains"]}
-{"id": "geography-050", "title": "Geography fact 50", "category": "Geography", "difficulty": "Core", "prompt": "Name the conventional Europe-Asia boundary range.", "answer": ["Ural Mountains"]}
+{"id": "geography-001", "title": "Geography question 1", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of France?", "answer": ["Paris"]}
+{"id": "geography-002", "title": "Geography question 2", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Japan?", "answer": ["Tokyo"]}
+{"id": "geography-003", "title": "Geography question 3", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Australia?", "answer": ["Canberra"]}
+{"id": "geography-004", "title": "Geography question 4", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Canada?", "answer": ["Ottawa"]}
+{"id": "geography-005", "title": "Geography question 5", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Brazil?", "answer": ["Brasília", "Brasilia"]}
+{"id": "geography-006", "title": "Geography question 6", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Egypt?", "answer": ["Cairo"]}
+{"id": "geography-007", "title": "Geography question 7", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Kenya?", "answer": ["Nairobi"]}
+{"id": "geography-008", "title": "Geography question 8", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Germany?", "answer": ["Berlin"]}
+{"id": "geography-009", "title": "Geography question 9", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Italy?", "answer": ["Rome"]}
+{"id": "geography-010", "title": "Geography question 10", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Spain?", "answer": ["Madrid"]}
+{"id": "geography-011", "title": "Geography question 11", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Argentina?", "answer": ["Buenos Aires"]}
+{"id": "geography-012", "title": "Geography question 12", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of South Korea?", "answer": ["Seoul"]}
+{"id": "geography-013", "title": "Geography question 13", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of India?", "answer": ["New Delhi", "Delhi"]}
+{"id": "geography-014", "title": "Geography question 14", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Russia?", "answer": ["Moscow"]}
+{"id": "geography-015", "title": "Geography question 15", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of Mexico?", "answer": ["Mexico City"]}
+{"id": "geography-016", "title": "Geography question 16", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of New Zealand?", "answer": ["Wellington"]}
+{"id": "geography-017", "title": "Geography question 17", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of China?", "answer": ["Beijing"]}
+{"id": "geography-018", "title": "Geography question 18", "category": "Geography", "difficulty": "Core", "prompt": "What is the capital of the United Kingdom?", "answer": ["London"]}
+{"id": "geography-019", "title": "Geography question 19", "category": "Geography", "difficulty": "Core", "prompt": "Which river flows through Cairo?", "answer": ["Nile", "Nile River"]}
+{"id": "geography-020", "title": "Geography question 20", "category": "Geography", "difficulty": "Core", "prompt": "What is the longest river in South America?", "answer": ["Amazon", "Amazon River"]}
+{"id": "geography-021", "title": "Geography question 21", "category": "Geography", "difficulty": "Core", "prompt": "What is the largest ocean on Earth?", "answer": ["Pacific", "Pacific Ocean"]}
+{"id": "geography-022", "title": "Geography question 22", "category": "Geography", "difficulty": "Core", "prompt": "What is the largest continent by area?", "answer": ["Asia"]}
+{"id": "geography-023", "title": "Geography question 23", "category": "Geography", "difficulty": "Core", "prompt": "What is the smallest continent by area?", "answer": ["Australia", "Oceania"]}
+{"id": "geography-024", "title": "Geography question 24", "category": "Geography", "difficulty": "Core", "prompt": "What is the highest mountain above sea level?", "answer": ["Mount Everest", "Everest"]}
+{"id": "geography-025", "title": "Geography question 25", "category": "Geography", "difficulty": "Core", "prompt": "What is the largest hot desert in the world?", "answer": ["Sahara", "Sahara Desert"]}
+{"id": "geography-026", "title": "Geography question 26", "category": "Geography", "difficulty": "Core", "prompt": "What is the largest country by area?", "answer": ["Russia"]}
+{"id": "geography-027", "title": "Geography question 27", "category": "Geography", "difficulty": "Core", "prompt": "As of 2024, which country has the largest population?", "answer": ["India"]}
+{"id": "geography-028", "title": "Geography question 28", "category": "Geography", "difficulty": "Core", "prompt": "Which ocean lies between Africa and Australia?", "answer": ["Indian Ocean", "Indian"]}
+{"id": "geography-029", "title": "Geography question 29", "category": "Geography", "difficulty": "Core", "prompt": "Which mountain range is traditionally the border between Europe and Asia in Russia?", "answer": ["Ural Mountains", "Urals", "Ural"]}
+{"id": "geography-030", "title": "Geography question 30", "category": "Geography", "difficulty": "Core", "prompt": "Which mountain range contains Mount Everest?", "answer": ["Himalayas", "Himalaya"]}
+{"id": "geography-031", "title": "Geography question 31", "category": "Geography", "difficulty": "Core", "prompt": "Which river flows through Baghdad?", "answer": ["Tigris"]}
+{"id": "geography-032", "title": "Geography question 32", "category": "Geography", "difficulty": "Core", "prompt": "What is the largest lake in Africa?", "answer": ["Lake Victoria", "Victoria"]}
+{"id": "geography-033", "title": "Geography question 33", "category": "Geography", "difficulty": "Core", "prompt": "Which of the Great Lakes is the largest by area?", "answer": ["Lake Superior", "Superior"]}
+{"id": "geography-034", "title": "Geography question 34", "category": "Geography", "difficulty": "Core", "prompt": "Which U.S. state is the largest by area?", "answer": ["Alaska"]}
+{"id": "geography-035", "title": "Geography question 35", "category": "Geography", "difficulty": "Core", "prompt": "On which continent is Argentina?", "answer": ["South America"]}
+{"id": "geography-036", "title": "Geography question 36", "category": "Geography", "difficulty": "Core", "prompt": "Which strait separates Spain from Morocco?", "answer": ["Strait of Gibraltar", "Gibraltar"]}
+{"id": "geography-037", "title": "Geography question 37", "category": "Geography", "difficulty": "Core", "prompt": "Which canal connects the Mediterranean Sea to the Red Sea?", "answer": ["Suez Canal", "Suez"]}
+{"id": "geography-038", "title": "Geography question 38", "category": "Geography", "difficulty": "Core", "prompt": "Which canal links the Atlantic and Pacific oceans through Central America?", "answer": ["Panama Canal", "Panama"]}
+{"id": "geography-039", "title": "Geography question 39", "category": "Geography", "difficulty": "Core", "prompt": "What is the imaginary line at 0 degrees latitude called?", "answer": ["Equator"]}
+{"id": "geography-040", "title": "Geography question 40", "category": "Geography", "difficulty": "Core", "prompt": "What is the line of 0 degrees longitude through Greenwich called?", "answer": ["Prime Meridian", "Greenwich Meridian"]}
+{"id": "geography-041", "title": "Geography question 41", "category": "Geography", "difficulty": "Core", "prompt": "Which country has the most natural lakes?", "answer": ["Canada"]}
+{"id": "geography-042", "title": "Geography question 42", "category": "Geography", "difficulty": "Core", "prompt": "Which large island country lies off the southeast coast of Africa?", "answer": ["Madagascar"]}
+{"id": "geography-043", "title": "Geography question 43", "category": "Geography", "difficulty": "Core", "prompt": "Which European country is shaped like a boot?", "answer": ["Italy"]}
+{"id": "geography-044", "title": "Geography question 44", "category": "Geography", "difficulty": "Core", "prompt": "What is the largest island in the world that is not a continent?", "answer": ["Greenland"]}
+{"id": "geography-045", "title": "Geography question 45", "category": "Geography", "difficulty": "Core", "prompt": "Which country spans Europe and Asia and has its capital in Ankara?", "answer": ["Turkey", "Türkiye", "Turkiye"]}
+{"id": "geography-046", "title": "Geography question 46", "category": "Geography", "difficulty": "Core", "prompt": "Which African country has the largest population?", "answer": ["Nigeria"]}
+{"id": "geography-047", "title": "Geography question 47", "category": "Geography", "difficulty": "Core", "prompt": "Which sea lies between southern Europe and northern Africa?", "answer": ["Mediterranean Sea", "Mediterranean"]}
+{"id": "geography-048", "title": "Geography question 48", "category": "Geography", "difficulty": "Core", "prompt": "Which waterfall lies on the border of Zambia and Zimbabwe?", "answer": ["Victoria Falls", "Mosi-oa-Tunya"]}
+{"id": "geography-049", "title": "Geography question 49", "category": "Geography", "difficulty": "Core", "prompt": "What is the deepest point in the world's oceans?", "answer": ["Challenger Deep", "Mariana Trench"]}
+{"id": "geography-050", "title": "Geography question 50", "category": "Geography", "difficulty": "Core", "prompt": "Which country is home to the city of Istanbul?", "answer": ["Turkey", "Türkiye", "Turkiye"]}

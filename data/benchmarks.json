@@ -1,8 +1,5308 @@
 [
-  {"id":"us-presidents","title":"U.S. Presidents in order","category":"History","difficulty":"Core","prompt":"List the Presidents of the United States in chronological order, from George Washington through Donald Trump (second term).","answer":["George Washington","John Adams","Thomas Jefferson","James Madison","James Monroe","John Quincy Adams","Andrew Jackson","Martin Van Buren","William Henry Harrison","John Tyler","James K. Polk","Zachary Taylor","Millard Fillmore","Franklin Pierce","James Buchanan","Abraham Lincoln","Andrew Johnson","Ulysses S. Grant","Rutherford B. Hayes","James A. Garfield","Chester A. Arthur","Grover Cleveland","Benjamin Harrison","Grover Cleveland","William McKinley","Theodore Roosevelt","William Howard Taft","Woodrow Wilson","Warren G. Harding","Calvin Coolidge","Herbert Hoover","Franklin D. Roosevelt","Harry S. Truman","Dwight D. Eisenhower","John F. Kennedy","Lyndon B. Johnson","Richard Nixon","Gerald Ford","Jimmy Carter","Ronald Reagan","George H. W. Bush","Bill Clinton","George W. Bush","Barack Obama","Donald Trump","Joe Biden","Donald Trump"]},
-  {"id":"planets","title":"Planets from the Sun","category":"Science","difficulty":"Core","prompt":"List the eight planets in order from closest to farthest from the Sun.","answer":["Mercury","Venus","Earth","Mars","Jupiter","Saturn","Uranus","Neptune"]},
-  {"id":"continents","title":"Continents by area","category":"Geography","difficulty":"Core","prompt":"List the seven continents from largest to smallest by land area.","answer":["Asia","Africa","North America","South America","Antarctica","Europe","Australia"]},
-  {"id":"nato","title":"NATO founding members","category":"Civics","difficulty":"Standard","prompt":"Name the 12 countries that signed the North Atlantic Treaty in 1949.","answer":["Belgium","Canada","Denmark","France","Iceland","Italy","Luxembourg","Netherlands","Norway","Portugal","United Kingdom","United States"]},
-  {"id":"elements","title":"First 10 chemical elements","category":"Science","difficulty":"Core","prompt":"List the first ten elements in atomic-number order.","answer":["Hydrogen","Helium","Lithium","Beryllium","Boron","Carbon","Nitrogen","Oxygen","Fluorine","Neon"]},
-  {"id":"amendments","title":"Bill of Rights","category":"Civics","difficulty":"Standard","prompt":"Name the ten amendments that make up the Bill of Rights, using a short descriptive phrase for each.","answer":["Freedom of speech religion press assembly petition","Right to keep and bear arms","Quartering of soldiers","Search and seizure","Rights of accused persons","Speedy public trial","Jury trial in civil cases","Excessive bail cruel punishment","Rights retained by the people","Powers reserved to states"]}
+ {
+  "id": "history-001",
+  "title": "History question 1",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who was the first President of the United States?",
+  "answer": [
+   "George Washington",
+   "Washington"
+  ]
+ },
+ {
+  "id": "history-002",
+  "title": "History question 2",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which U.S. president issued the Emancipation Proclamation?",
+  "answer": [
+   "Abraham Lincoln",
+   "Lincoln"
+  ]
+ },
+ {
+  "id": "history-003",
+  "title": "History question 3",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who was the principal author of the Declaration of Independence?",
+  "answer": [
+   "Thomas Jefferson",
+   "Jefferson"
+  ]
+ },
+ {
+  "id": "history-004",
+  "title": "History question 4",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "In what year was the U.S. Declaration of Independence adopted?",
+  "answer": [
+   "1776"
+  ]
+ },
+ {
+  "id": "history-005",
+  "title": "History question 5",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "In what year did the American Civil War begin?",
+  "answer": [
+   "1861"
+  ]
+ },
+ {
+  "id": "history-006",
+  "title": "History question 6",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "In what year did World War II end?",
+  "answer": [
+   "1945"
+  ]
+ },
+ {
+  "id": "history-007",
+  "title": "History question 7",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "In what year did the Berlin Wall fall?",
+  "answer": [
+   "1989"
+  ]
+ },
+ {
+  "id": "history-008",
+  "title": "History question 8",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who delivered the \"I Have a Dream\" speech in 1963?",
+  "answer": [
+   "Martin Luther King Jr.",
+   "Martin Luther King",
+   "MLK"
+  ]
+ },
+ {
+  "id": "history-009",
+  "title": "History question 9",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which leader of India's independence movement was known for nonviolent resistance?",
+  "answer": [
+   "Mahatma Gandhi",
+   "Gandhi"
+  ]
+ },
+ {
+  "id": "history-010",
+  "title": "History question 10",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who was the British prime minister for most of World War II?",
+  "answer": [
+   "Winston Churchill",
+   "Churchill"
+  ]
+ },
+ {
+  "id": "history-011",
+  "title": "History question 11",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which 1919 treaty formally ended World War I with Germany?",
+  "answer": [
+   "Treaty of Versailles",
+   "Versailles"
+  ]
+ },
+ {
+  "id": "history-012",
+  "title": "History question 12",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which English charter of 1215 limited the power of the king?",
+  "answer": [
+   "Magna Carta"
+  ]
+ },
+ {
+  "id": "history-013",
+  "title": "History question 13",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "What name is given to the plague pandemic that struck Europe in the 14th century?",
+  "answer": [
+   "Black Death",
+   "Bubonic plague"
+  ]
+ },
+ {
+  "id": "history-014",
+  "title": "History question 14",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which Roman city was buried by the eruption of Mount Vesuvius in 79 AD?",
+  "answer": [
+   "Pompeii"
+  ]
+ },
+ {
+  "id": "history-015",
+  "title": "History question 15",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which civilization built Machu Picchu?",
+  "answer": [
+   "Inca",
+   "Incas",
+   "Inca Empire"
+  ]
+ },
+ {
+  "id": "history-016",
+  "title": "History question 16",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "At which 1815 battle was Napoleon finally defeated?",
+  "answer": [
+   "Battle of Waterloo",
+   "Waterloo"
+  ]
+ },
+ {
+  "id": "history-017",
+  "title": "History question 17",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "What was the name of the ship that carried the Pilgrims to America in 1620?",
+  "answer": [
+   "Mayflower"
+  ]
+ },
+ {
+  "id": "history-018",
+  "title": "History question 18",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "What was the first permanent English settlement in North America?",
+  "answer": [
+   "Jamestown"
+  ]
+ },
+ {
+  "id": "history-019",
+  "title": "History question 19",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who was the first person to walk on the Moon?",
+  "answer": [
+   "Neil Armstrong",
+   "Armstrong"
+  ]
+ },
+ {
+  "id": "history-020",
+  "title": "History question 20",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who discovered penicillin in 1928?",
+  "answer": [
+   "Alexander Fleming",
+   "Fleming"
+  ]
+ },
+ {
+  "id": "history-021",
+  "title": "History question 21",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which 1954 U.S. Supreme Court case ruled school segregation unconstitutional?",
+  "answer": [
+   "Brown v. Board of Education",
+   "Brown v Board"
+  ]
+ },
+ {
+  "id": "history-022",
+  "title": "History question 22",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who was the first emperor of a unified China?",
+  "answer": [
+   "Qin Shi Huang",
+   "Shi Huangdi",
+   "Qin Shi Huangdi"
+  ]
+ },
+ {
+  "id": "history-023",
+  "title": "History question 23",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "In what year did Christopher Columbus first reach the Americas?",
+  "answer": [
+   "1492"
+  ]
+ },
+ {
+  "id": "history-024",
+  "title": "History question 24",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who was the first female Prime Minister of the United Kingdom?",
+  "answer": [
+   "Margaret Thatcher",
+   "Thatcher"
+  ]
+ },
+ {
+  "id": "history-025",
+  "title": "History question 25",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "In what year did the Titanic sink?",
+  "answer": [
+   "1912"
+  ]
+ },
+ {
+  "id": "history-026",
+  "title": "History question 26",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which country gave the Statue of Liberty to the United States?",
+  "answer": [
+   "France"
+  ]
+ },
+ {
+  "id": "history-027",
+  "title": "History question 27",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which 1917 revolution brought the Bolsheviks to power in Russia?",
+  "answer": [
+   "October Revolution",
+   "Russian Revolution",
+   "Bolshevik Revolution"
+  ]
+ },
+ {
+  "id": "history-028",
+  "title": "History question 28",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who led Nazi Germany during World War II?",
+  "answer": [
+   "Adolf Hitler",
+   "Hitler"
+  ]
+ },
+ {
+  "id": "history-029",
+  "title": "History question 29",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which attack on 7 December 1941 brought the United States into World War II?",
+  "answer": [
+   "Pearl Harbor",
+   "Attack on Pearl Harbor"
+  ]
+ },
+ {
+  "id": "history-030",
+  "title": "History question 30",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "In what year did the Soviet Union dissolve?",
+  "answer": [
+   "1991"
+  ]
+ },
+ {
+  "id": "history-031",
+  "title": "History question 31",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who built Europe's first movable-type printing press around 1440?",
+  "answer": [
+   "Johannes Gutenberg",
+   "Gutenberg"
+  ]
+ },
+ {
+  "id": "history-032",
+  "title": "History question 32",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which queen ruled England from 1558 to 1603?",
+  "answer": [
+   "Elizabeth I",
+   "Queen Elizabeth I",
+   "Elizabeth the First"
+  ]
+ },
+ {
+  "id": "history-033",
+  "title": "History question 33",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which ancient civilization built the pyramids of Giza?",
+  "answer": [
+   "Ancient Egyptians",
+   "Egyptians",
+   "Ancient Egypt",
+   "Egypt"
+  ]
+ },
+ {
+  "id": "history-034",
+  "title": "History question 34",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which NASA program first landed astronauts on the Moon?",
+  "answer": [
+   "Apollo program",
+   "Apollo",
+   "Apollo 11"
+  ]
+ },
+ {
+  "id": "history-035",
+  "title": "History question 35",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who became South Africa's first president elected in a fully democratic election?",
+  "answer": [
+   "Nelson Mandela",
+   "Mandela"
+  ]
+ },
+ {
+  "id": "history-036",
+  "title": "History question 36",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which French queen was executed in 1793 during the French Revolution?",
+  "answer": [
+   "Marie Antoinette"
+  ]
+ },
+ {
+  "id": "history-037",
+  "title": "History question 37",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "In what year did the storming of the Bastille begin the French Revolution?",
+  "answer": [
+   "1789"
+  ]
+ },
+ {
+  "id": "history-038",
+  "title": "History question 38",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who co-wrote The Communist Manifesto with Friedrich Engels?",
+  "answer": [
+   "Karl Marx",
+   "Marx"
+  ]
+ },
+ {
+  "id": "history-039",
+  "title": "History question 39",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who founded the Mongol Empire?",
+  "answer": [
+   "Genghis Khan",
+   "Chinggis Khan"
+  ]
+ },
+ {
+  "id": "history-040",
+  "title": "History question 40",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Whose expedition completed the first circumnavigation of the globe in 1522?",
+  "answer": [
+   "Ferdinand Magellan",
+   "Magellan",
+   "Juan Sebastian Elcano",
+   "Elcano"
+  ]
+ },
+ {
+  "id": "history-041",
+  "title": "History question 41",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "What was the 1962 U.S.-Soviet standoff over nuclear missiles in Cuba called?",
+  "answer": [
+   "Cuban Missile Crisis"
+  ]
+ },
+ {
+  "id": "history-042",
+  "title": "History question 42",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which ancient Greek city-state was famous for its military society?",
+  "answer": [
+   "Sparta"
+  ]
+ },
+ {
+  "id": "history-043",
+  "title": "History question 43",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who was the first woman to win a Nobel Prize?",
+  "answer": [
+   "Marie Curie",
+   "Curie"
+  ]
+ },
+ {
+  "id": "history-044",
+  "title": "History question 44",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which empire, ruled from Constantinople, continued the Roman Empire in the east?",
+  "answer": [
+   "Byzantine Empire",
+   "Byzantine",
+   "Eastern Roman Empire"
+  ]
+ },
+ {
+  "id": "history-045",
+  "title": "History question 45",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "In what year did humans first land on the Moon?",
+  "answer": [
+   "1969"
+  ]
+ },
+ {
+  "id": "history-046",
+  "title": "History question 46",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which U.S. president introduced the New Deal during the Great Depression?",
+  "answer": [
+   "Franklin D. Roosevelt",
+   "Franklin Roosevelt",
+   "FDR",
+   "Roosevelt"
+  ]
+ },
+ {
+  "id": "history-047",
+  "title": "History question 47",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which military alliance was founded in 1949 by North American and Western European countries?",
+  "answer": [
+   "NATO",
+   "North Atlantic Treaty Organization"
+  ]
+ },
+ {
+  "id": "history-048",
+  "title": "History question 48",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which war was fought between the Union and the Confederacy?",
+  "answer": [
+   "American Civil War",
+   "Civil War"
+  ]
+ },
+ {
+  "id": "history-049",
+  "title": "History question 49",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Who was the first emperor of Rome?",
+  "answer": [
+   "Augustus",
+   "Caesar Augustus",
+   "Octavian"
+  ]
+ },
+ {
+  "id": "history-050",
+  "title": "History question 50",
+  "category": "History",
+  "difficulty": "Core",
+  "prompt": "Which wall was built across northern China to guard against invasions?",
+  "answer": [
+   "Great Wall of China",
+   "Great Wall"
+  ]
+ },
+ {
+  "id": "science-001",
+  "title": "Science question 1",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the chemical symbol for gold?",
+  "answer": [
+   "Au"
+  ]
+ },
+ {
+  "id": "science-002",
+  "title": "Science question 2",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the chemical symbol for sodium?",
+  "answer": [
+   "Na"
+  ]
+ },
+ {
+  "id": "science-003",
+  "title": "Science question 3",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the chemical symbol for iron?",
+  "answer": [
+   "Fe"
+  ]
+ },
+ {
+  "id": "science-004",
+  "title": "Science question 4",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the chemical symbol for potassium?",
+  "answer": [
+   "K"
+  ]
+ },
+ {
+  "id": "science-005",
+  "title": "Science question 5",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the chemical symbol for silver?",
+  "answer": [
+   "Ag"
+  ]
+ },
+ {
+  "id": "science-006",
+  "title": "Science question 6",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which gas do plants absorb from the air for photosynthesis?",
+  "answer": [
+   "Carbon dioxide",
+   "CO2"
+  ]
+ },
+ {
+  "id": "science-007",
+  "title": "Science question 7",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which gas do humans need to breathe to survive?",
+  "answer": [
+   "Oxygen",
+   "O2"
+  ]
+ },
+ {
+  "id": "science-008",
+  "title": "Science question 8",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the chemical formula for water?",
+  "answer": [
+   "H2O"
+  ]
+ },
+ {
+  "id": "science-009",
+  "title": "Science question 9",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which planet is closest to the Sun?",
+  "answer": [
+   "Mercury"
+  ]
+ },
+ {
+  "id": "science-010",
+  "title": "Science question 10",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the largest planet in our solar system?",
+  "answer": [
+   "Jupiter"
+  ]
+ },
+ {
+  "id": "science-011",
+  "title": "Science question 11",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which planet is known as the Red Planet?",
+  "answer": [
+   "Mars"
+  ]
+ },
+ {
+  "id": "science-012",
+  "title": "Science question 12",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which planet has the most prominent ring system?",
+  "answer": [
+   "Saturn"
+  ]
+ },
+ {
+  "id": "science-013",
+  "title": "Science question 13",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "How many planets are in our solar system?",
+  "answer": [
+   "8",
+   "eight"
+  ]
+ },
+ {
+  "id": "science-014",
+  "title": "Science question 14",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the hardest naturally occurring mineral?",
+  "answer": [
+   "Diamond"
+  ]
+ },
+ {
+  "id": "science-015",
+  "title": "Science question 15",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which part of a cell contains most of its genetic material?",
+  "answer": [
+   "Nucleus"
+  ]
+ },
+ {
+  "id": "science-016",
+  "title": "Science question 16",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which organelle is known as the powerhouse of the cell?",
+  "answer": [
+   "Mitochondria",
+   "Mitochondrion"
+  ]
+ },
+ {
+  "id": "science-017",
+  "title": "Science question 17",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which molecule carries genetic information in most living things?",
+  "answer": [
+   "DNA",
+   "Deoxyribonucleic acid"
+  ]
+ },
+ {
+  "id": "science-018",
+  "title": "Science question 18",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What force keeps the planets in orbit around the Sun?",
+  "answer": [
+   "Gravity",
+   "Gravitation"
+  ]
+ },
+ {
+  "id": "science-019",
+  "title": "Science question 19",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "At what temperature in degrees Celsius does water boil at sea level?",
+  "answer": [
+   "100"
+  ]
+ },
+ {
+  "id": "science-020",
+  "title": "Science question 20",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "At what temperature in degrees Celsius does water freeze?",
+  "answer": [
+   "0",
+   "zero"
+  ]
+ },
+ {
+  "id": "science-021",
+  "title": "Science question 21",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the SI unit of force?",
+  "answer": [
+   "Newton",
+   "N"
+  ]
+ },
+ {
+  "id": "science-022",
+  "title": "Science question 22",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the SI unit of electric current?",
+  "answer": [
+   "Ampere",
+   "Amp",
+   "A"
+  ]
+ },
+ {
+  "id": "science-023",
+  "title": "Science question 23",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the unit of electrical resistance?",
+  "answer": [
+   "Ohm"
+  ]
+ },
+ {
+  "id": "science-024",
+  "title": "Science question 24",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which gas makes up most of Earth's atmosphere?",
+  "answer": [
+   "Nitrogen",
+   "N2"
+  ]
+ },
+ {
+  "id": "science-025",
+  "title": "Science question 25",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the atomic number of carbon?",
+  "answer": [
+   "6",
+   "six"
+  ]
+ },
+ {
+  "id": "science-026",
+  "title": "Science question 26",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "How many bones are in the adult human body?",
+  "answer": [
+   "206"
+  ]
+ },
+ {
+  "id": "science-027",
+  "title": "Science question 27",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which organ pumps blood through the human body?",
+  "answer": [
+   "Heart"
+  ]
+ },
+ {
+  "id": "science-028",
+  "title": "Science question 28",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the largest organ of the human body?",
+  "answer": [
+   "Skin"
+  ]
+ },
+ {
+  "id": "science-029",
+  "title": "Science question 29",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which blood cells carry oxygen?",
+  "answer": [
+   "Red blood cells",
+   "Erythrocytes"
+  ]
+ },
+ {
+  "id": "science-030",
+  "title": "Science question 30",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Is a frog a mammal, amphibian, reptile or bird?",
+  "answer": [
+   "Amphibian"
+  ]
+ },
+ {
+  "id": "science-031",
+  "title": "Science question 31",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What are animals that eat only plants called?",
+  "answer": [
+   "Herbivores",
+   "Herbivore"
+  ]
+ },
+ {
+  "id": "science-032",
+  "title": "Science question 32",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "By what process do plants make food from sunlight?",
+  "answer": [
+   "Photosynthesis"
+  ]
+ },
+ {
+  "id": "science-033",
+  "title": "Science question 33",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which subatomic particle has a negative charge?",
+  "answer": [
+   "Electron"
+  ]
+ },
+ {
+  "id": "science-034",
+  "title": "Science question 34",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which subatomic particle has no electric charge?",
+  "answer": [
+   "Neutron"
+  ]
+ },
+ {
+  "id": "science-035",
+  "title": "Science question 35",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the pH of pure water at 25 degrees Celsius?",
+  "answer": [
+   "7",
+   "seven"
+  ]
+ },
+ {
+  "id": "science-036",
+  "title": "Science question 36",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which scientist developed the theory of general relativity?",
+  "answer": [
+   "Albert Einstein",
+   "Einstein"
+  ]
+ },
+ {
+  "id": "science-037",
+  "title": "Science question 37",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Who formulated the three laws of motion?",
+  "answer": [
+   "Isaac Newton",
+   "Newton"
+  ]
+ },
+ {
+  "id": "science-038",
+  "title": "Science question 38",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Who proposed evolution by natural selection?",
+  "answer": [
+   "Charles Darwin",
+   "Darwin"
+  ]
+ },
+ {
+  "id": "science-039",
+  "title": "Science question 39",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the lightest chemical element?",
+  "answer": [
+   "Hydrogen",
+   "H"
+  ]
+ },
+ {
+  "id": "science-040",
+  "title": "Science question 40",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which noble gas glows red-orange in advertising signs?",
+  "answer": [
+   "Neon"
+  ]
+ },
+ {
+  "id": "science-041",
+  "title": "Science question 41",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which layer of Earth's atmosphere contains the ozone layer?",
+  "answer": [
+   "Stratosphere"
+  ]
+ },
+ {
+  "id": "science-042",
+  "title": "Science question 42",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the name of the galaxy that contains our solar system?",
+  "answer": [
+   "Milky Way"
+  ]
+ },
+ {
+  "id": "science-043",
+  "title": "Science question 43",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which star is at the centre of our solar system?",
+  "answer": [
+   "Sun",
+   "The Sun"
+  ]
+ },
+ {
+  "id": "science-044",
+  "title": "Science question 44",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the outermost layer of the Earth called?",
+  "answer": [
+   "Crust"
+  ]
+ },
+ {
+  "id": "science-045",
+  "title": "Science question 45",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which type of rock forms when magma or lava cools?",
+  "answer": [
+   "Igneous",
+   "Igneous rock"
+  ]
+ },
+ {
+  "id": "science-046",
+  "title": "Science question 46",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which vitamin does the skin produce in sunlight?",
+  "answer": [
+   "Vitamin D",
+   "D"
+  ]
+ },
+ {
+  "id": "science-047",
+  "title": "Science question 47",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the study of living organisms called?",
+  "answer": [
+   "Biology"
+  ]
+ },
+ {
+  "id": "science-048",
+  "title": "Science question 48",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What is the chemical name for table salt?",
+  "answer": [
+   "Sodium chloride",
+   "NaCl"
+  ]
+ },
+ {
+  "id": "science-049",
+  "title": "Science question 49",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "What kind of energy is stored in a stretched spring?",
+  "answer": [
+   "Elastic potential energy",
+   "Potential energy",
+   "Elastic energy"
+  ]
+ },
+ {
+  "id": "science-050",
+  "title": "Science question 50",
+  "category": "Science",
+  "difficulty": "Core",
+  "prompt": "Which element has the chemical symbol O?",
+  "answer": [
+   "Oxygen"
+  ]
+ },
+ {
+  "id": "geography-001",
+  "title": "Geography question 1",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of France?",
+  "answer": [
+   "Paris"
+  ]
+ },
+ {
+  "id": "geography-002",
+  "title": "Geography question 2",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of Japan?",
+  "answer": [
+   "Tokyo"
+  ]
+ },
+ {
+  "id": "geography-003",
+  "title": "Geography question 3",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of Australia?",
+  "answer": [
+   "Canberra"
+  ]
+ },
+ {
+  "id": "geography-004",
+  "title": "Geography question 4",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of Canada?",
+  "answer": [
+   "Ottawa"
+  ]
+ },
+ {
+  "id": "geography-005",
+  "title": "Geography question 5",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of Brazil?",
+  "answer": [
+   "Brasília",
+   "Brasilia"
+  ]
+ },
+ {
+  "id": "geography-006",
+  "title": "Geography question 6",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of Egypt?",
+  "answer": [
+   "Cairo"
+  ]
+ },
+ {
+  "id": "geography-007",
+  "title": "Geography question 7",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of Kenya?",
+  "answer": [
+   "Nairobi"
+  ]
+ },
+ {
+  "id": "geography-008",
+  "title": "Geography question 8",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of Germany?",
+  "answer": [
+   "Berlin"
+  ]
+ },
+ {
+  "id": "geography-009",
+  "title": "Geography question 9",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of Italy?",
+  "answer": [
+   "Rome"
+  ]
+ },
+ {
+  "id": "geography-010",
+  "title": "Geography question 10",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of Spain?",
+  "answer": [
+   "Madrid"
+  ]
+ },
+ {
+  "id": "geography-011",
+  "title": "Geography question 11",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of Argentina?",
+  "answer": [
+   "Buenos Aires"
+  ]
+ },
+ {
+  "id": "geography-012",
+  "title": "Geography question 12",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of South Korea?",
+  "answer": [
+   "Seoul"
+  ]
+ },
+ {
+  "id": "geography-013",
+  "title": "Geography question 13",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of India?",
+  "answer": [
+   "New Delhi",
+   "Delhi"
+  ]
+ },
+ {
+  "id": "geography-014",
+  "title": "Geography question 14",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of Russia?",
+  "answer": [
+   "Moscow"
+  ]
+ },
+ {
+  "id": "geography-015",
+  "title": "Geography question 15",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of Mexico?",
+  "answer": [
+   "Mexico City"
+  ]
+ },
+ {
+  "id": "geography-016",
+  "title": "Geography question 16",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of New Zealand?",
+  "answer": [
+   "Wellington"
+  ]
+ },
+ {
+  "id": "geography-017",
+  "title": "Geography question 17",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of China?",
+  "answer": [
+   "Beijing"
+  ]
+ },
+ {
+  "id": "geography-018",
+  "title": "Geography question 18",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the capital of the United Kingdom?",
+  "answer": [
+   "London"
+  ]
+ },
+ {
+  "id": "geography-019",
+  "title": "Geography question 19",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which river flows through Cairo?",
+  "answer": [
+   "Nile",
+   "Nile River"
+  ]
+ },
+ {
+  "id": "geography-020",
+  "title": "Geography question 20",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the longest river in South America?",
+  "answer": [
+   "Amazon",
+   "Amazon River"
+  ]
+ },
+ {
+  "id": "geography-021",
+  "title": "Geography question 21",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the largest ocean on Earth?",
+  "answer": [
+   "Pacific",
+   "Pacific Ocean"
+  ]
+ },
+ {
+  "id": "geography-022",
+  "title": "Geography question 22",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the largest continent by area?",
+  "answer": [
+   "Asia"
+  ]
+ },
+ {
+  "id": "geography-023",
+  "title": "Geography question 23",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the smallest continent by area?",
+  "answer": [
+   "Australia",
+   "Oceania"
+  ]
+ },
+ {
+  "id": "geography-024",
+  "title": "Geography question 24",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the highest mountain above sea level?",
+  "answer": [
+   "Mount Everest",
+   "Everest"
+  ]
+ },
+ {
+  "id": "geography-025",
+  "title": "Geography question 25",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the largest hot desert in the world?",
+  "answer": [
+   "Sahara",
+   "Sahara Desert"
+  ]
+ },
+ {
+  "id": "geography-026",
+  "title": "Geography question 26",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the largest country by area?",
+  "answer": [
+   "Russia"
+  ]
+ },
+ {
+  "id": "geography-027",
+  "title": "Geography question 27",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "As of 2024, which country has the largest population?",
+  "answer": [
+   "India"
+  ]
+ },
+ {
+  "id": "geography-028",
+  "title": "Geography question 28",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which ocean lies between Africa and Australia?",
+  "answer": [
+   "Indian Ocean",
+   "Indian"
+  ]
+ },
+ {
+  "id": "geography-029",
+  "title": "Geography question 29",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which mountain range is traditionally the border between Europe and Asia in Russia?",
+  "answer": [
+   "Ural Mountains",
+   "Urals",
+   "Ural"
+  ]
+ },
+ {
+  "id": "geography-030",
+  "title": "Geography question 30",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which mountain range contains Mount Everest?",
+  "answer": [
+   "Himalayas",
+   "Himalaya"
+  ]
+ },
+ {
+  "id": "geography-031",
+  "title": "Geography question 31",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which river flows through Baghdad?",
+  "answer": [
+   "Tigris"
+  ]
+ },
+ {
+  "id": "geography-032",
+  "title": "Geography question 32",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the largest lake in Africa?",
+  "answer": [
+   "Lake Victoria",
+   "Victoria"
+  ]
+ },
+ {
+  "id": "geography-033",
+  "title": "Geography question 33",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which of the Great Lakes is the largest by area?",
+  "answer": [
+   "Lake Superior",
+   "Superior"
+  ]
+ },
+ {
+  "id": "geography-034",
+  "title": "Geography question 34",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which U.S. state is the largest by area?",
+  "answer": [
+   "Alaska"
+  ]
+ },
+ {
+  "id": "geography-035",
+  "title": "Geography question 35",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "On which continent is Argentina?",
+  "answer": [
+   "South America"
+  ]
+ },
+ {
+  "id": "geography-036",
+  "title": "Geography question 36",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which strait separates Spain from Morocco?",
+  "answer": [
+   "Strait of Gibraltar",
+   "Gibraltar"
+  ]
+ },
+ {
+  "id": "geography-037",
+  "title": "Geography question 37",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which canal connects the Mediterranean Sea to the Red Sea?",
+  "answer": [
+   "Suez Canal",
+   "Suez"
+  ]
+ },
+ {
+  "id": "geography-038",
+  "title": "Geography question 38",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which canal links the Atlantic and Pacific oceans through Central America?",
+  "answer": [
+   "Panama Canal",
+   "Panama"
+  ]
+ },
+ {
+  "id": "geography-039",
+  "title": "Geography question 39",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the imaginary line at 0 degrees latitude called?",
+  "answer": [
+   "Equator"
+  ]
+ },
+ {
+  "id": "geography-040",
+  "title": "Geography question 40",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the line of 0 degrees longitude through Greenwich called?",
+  "answer": [
+   "Prime Meridian",
+   "Greenwich Meridian"
+  ]
+ },
+ {
+  "id": "geography-041",
+  "title": "Geography question 41",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which country has the most natural lakes?",
+  "answer": [
+   "Canada"
+  ]
+ },
+ {
+  "id": "geography-042",
+  "title": "Geography question 42",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which large island country lies off the southeast coast of Africa?",
+  "answer": [
+   "Madagascar"
+  ]
+ },
+ {
+  "id": "geography-043",
+  "title": "Geography question 43",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which European country is shaped like a boot?",
+  "answer": [
+   "Italy"
+  ]
+ },
+ {
+  "id": "geography-044",
+  "title": "Geography question 44",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the largest island in the world that is not a continent?",
+  "answer": [
+   "Greenland"
+  ]
+ },
+ {
+  "id": "geography-045",
+  "title": "Geography question 45",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which country spans Europe and Asia and has its capital in Ankara?",
+  "answer": [
+   "Turkey",
+   "Türkiye",
+   "Turkiye"
+  ]
+ },
+ {
+  "id": "geography-046",
+  "title": "Geography question 46",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which African country has the largest population?",
+  "answer": [
+   "Nigeria"
+  ]
+ },
+ {
+  "id": "geography-047",
+  "title": "Geography question 47",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which sea lies between southern Europe and northern Africa?",
+  "answer": [
+   "Mediterranean Sea",
+   "Mediterranean"
+  ]
+ },
+ {
+  "id": "geography-048",
+  "title": "Geography question 48",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which waterfall lies on the border of Zambia and Zimbabwe?",
+  "answer": [
+   "Victoria Falls",
+   "Mosi-oa-Tunya"
+  ]
+ },
+ {
+  "id": "geography-049",
+  "title": "Geography question 49",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "What is the deepest point in the world's oceans?",
+  "answer": [
+   "Challenger Deep",
+   "Mariana Trench"
+  ]
+ },
+ {
+  "id": "geography-050",
+  "title": "Geography question 50",
+  "category": "Geography",
+  "difficulty": "Core",
+  "prompt": "Which country is home to the city of Istanbul?",
+  "answer": [
+   "Turkey",
+   "Türkiye",
+   "Turkiye"
+  ]
+ },
+ {
+  "id": "civics-001",
+  "title": "Civics question 1",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What is the supreme law of the United States?",
+  "answer": [
+   "Constitution",
+   "U.S. Constitution"
+  ]
+ },
+ {
+  "id": "civics-002",
+  "title": "Civics question 2",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "How many branches does the U.S. federal government have?",
+  "answer": [
+   "3",
+   "three"
+  ]
+ },
+ {
+  "id": "civics-003",
+  "title": "Civics question 3",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Which branch of the U.S. government makes federal laws?",
+  "answer": [
+   "Legislative",
+   "Legislative branch",
+   "Congress"
+  ]
+ },
+ {
+  "id": "civics-004",
+  "title": "Civics question 4",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Which branch of the U.S. government enforces federal laws?",
+  "answer": [
+   "Executive",
+   "Executive branch",
+   "President"
+  ]
+ },
+ {
+  "id": "civics-005",
+  "title": "Civics question 5",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Which branch of the U.S. government interprets the laws?",
+  "answer": [
+   "Judicial",
+   "Judicial branch",
+   "Supreme Court",
+   "Courts"
+  ]
+ },
+ {
+  "id": "civics-006",
+  "title": "Civics question 6",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Who is the head of the executive branch?",
+  "answer": [
+   "President",
+   "The President"
+  ]
+ },
+ {
+  "id": "civics-007",
+  "title": "Civics question 7",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What are the two chambers of the U.S. Congress?",
+  "answer": [
+   "Senate and House of Representatives",
+   "House and Senate",
+   "Senate and House"
+  ]
+ },
+ {
+  "id": "civics-008",
+  "title": "Civics question 8",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "How many voting members does the U.S. House of Representatives have?",
+  "answer": [
+   "435"
+  ]
+ },
+ {
+  "id": "civics-009",
+  "title": "Civics question 9",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "How many U.S. senators are there?",
+  "answer": [
+   "100"
+  ]
+ },
+ {
+  "id": "civics-010",
+  "title": "Civics question 10",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "How many years is a U.S. senator's term?",
+  "answer": [
+   "6",
+   "six"
+  ]
+ },
+ {
+  "id": "civics-011",
+  "title": "Civics question 11",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "How many years is a U.S. representative's term?",
+  "answer": [
+   "2",
+   "two"
+  ]
+ },
+ {
+  "id": "civics-012",
+  "title": "Civics question 12",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "How many years is a U.S. president's term?",
+  "answer": [
+   "4",
+   "four"
+  ]
+ },
+ {
+  "id": "civics-013",
+  "title": "Civics question 13",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What is the minimum age to be U.S. president?",
+  "answer": [
+   "35"
+  ]
+ },
+ {
+  "id": "civics-014",
+  "title": "Civics question 14",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What is the minimum age to be a U.S. senator?",
+  "answer": [
+   "30"
+  ]
+ },
+ {
+  "id": "civics-015",
+  "title": "Civics question 15",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What is the minimum age to be a U.S. representative?",
+  "answer": [
+   "25"
+  ]
+ },
+ {
+  "id": "civics-016",
+  "title": "Civics question 16",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "How many justices sit on the U.S. Supreme Court?",
+  "answer": [
+   "9",
+   "nine"
+  ]
+ },
+ {
+  "id": "civics-017",
+  "title": "Civics question 17",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What are the first ten amendments to the U.S. Constitution called?",
+  "answer": [
+   "Bill of Rights"
+  ]
+ },
+ {
+  "id": "civics-018",
+  "title": "Civics question 18",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Which amendment protects freedom of speech?",
+  "answer": [
+   "First Amendment",
+   "1st Amendment",
+   "First"
+  ]
+ },
+ {
+  "id": "civics-019",
+  "title": "Civics question 19",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Which amendment protects the right to keep and bear arms?",
+  "answer": [
+   "Second Amendment",
+   "2nd Amendment",
+   "Second"
+  ]
+ },
+ {
+  "id": "civics-020",
+  "title": "Civics question 20",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Which amendment abolished slavery?",
+  "answer": [
+   "Thirteenth Amendment",
+   "13th Amendment"
+  ]
+ },
+ {
+  "id": "civics-021",
+  "title": "Civics question 21",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Which amendment gave women the right to vote?",
+  "answer": [
+   "Nineteenth Amendment",
+   "19th Amendment"
+  ]
+ },
+ {
+  "id": "civics-022",
+  "title": "Civics question 22",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Which amendment lowered the voting age to 18?",
+  "answer": [
+   "Twenty-sixth Amendment",
+   "26th Amendment"
+  ]
+ },
+ {
+  "id": "civics-023",
+  "title": "Civics question 23",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Who becomes president if the president can no longer serve?",
+  "answer": [
+   "Vice President",
+   "The Vice President"
+  ]
+ },
+ {
+  "id": "civics-024",
+  "title": "Civics question 24",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Who serves as president of the U.S. Senate?",
+  "answer": [
+   "Vice President",
+   "The Vice President"
+  ]
+ },
+ {
+  "id": "civics-025",
+  "title": "Civics question 25",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What is the system that lets each branch limit the others called?",
+  "answer": [
+   "Checks and balances"
+  ]
+ },
+ {
+  "id": "civics-026",
+  "title": "Civics question 26",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What is the formal charging of a federal official with misconduct by the House called?",
+  "answer": [
+   "Impeachment"
+  ]
+ },
+ {
+  "id": "civics-027",
+  "title": "Civics question 27",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Which chamber of Congress holds impeachment trials?",
+  "answer": [
+   "Senate"
+  ]
+ },
+ {
+  "id": "civics-028",
+  "title": "Civics question 28",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "How many electoral votes are needed to win the U.S. presidency?",
+  "answer": [
+   "270"
+  ]
+ },
+ {
+  "id": "civics-029",
+  "title": "Civics question 29",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Which body formally elects the U.S. president?",
+  "answer": [
+   "Electoral College"
+  ]
+ },
+ {
+  "id": "civics-030",
+  "title": "Civics question 30",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What is the official count of the U.S. population taken every ten years called?",
+  "answer": [
+   "Census"
+  ]
+ },
+ {
+  "id": "civics-031",
+  "title": "Civics question 31",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Which office holds the role of commander in chief of the U.S. military?",
+  "answer": [
+   "President",
+   "The President",
+   "Presidency"
+  ]
+ },
+ {
+  "id": "civics-032",
+  "title": "Civics question 32",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What can the president use to reject a bill passed by Congress?",
+  "answer": [
+   "Veto"
+  ]
+ },
+ {
+  "id": "civics-033",
+  "title": "Civics question 33",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What fraction of both chambers is needed to override a presidential veto?",
+  "answer": [
+   "Two-thirds",
+   "2/3"
+  ]
+ },
+ {
+  "id": "civics-034",
+  "title": "Civics question 34",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What is the U.S. national anthem called?",
+  "answer": [
+   "The Star-Spangled Banner",
+   "Star-Spangled Banner"
+  ]
+ },
+ {
+  "id": "civics-035",
+  "title": "Civics question 35",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "In which building does Congress meet?",
+  "answer": [
+   "Capitol",
+   "U.S. Capitol",
+   "Capitol Building"
+  ]
+ },
+ {
+  "id": "civics-036",
+  "title": "Civics question 36",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What is the president's official residence called?",
+  "answer": [
+   "White House"
+  ]
+ },
+ {
+  "id": "civics-037",
+  "title": "Civics question 37",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "In what year was the U.S. Constitution signed?",
+  "answer": [
+   "1787"
+  ]
+ },
+ {
+  "id": "civics-038",
+  "title": "Civics question 38",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What are the first three words of the U.S. Constitution?",
+  "answer": [
+   "We the People"
+  ]
+ },
+ {
+  "id": "civics-039",
+  "title": "Civics question 39",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Who signs bills into law?",
+  "answer": [
+   "President",
+   "The President"
+  ]
+ },
+ {
+  "id": "civics-040",
+  "title": "Civics question 40",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Which chamber confirms Supreme Court justices?",
+  "answer": [
+   "Senate"
+  ]
+ },
+ {
+  "id": "civics-041",
+  "title": "Civics question 41",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Who nominates federal judges?",
+  "answer": [
+   "President",
+   "The President"
+  ]
+ },
+ {
+  "id": "civics-042",
+  "title": "Civics question 42",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "How many states are in the United States?",
+  "answer": [
+   "50",
+   "fifty"
+  ]
+ },
+ {
+  "id": "civics-043",
+  "title": "Civics question 43",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What is the capital of the United States?",
+  "answer": [
+   "Washington, D.C.",
+   "Washington DC",
+   "Washington"
+  ]
+ },
+ {
+  "id": "civics-044",
+  "title": "Civics question 44",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Which document declared American independence from Britain?",
+  "answer": [
+   "Declaration of Independence"
+  ]
+ },
+ {
+  "id": "civics-045",
+  "title": "Civics question 45",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What is the sharing of power between the national and state governments called?",
+  "answer": [
+   "Federalism"
+  ]
+ },
+ {
+  "id": "civics-046",
+  "title": "Civics question 46",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What is the elected head of a U.S. state government called?",
+  "answer": [
+   "Governor"
+  ]
+ },
+ {
+  "id": "civics-047",
+  "title": "Civics question 47",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "What was the first constitution of the United States, replaced in 1789?",
+  "answer": [
+   "Articles of Confederation"
+  ]
+ },
+ {
+  "id": "civics-048",
+  "title": "Civics question 48",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "How often are elections for the U.S. House held?",
+  "answer": [
+   "Every two years",
+   "Every 2 years",
+   "2 years"
+  ]
+ },
+ {
+  "id": "civics-049",
+  "title": "Civics question 49",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "Which U.S. court is the highest in the land?",
+  "answer": [
+   "Supreme Court",
+   "U.S. Supreme Court"
+  ]
+ },
+ {
+  "id": "civics-050",
+  "title": "Civics question 50",
+  "category": "Civics",
+  "difficulty": "Core",
+  "prompt": "How many amendments does the U.S. Constitution have?",
+  "answer": [
+   "27",
+   "twenty-seven"
+  ]
+ },
+ {
+  "id": "mathematics-001",
+  "title": "Mathematics question 1",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 12 multiplied by 12?",
+  "answer": [
+   "144"
+  ]
+ },
+ {
+  "id": "mathematics-002",
+  "title": "Mathematics question 2",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 15% of 200?",
+  "answer": [
+   "30"
+  ]
+ },
+ {
+  "id": "mathematics-003",
+  "title": "Mathematics question 3",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the square root of 169?",
+  "answer": [
+   "13"
+  ]
+ },
+ {
+  "id": "mathematics-004",
+  "title": "Mathematics question 4",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 7 times 8?",
+  "answer": [
+   "56"
+  ]
+ },
+ {
+  "id": "mathematics-005",
+  "title": "Mathematics question 5",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 2 to the power of 10?",
+  "answer": [
+   "1024"
+  ]
+ },
+ {
+  "id": "mathematics-006",
+  "title": "Mathematics question 6",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 100 divided by 8?",
+  "answer": [
+   "12.5"
+  ]
+ },
+ {
+  "id": "mathematics-007",
+  "title": "Mathematics question 7",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 3/4 written as a decimal?",
+  "answer": [
+   "0.75"
+  ]
+ },
+ {
+  "id": "mathematics-008",
+  "title": "Mathematics question 8",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the sum of the interior angles of a triangle, in degrees?",
+  "answer": [
+   "180"
+  ]
+ },
+ {
+  "id": "mathematics-009",
+  "title": "Mathematics question 9",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the sum of the interior angles of a quadrilateral, in degrees?",
+  "answer": [
+   "360"
+  ]
+ },
+ {
+  "id": "mathematics-010",
+  "title": "Mathematics question 10",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the area of a rectangle 7 units long and 9 units wide?",
+  "answer": [
+   "63"
+  ]
+ },
+ {
+  "id": "mathematics-011",
+  "title": "Mathematics question 11",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the perimeter of a square with sides of 6 units?",
+  "answer": [
+   "24"
+  ]
+ },
+ {
+  "id": "mathematics-012",
+  "title": "Mathematics question 12",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the area of a circle with radius 3, in terms of pi?",
+  "answer": [
+   "9π",
+   "9pi",
+   "9 pi"
+  ]
+ },
+ {
+  "id": "mathematics-013",
+  "title": "Mathematics question 13",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the smallest prime number greater than 7?",
+  "answer": [
+   "11"
+  ]
+ },
+ {
+  "id": "mathematics-014",
+  "title": "Mathematics question 14",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 17 multiplied by 23?",
+  "answer": [
+   "391"
+  ]
+ },
+ {
+  "id": "mathematics-015",
+  "title": "Mathematics question 15",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "Solve for x: 2x + 6 = 20.",
+  "answer": [
+   "7",
+   "x = 7"
+  ]
+ },
+ {
+  "id": "mathematics-016",
+  "title": "Mathematics question 16",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "Solve for x: 5x - 3 = 22.",
+  "answer": [
+   "5",
+   "x = 5"
+  ]
+ },
+ {
+  "id": "mathematics-017",
+  "title": "Mathematics question 17",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the least common multiple of 4 and 6?",
+  "answer": [
+   "12"
+  ]
+ },
+ {
+  "id": "mathematics-018",
+  "title": "Mathematics question 18",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the greatest common divisor of 36 and 48?",
+  "answer": [
+   "12"
+  ]
+ },
+ {
+  "id": "mathematics-019",
+  "title": "Mathematics question 19",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 5 factorial?",
+  "answer": [
+   "120"
+  ]
+ },
+ {
+  "id": "mathematics-020",
+  "title": "Mathematics question 20",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 1001 minus 999?",
+  "answer": [
+   "2"
+  ]
+ },
+ {
+  "id": "mathematics-021",
+  "title": "Mathematics question 21",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "How many minutes are in 3.5 hours?",
+  "answer": [
+   "210"
+  ]
+ },
+ {
+  "id": "mathematics-022",
+  "title": "Mathematics question 22",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 0.2 times 0.3?",
+  "answer": [
+   "0.06"
+  ]
+ },
+ {
+  "id": "mathematics-023",
+  "title": "Mathematics question 23",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 1/8 as a percentage?",
+  "answer": [
+   "12.5%",
+   "12.5"
+  ]
+ },
+ {
+  "id": "mathematics-024",
+  "title": "Mathematics question 24",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the mean of 4, 8 and 15?",
+  "answer": [
+   "9"
+  ]
+ },
+ {
+  "id": "mathematics-025",
+  "title": "Mathematics question 25",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the median of 3, 9, 1, 7 and 5?",
+  "answer": [
+   "5"
+  ]
+ },
+ {
+  "id": "mathematics-026",
+  "title": "Mathematics question 26",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 2 cubed plus 3 squared?",
+  "answer": [
+   "17"
+  ]
+ },
+ {
+  "id": "mathematics-027",
+  "title": "Mathematics question 27",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the hypotenuse of a right triangle with legs 3 and 4?",
+  "answer": [
+   "5"
+  ]
+ },
+ {
+  "id": "mathematics-028",
+  "title": "Mathematics question 28",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the hypotenuse of a right triangle with legs 5 and 12?",
+  "answer": [
+   "13"
+  ]
+ },
+ {
+  "id": "mathematics-029",
+  "title": "Mathematics question 29",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "How many sides does a hexagon have?",
+  "answer": [
+   "6",
+   "six"
+  ]
+ },
+ {
+  "id": "mathematics-030",
+  "title": "Mathematics question 30",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "How many degrees are in a right angle?",
+  "answer": [
+   "90"
+  ]
+ },
+ {
+  "id": "mathematics-031",
+  "title": "Mathematics question 31",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is -7 + 12?",
+  "answer": [
+   "5"
+  ]
+ },
+ {
+  "id": "mathematics-032",
+  "title": "Mathematics question 32",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is (-4) times (-6)?",
+  "answer": [
+   "24"
+  ]
+ },
+ {
+  "id": "mathematics-033",
+  "title": "Mathematics question 33",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is pi rounded to two decimal places?",
+  "answer": [
+   "3.14"
+  ]
+ },
+ {
+  "id": "mathematics-034",
+  "title": "Mathematics question 34",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 9 squared minus 4 squared?",
+  "answer": [
+   "65"
+  ]
+ },
+ {
+  "id": "mathematics-035",
+  "title": "Mathematics question 35",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "A $40 shirt is discounted 25%. What is the sale price in dollars?",
+  "answer": [
+   "30",
+   "$30"
+  ]
+ },
+ {
+  "id": "mathematics-036",
+  "title": "Mathematics question 36",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the simple interest on $1000 at 5% per year for 3 years, in dollars?",
+  "answer": [
+   "150",
+   "$150"
+  ]
+ },
+ {
+  "id": "mathematics-037",
+  "title": "Mathematics question 37",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 1/2 + 1/3 as a fraction?",
+  "answer": [
+   "5/6"
+  ]
+ },
+ {
+  "id": "mathematics-038",
+  "title": "Mathematics question 38",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 3/5 of 45?",
+  "answer": [
+   "27"
+  ]
+ },
+ {
+  "id": "mathematics-039",
+  "title": "Mathematics question 39",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is log base 10 of 1000?",
+  "answer": [
+   "3"
+  ]
+ },
+ {
+  "id": "mathematics-040",
+  "title": "Mathematics question 40",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is any nonzero number to the power of 0?",
+  "answer": [
+   "1",
+   "one"
+  ]
+ },
+ {
+  "id": "mathematics-041",
+  "title": "Mathematics question 41",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "How many edges does a cube have?",
+  "answer": [
+   "12"
+  ]
+ },
+ {
+  "id": "mathematics-042",
+  "title": "Mathematics question 42",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "How many faces does a cube have?",
+  "answer": [
+   "6",
+   "six"
+  ]
+ },
+ {
+  "id": "mathematics-043",
+  "title": "Mathematics question 43",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the volume of a cube with sides of 4 units?",
+  "answer": [
+   "64"
+  ]
+ },
+ {
+  "id": "mathematics-044",
+  "title": "Mathematics question 44",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 11 times 11?",
+  "answer": [
+   "121"
+  ]
+ },
+ {
+  "id": "mathematics-045",
+  "title": "Mathematics question 45",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the Roman numeral XIV in Arabic numerals?",
+  "answer": [
+   "14"
+  ]
+ },
+ {
+  "id": "mathematics-046",
+  "title": "Mathematics question 46",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 25% of 80?",
+  "answer": [
+   "20"
+  ]
+ },
+ {
+  "id": "mathematics-047",
+  "title": "Mathematics question 47",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the square root of 144?",
+  "answer": [
+   "12"
+  ]
+ },
+ {
+  "id": "mathematics-048",
+  "title": "Mathematics question 48",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the slope of the line through (0, 0) and (2, 6)?",
+  "answer": [
+   "3"
+  ]
+ },
+ {
+  "id": "mathematics-049",
+  "title": "Mathematics question 49",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is 7! divided by 5!?",
+  "answer": [
+   "42"
+  ]
+ },
+ {
+  "id": "mathematics-050",
+  "title": "Mathematics question 50",
+  "category": "Mathematics",
+  "difficulty": "Core",
+  "prompt": "What is the sum of the whole numbers from 1 to 100?",
+  "answer": [
+   "5050"
+  ]
+ },
+ {
+  "id": "computing-001",
+  "title": "Computing question 1",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does CPU stand for?",
+  "answer": [
+   "Central Processing Unit"
+  ]
+ },
+ {
+  "id": "computing-002",
+  "title": "Computing question 2",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does RAM stand for?",
+  "answer": [
+   "Random Access Memory"
+  ]
+ },
+ {
+  "id": "computing-003",
+  "title": "Computing question 3",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does HTTP stand for?",
+  "answer": [
+   "Hypertext Transfer Protocol",
+   "HyperText Transfer Protocol"
+  ]
+ },
+ {
+  "id": "computing-004",
+  "title": "Computing question 4",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does HTML stand for?",
+  "answer": [
+   "Hypertext Markup Language",
+   "HyperText Markup Language"
+  ]
+ },
+ {
+  "id": "computing-005",
+  "title": "Computing question 5",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does CSS stand for?",
+  "answer": [
+   "Cascading Style Sheets"
+  ]
+ },
+ {
+  "id": "computing-006",
+  "title": "Computing question 6",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does API stand for?",
+  "answer": [
+   "Application Programming Interface"
+  ]
+ },
+ {
+  "id": "computing-007",
+  "title": "Computing question 7",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does JSON stand for?",
+  "answer": [
+   "JavaScript Object Notation"
+  ]
+ },
+ {
+  "id": "computing-008",
+  "title": "Computing question 8",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does SQL stand for?",
+  "answer": [
+   "Structured Query Language"
+  ]
+ },
+ {
+  "id": "computing-009",
+  "title": "Computing question 9",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does URL stand for?",
+  "answer": [
+   "Uniform Resource Locator"
+  ]
+ },
+ {
+  "id": "computing-010",
+  "title": "Computing question 10",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does GPU stand for?",
+  "answer": [
+   "Graphics Processing Unit"
+  ]
+ },
+ {
+  "id": "computing-011",
+  "title": "Computing question 11",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "How many bits are in a byte?",
+  "answer": [
+   "8",
+   "eight"
+  ]
+ },
+ {
+  "id": "computing-012",
+  "title": "Computing question 12",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What is the base of the binary number system?",
+  "answer": [
+   "2",
+   "two"
+  ]
+ },
+ {
+  "id": "computing-013",
+  "title": "Computing question 13",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What is binary 1010 in decimal?",
+  "answer": [
+   "10"
+  ]
+ },
+ {
+  "id": "computing-014",
+  "title": "Computing question 14",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What is decimal 255 in hexadecimal?",
+  "answer": [
+   "FF",
+   "0xFF"
+  ]
+ },
+ {
+  "id": "computing-015",
+  "title": "Computing question 15",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which programming language runs natively in web browsers?",
+  "answer": [
+   "JavaScript",
+   "JS"
+  ]
+ },
+ {
+  "id": "computing-016",
+  "title": "Computing question 16",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which data structure is first-in, first-out?",
+  "answer": [
+   "Queue"
+  ]
+ },
+ {
+  "id": "computing-017",
+  "title": "Computing question 17",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which data structure is last-in, first-out?",
+  "answer": [
+   "Stack"
+  ]
+ },
+ {
+  "id": "computing-018",
+  "title": "Computing question 18",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What is the time complexity of binary search?",
+  "answer": [
+   "O(log n)",
+   "logarithmic"
+  ]
+ },
+ {
+  "id": "computing-019",
+  "title": "Computing question 19",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which company develops the Windows operating system?",
+  "answer": [
+   "Microsoft"
+  ]
+ },
+ {
+  "id": "computing-020",
+  "title": "Computing question 20",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Who created the Linux kernel?",
+  "answer": [
+   "Linus Torvalds",
+   "Torvalds"
+  ]
+ },
+ {
+  "id": "computing-021",
+  "title": "Computing question 21",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which version control system was created by Linus Torvalds?",
+  "answer": [
+   "Git"
+  ]
+ },
+ {
+  "id": "computing-022",
+  "title": "Computing question 22",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which protocol encrypts web traffic in the browser's padlock connections?",
+  "answer": [
+   "HTTPS",
+   "TLS",
+   "SSL"
+  ]
+ },
+ {
+  "id": "computing-023",
+  "title": "Computing question 23",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What is the default port for HTTP?",
+  "answer": [
+   "80"
+  ]
+ },
+ {
+  "id": "computing-024",
+  "title": "Computing question 24",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What is the default port for HTTPS?",
+  "answer": [
+   "443"
+  ]
+ },
+ {
+  "id": "computing-025",
+  "title": "Computing question 25",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does DNS translate domain names into?",
+  "answer": [
+   "IP addresses",
+   "IP address"
+  ]
+ },
+ {
+  "id": "computing-026",
+  "title": "Computing question 26",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which character begins a JSON object?",
+  "answer": [
+   "{"
+  ]
+ },
+ {
+  "id": "computing-027",
+  "title": "Computing question 27",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which character starts a comment in Python?",
+  "answer": [
+   "#"
+  ]
+ },
+ {
+  "id": "computing-028",
+  "title": "Computing question 28",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which Python keyword defines a function?",
+  "answer": [
+   "def"
+  ]
+ },
+ {
+  "id": "computing-029",
+  "title": "Computing question 29",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What is a running instance of a program called?",
+  "answer": [
+   "Process"
+  ]
+ },
+ {
+  "id": "computing-030",
+  "title": "Computing question 30",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What is the smallest unit of data in a computer?",
+  "answer": [
+   "Bit"
+  ]
+ },
+ {
+  "id": "computing-031",
+  "title": "Computing question 31",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does OS stand for?",
+  "answer": [
+   "Operating System"
+  ]
+ },
+ {
+  "id": "computing-032",
+  "title": "Computing question 32",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which cloud service model provides virtual machines and networking?",
+  "answer": [
+   "Infrastructure as a Service",
+   "IaaS"
+  ]
+ },
+ {
+  "id": "computing-033",
+  "title": "Computing question 33",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does AI stand for?",
+  "answer": [
+   "Artificial Intelligence"
+  ]
+ },
+ {
+  "id": "computing-034",
+  "title": "Computing question 34",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which simple sorting algorithm repeatedly swaps adjacent out-of-order elements?",
+  "answer": [
+   "Bubble sort"
+  ]
+ },
+ {
+  "id": "computing-035",
+  "title": "Computing question 35",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What is the worst-case time complexity of quicksort?",
+  "answer": [
+   "O(n^2)",
+   "O(n²)",
+   "O(n2)",
+   "quadratic"
+  ]
+ },
+ {
+  "id": "computing-036",
+  "title": "Computing question 36",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which HTTP status code means Not Found?",
+  "answer": [
+   "404"
+  ]
+ },
+ {
+  "id": "computing-037",
+  "title": "Computing question 37",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which HTTP status code means OK?",
+  "answer": [
+   "200"
+  ]
+ },
+ {
+  "id": "computing-038",
+  "title": "Computing question 38",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does IP stand for in IP address?",
+  "answer": [
+   "Internet Protocol"
+  ]
+ },
+ {
+  "id": "computing-039",
+  "title": "Computing question 39",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "In which programming language is most of the Linux kernel written?",
+  "answer": [
+   "C"
+  ]
+ },
+ {
+  "id": "computing-040",
+  "title": "Computing question 40",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What is a function that calls itself called?",
+  "answer": [
+   "Recursive function",
+   "Recursion"
+  ]
+ },
+ {
+  "id": "computing-041",
+  "title": "Computing question 41",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does LAN stand for?",
+  "answer": [
+   "Local Area Network"
+  ]
+ },
+ {
+  "id": "computing-042",
+  "title": "Computing question 42",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does VPN stand for?",
+  "answer": [
+   "Virtual Private Network"
+  ]
+ },
+ {
+  "id": "computing-043",
+  "title": "Computing question 43",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What is storage that keeps data without power, such as an SSD, called?",
+  "answer": [
+   "Non-volatile",
+   "Nonvolatile",
+   "Non-volatile memory",
+   "Persistent storage"
+  ]
+ },
+ {
+  "id": "computing-044",
+  "title": "Computing question 44",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "How many kilobytes are in a megabyte, using the binary convention?",
+  "answer": [
+   "1024"
+  ]
+ },
+ {
+  "id": "computing-045",
+  "title": "Computing question 45",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which logic gate outputs true if at least one input is true?",
+  "answer": [
+   "OR",
+   "OR gate"
+  ]
+ },
+ {
+  "id": "computing-046",
+  "title": "Computing question 46",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What does WWW stand for?",
+  "answer": [
+   "World Wide Web"
+  ]
+ },
+ {
+  "id": "computing-047",
+  "title": "Computing question 47",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "What is finding and fixing errors in code called?",
+  "answer": [
+   "Debugging"
+  ]
+ },
+ {
+  "id": "computing-048",
+  "title": "Computing question 48",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "How many distinct values can one byte represent?",
+  "answer": [
+   "256"
+  ]
+ },
+ {
+  "id": "computing-049",
+  "title": "Computing question 49",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which keyword starts a conditional statement in most programming languages?",
+  "answer": [
+   "if"
+  ]
+ },
+ {
+  "id": "computing-050",
+  "title": "Computing question 50",
+  "category": "Computing",
+  "difficulty": "Core",
+  "prompt": "Which data structure stores key-value pairs with fast lookup?",
+  "answer": [
+   "Hash table",
+   "Hash map",
+   "Dictionary",
+   "Map"
+  ]
+ },
+ {
+  "id": "literature-001",
+  "title": "Literature question 1",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Romeo and Juliet?",
+  "answer": [
+   "William Shakespeare",
+   "Shakespeare"
+  ]
+ },
+ {
+  "id": "literature-002",
+  "title": "Literature question 2",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Pride and Prejudice?",
+  "answer": [
+   "Jane Austen",
+   "Austen"
+  ]
+ },
+ {
+  "id": "literature-003",
+  "title": "Literature question 3",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote the novel 1984?",
+  "answer": [
+   "George Orwell",
+   "Orwell"
+  ]
+ },
+ {
+  "id": "literature-004",
+  "title": "Literature question 4",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote To Kill a Mockingbird?",
+  "answer": [
+   "Harper Lee"
+  ]
+ },
+ {
+  "id": "literature-005",
+  "title": "Literature question 5",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote The Great Gatsby?",
+  "answer": [
+   "F. Scott Fitzgerald",
+   "Scott Fitzgerald",
+   "Fitzgerald"
+  ]
+ },
+ {
+  "id": "literature-006",
+  "title": "Literature question 6",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Moby-Dick?",
+  "answer": [
+   "Herman Melville",
+   "Melville"
+  ]
+ },
+ {
+  "id": "literature-007",
+  "title": "Literature question 7",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote War and Peace?",
+  "answer": [
+   "Leo Tolstoy",
+   "Tolstoy"
+  ]
+ },
+ {
+  "id": "literature-008",
+  "title": "Literature question 8",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Don Quixote?",
+  "answer": [
+   "Miguel de Cervantes",
+   "Cervantes"
+  ]
+ },
+ {
+  "id": "literature-009",
+  "title": "Literature question 9",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Which ancient Greek poet is credited with The Odyssey?",
+  "answer": [
+   "Homer"
+  ]
+ },
+ {
+  "id": "literature-010",
+  "title": "Literature question 10",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Hamlet?",
+  "answer": [
+   "William Shakespeare",
+   "Shakespeare"
+  ]
+ },
+ {
+  "id": "literature-011",
+  "title": "Literature question 11",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Frankenstein?",
+  "answer": [
+   "Mary Shelley",
+   "Shelley"
+  ]
+ },
+ {
+  "id": "literature-012",
+  "title": "Literature question 12",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote the Harry Potter series?",
+  "answer": [
+   "J.K. Rowling",
+   "JK Rowling",
+   "Rowling"
+  ]
+ },
+ {
+  "id": "literature-013",
+  "title": "Literature question 13",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote The Hobbit?",
+  "answer": [
+   "J.R.R. Tolkien",
+   "Tolkien"
+  ]
+ },
+ {
+  "id": "literature-014",
+  "title": "Literature question 14",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Crime and Punishment?",
+  "answer": [
+   "Fyodor Dostoevsky",
+   "Dostoevsky",
+   "Dostoyevsky"
+  ]
+ },
+ {
+  "id": "literature-015",
+  "title": "Literature question 15",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote One Hundred Years of Solitude?",
+  "answer": [
+   "Gabriel García Márquez",
+   "Gabriel Garcia Marquez",
+   "García Márquez",
+   "Garcia Marquez"
+  ]
+ },
+ {
+  "id": "literature-016",
+  "title": "Literature question 16",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote The Divine Comedy?",
+  "answer": [
+   "Dante Alighieri",
+   "Dante"
+  ]
+ },
+ {
+  "id": "literature-017",
+  "title": "Literature question 17",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Jane Eyre?",
+  "answer": [
+   "Charlotte Brontë",
+   "Charlotte Bronte"
+  ]
+ },
+ {
+  "id": "literature-018",
+  "title": "Literature question 18",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Wuthering Heights?",
+  "answer": [
+   "Emily Brontë",
+   "Emily Bronte"
+  ]
+ },
+ {
+  "id": "literature-019",
+  "title": "Literature question 19",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Adventures of Huckleberry Finn?",
+  "answer": [
+   "Mark Twain",
+   "Twain",
+   "Samuel Clemens"
+  ]
+ },
+ {
+  "id": "literature-020",
+  "title": "Literature question 20",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote The Catcher in the Rye?",
+  "answer": [
+   "J.D. Salinger",
+   "Salinger"
+  ]
+ },
+ {
+  "id": "literature-021",
+  "title": "Literature question 21",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Brave New World?",
+  "answer": [
+   "Aldous Huxley",
+   "Huxley"
+  ]
+ },
+ {
+  "id": "literature-022",
+  "title": "Literature question 22",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Fahrenheit 451?",
+  "answer": [
+   "Ray Bradbury",
+   "Bradbury"
+  ]
+ },
+ {
+  "id": "literature-023",
+  "title": "Literature question 23",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote the poem The Raven?",
+  "answer": [
+   "Edgar Allan Poe",
+   "Poe"
+  ]
+ },
+ {
+  "id": "literature-024",
+  "title": "Literature question 24",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Les Misérables?",
+  "answer": [
+   "Victor Hugo",
+   "Hugo"
+  ]
+ },
+ {
+  "id": "literature-025",
+  "title": "Literature question 25",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Anna Karenina?",
+  "answer": [
+   "Leo Tolstoy",
+   "Tolstoy"
+  ]
+ },
+ {
+  "id": "literature-026",
+  "title": "Literature question 26",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Great Expectations?",
+  "answer": [
+   "Charles Dickens",
+   "Dickens"
+  ]
+ },
+ {
+  "id": "literature-027",
+  "title": "Literature question 27",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Of Mice and Men?",
+  "answer": [
+   "John Steinbeck",
+   "Steinbeck"
+  ]
+ },
+ {
+  "id": "literature-028",
+  "title": "Literature question 28",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote The Old Man and the Sea?",
+  "answer": [
+   "Ernest Hemingway",
+   "Hemingway"
+  ]
+ },
+ {
+  "id": "literature-029",
+  "title": "Literature question 29",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Little Women?",
+  "answer": [
+   "Louisa May Alcott",
+   "Alcott"
+  ]
+ },
+ {
+  "id": "literature-030",
+  "title": "Literature question 30",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Dracula?",
+  "answer": [
+   "Bram Stoker",
+   "Stoker"
+  ]
+ },
+ {
+  "id": "literature-031",
+  "title": "Literature question 31",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote The Lord of the Rings?",
+  "answer": [
+   "J.R.R. Tolkien",
+   "Tolkien"
+  ]
+ },
+ {
+  "id": "literature-032",
+  "title": "Literature question 32",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "What is the name of Arthur Conan Doyle's famous detective?",
+  "answer": [
+   "Sherlock Holmes",
+   "Holmes"
+  ]
+ },
+ {
+  "id": "literature-033",
+  "title": "Literature question 33",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who is the captain hunting the white whale in Moby-Dick?",
+  "answer": [
+   "Captain Ahab",
+   "Ahab"
+  ]
+ },
+ {
+  "id": "literature-034",
+  "title": "Literature question 34",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "What is a 14-line poem with a fixed rhyme scheme called?",
+  "answer": [
+   "Sonnet"
+  ]
+ },
+ {
+  "id": "literature-035",
+  "title": "Literature question 35",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "What is a comparison using \"like\" or \"as\" called?",
+  "answer": [
+   "Simile"
+  ]
+ },
+ {
+  "id": "literature-036",
+  "title": "Literature question 36",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "What is a direct comparison without \"like\" or \"as\" called?",
+  "answer": [
+   "Metaphor"
+  ]
+ },
+ {
+  "id": "literature-037",
+  "title": "Literature question 37",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "What is the main character of a story called?",
+  "answer": [
+   "Protagonist"
+  ]
+ },
+ {
+  "id": "literature-038",
+  "title": "Literature question 38",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "What is the character who opposes the main character called?",
+  "answer": [
+   "Antagonist"
+  ]
+ },
+ {
+  "id": "literature-039",
+  "title": "Literature question 39",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "What is a three-line Japanese poem of 5, 7 and 5 syllables called?",
+  "answer": [
+   "Haiku"
+  ]
+ },
+ {
+  "id": "literature-040",
+  "title": "Literature question 40",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "What is the repetition of initial consonant sounds called?",
+  "answer": [
+   "Alliteration"
+  ]
+ },
+ {
+  "id": "literature-041",
+  "title": "Literature question 41",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "In which novel does Winston Smith live under Big Brother?",
+  "answer": [
+   "1984",
+   "Nineteen Eighty-Four"
+  ]
+ },
+ {
+  "id": "literature-042",
+  "title": "Literature question 42",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Which Shakespeare play contains the line \"To be, or not to be\"?",
+  "answer": [
+   "Hamlet"
+  ]
+ },
+ {
+  "id": "literature-043",
+  "title": "Literature question 43",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Which ancient Greek poet is credited with The Iliad?",
+  "answer": [
+   "Homer"
+  ]
+ },
+ {
+  "id": "literature-044",
+  "title": "Literature question 44",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Macbeth?",
+  "answer": [
+   "William Shakespeare",
+   "Shakespeare"
+  ]
+ },
+ {
+  "id": "literature-045",
+  "title": "Literature question 45",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote the poem \"The Road Not Taken\"?",
+  "answer": [
+   "Robert Frost",
+   "Frost"
+  ]
+ },
+ {
+  "id": "literature-046",
+  "title": "Literature question 46",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Alice's Adventures in Wonderland?",
+  "answer": [
+   "Lewis Carroll",
+   "Carroll"
+  ]
+ },
+ {
+  "id": "literature-047",
+  "title": "Literature question 47",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote The Metamorphosis, about Gregor Samsa?",
+  "answer": [
+   "Franz Kafka",
+   "Kafka"
+  ]
+ },
+ {
+  "id": "literature-048",
+  "title": "Literature question 48",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote Things Fall Apart?",
+  "answer": [
+   "Chinua Achebe",
+   "Achebe"
+  ]
+ },
+ {
+  "id": "literature-049",
+  "title": "Literature question 49",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote A Tale of Two Cities?",
+  "answer": [
+   "Charles Dickens",
+   "Dickens"
+  ]
+ },
+ {
+  "id": "literature-050",
+  "title": "Literature question 50",
+  "category": "Literature",
+  "difficulty": "Core",
+  "prompt": "Who wrote The Adventures of Tom Sawyer?",
+  "answer": [
+   "Mark Twain",
+   "Twain",
+   "Samuel Clemens"
+  ]
+ },
+ {
+  "id": "reasoning-001",
+  "title": "Reasoning question 1",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A train travels at 60 km/h for 2.5 hours. How many kilometres does it travel?",
+  "answer": [
+   "150"
+  ]
+ },
+ {
+  "id": "reasoning-002",
+  "title": "Reasoning question 2",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "Tom has 3 times as many apples as Sara, who has 4. How many apples do they have together?",
+  "answer": [
+   "16"
+  ]
+ },
+ {
+  "id": "reasoning-003",
+  "title": "Reasoning question 3",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A book costs $12 and a pen costs $3. How many dollars do 2 books and 4 pens cost?",
+  "answer": [
+   "36",
+   "$36"
+  ]
+ },
+ {
+  "id": "reasoning-004",
+  "title": "Reasoning question 4",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "If 5 machines make 5 widgets in 5 minutes, how many minutes do 100 machines need to make 100 widgets?",
+  "answer": [
+   "5"
+  ]
+ },
+ {
+  "id": "reasoning-005",
+  "title": "Reasoning question 5",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How many cents does the ball cost?",
+  "answer": [
+   "5"
+  ]
+ },
+ {
+  "id": "reasoning-006",
+  "title": "Reasoning question 6",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A patch of lily pads doubles in size every day and covers a lake on day 48. On which day did it cover half the lake?",
+  "answer": [
+   "47",
+   "Day 47"
+  ]
+ },
+ {
+  "id": "reasoning-007",
+  "title": "Reasoning question 7",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "Anna is 4 years older than Ben. In 6 years their ages will add up to 40. How old is Ben now?",
+  "answer": [
+   "12"
+  ]
+ },
+ {
+  "id": "reasoning-008",
+  "title": "Reasoning question 8",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "Pencils cost 3 for $1. How many dollars do 27 pencils cost?",
+  "answer": [
+   "9",
+   "$9"
+  ]
+ },
+ {
+  "id": "reasoning-009",
+  "title": "Reasoning question 9",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A rectangle is twice as long as it is wide and its perimeter is 36 cm. What is its area in square cm?",
+  "answer": [
+   "72"
+  ]
+ },
+ {
+  "id": "reasoning-010",
+  "title": "Reasoning question 10",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A car uses 8 litres of fuel per 100 km. How many litres does it use for 350 km?",
+  "answer": [
+   "28"
+  ]
+ },
+ {
+  "id": "reasoning-011",
+  "title": "Reasoning question 11",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "If today is Wednesday, what day of the week will it be in 10 days?",
+  "answer": [
+   "Saturday"
+  ]
+ },
+ {
+  "id": "reasoning-012",
+  "title": "Reasoning question 12",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A meeting starts at 9:45 and lasts 1 hour 50 minutes. At what time does it end?",
+  "answer": [
+   "11:35"
+  ]
+ },
+ {
+  "id": "reasoning-013",
+  "title": "Reasoning question 13",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "Sam reads 15 pages a day. How many days does he need to read a 240-page book?",
+  "answer": [
+   "16"
+  ]
+ },
+ {
+  "id": "reasoning-014",
+  "title": "Reasoning question 14",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "An $80 price rises by 10% and then falls by 10%. What is the final price in dollars?",
+  "answer": [
+   "79.2",
+   "$79.20",
+   "79.20"
+  ]
+ },
+ {
+  "id": "reasoning-015",
+  "title": "Reasoning question 15",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "Three friends split a $45 bill and a $6 tip equally. How many dollars does each pay?",
+  "answer": [
+   "17",
+   "$17"
+  ]
+ },
+ {
+  "id": "reasoning-016",
+  "title": "Reasoning question 16",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A tank fills at 4 litres per minute and leaks 1 litre per minute. How many minutes until it holds 30 litres?",
+  "answer": [
+   "10"
+  ]
+ },
+ {
+  "id": "reasoning-017",
+  "title": "Reasoning question 17",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "2 pizzas feed 5 people. How many pizzas are needed for 20 people?",
+  "answer": [
+   "8"
+  ]
+ },
+ {
+  "id": "reasoning-018",
+  "title": "Reasoning question 18",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "Jill walks 3 km north and then 4 km east. How many km is she from her start in a straight line?",
+  "answer": [
+   "5"
+  ]
+ },
+ {
+  "id": "reasoning-019",
+  "title": "Reasoning question 19",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A shirt costs $25 after a 50% discount. What was its original price in dollars?",
+  "answer": [
+   "50",
+   "$50"
+  ]
+ },
+ {
+  "id": "reasoning-020",
+  "title": "Reasoning question 20",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A class has 12 boys and twice as many girls. How many students are in the class?",
+  "answer": [
+   "36"
+  ]
+ },
+ {
+  "id": "reasoning-021",
+  "title": "Reasoning question 21",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "The average of 5 test scores is 80. A sixth test scores 92. What is the new average?",
+  "answer": [
+   "82"
+  ]
+ },
+ {
+  "id": "reasoning-022",
+  "title": "Reasoning question 22",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "What is the angle in degrees between the hour and minute hands at 3:00?",
+  "answer": [
+   "90"
+  ]
+ },
+ {
+  "id": "reasoning-023",
+  "title": "Reasoning question 23",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "How many days are in three non-leap years plus one leap year?",
+  "answer": [
+   "1461"
+  ]
+ },
+ {
+  "id": "reasoning-024",
+  "title": "Reasoning question 24",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "One painter takes 6 hours to paint a fence and another takes 3 hours. How many hours do they take together?",
+  "answer": [
+   "2"
+  ]
+ },
+ {
+  "id": "reasoning-025",
+  "title": "Reasoning question 25",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A town of 1000 people grows 10% each year. How many people live there after 2 years?",
+  "answer": [
+   "1210"
+  ]
+ },
+ {
+  "id": "reasoning-026",
+  "title": "Reasoning question 26",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A recipe uses 3 eggs for 12 cookies. How many eggs are needed for 36 cookies?",
+  "answer": [
+   "9"
+  ]
+ },
+ {
+  "id": "reasoning-027",
+  "title": "Reasoning question 27",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "Mike earns $15 an hour and 1.5 times that for hours over 40. How many dollars does he earn for 44 hours?",
+  "answer": [
+   "690",
+   "$690"
+  ]
+ },
+ {
+  "id": "reasoning-028",
+  "title": "Reasoning question 28",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "What is 30% of 50% of 200?",
+  "answer": [
+   "30"
+  ]
+ },
+ {
+  "id": "reasoning-029",
+  "title": "Reasoning question 29",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "Two numbers add up to 20 and differ by 4. What is the larger number?",
+  "answer": [
+   "12"
+  ]
+ },
+ {
+  "id": "reasoning-030",
+  "title": "Reasoning question 30",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A running track lap is 400 m. How many laps make 10 km?",
+  "answer": [
+   "25"
+  ]
+ },
+ {
+  "id": "reasoning-031",
+  "title": "Reasoning question 31",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "One inch is 2.54 cm. How many centimetres are in 10 inches?",
+  "answer": [
+   "25.4"
+  ]
+ },
+ {
+  "id": "reasoning-032",
+  "title": "Reasoning question 32",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A bus leaves every 15 minutes from 7:00. How many buses leave between 7:00 and 8:00, both included?",
+  "answer": [
+   "5"
+  ]
+ },
+ {
+  "id": "reasoning-033",
+  "title": "Reasoning question 33",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A farmer has 17 sheep and all but 9 run away. How many sheep are left?",
+  "answer": [
+   "9"
+  ]
+ },
+ {
+  "id": "reasoning-034",
+  "title": "Reasoning question 34",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A bag holds 3 red and 5 blue marbles. What is the probability of drawing a red marble, as a fraction?",
+  "answer": [
+   "3/8"
+  ]
+ },
+ {
+  "id": "reasoning-035",
+  "title": "Reasoning question 35",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A fair coin is flipped 3 times. What is the probability of 3 heads, as a fraction?",
+  "answer": [
+   "1/8"
+  ]
+ },
+ {
+  "id": "reasoning-036",
+  "title": "Reasoning question 36",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "In a race you overtake the person in second place. What place are you in now?",
+  "answer": [
+   "Second",
+   "2nd"
+  ]
+ },
+ {
+  "id": "reasoning-037",
+  "title": "Reasoning question 37",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A father is 30 years older than his son. In 5 years he will be 3 times as old as his son. How old is the son now?",
+  "answer": [
+   "10"
+  ]
+ },
+ {
+  "id": "reasoning-038",
+  "title": "Reasoning question 38",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A shop buys an item for $40 and sells it for $50. What is the profit as a percentage of the cost?",
+  "answer": [
+   "25",
+   "25%"
+  ]
+ },
+ {
+  "id": "reasoning-039",
+  "title": "Reasoning question 39",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A car travels 150 km in 2 hours. What is its average speed in km/h?",
+  "answer": [
+   "75"
+  ]
+ },
+ {
+  "id": "reasoning-040",
+  "title": "Reasoning question 40",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A litre of water weighs 1 kg. How many kg do 3.5 litres weigh?",
+  "answer": [
+   "3.5"
+  ]
+ },
+ {
+  "id": "reasoning-041",
+  "title": "Reasoning question 41",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "Each of your steps is 0.8 m long. How many steps do you take to walk 2 km?",
+  "answer": [
+   "2500"
+  ]
+ },
+ {
+  "id": "reasoning-042",
+  "title": "Reasoning question 42",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A movie starts at 7:40 pm and lasts 135 minutes. At what time does it end?",
+  "answer": [
+   "9:55",
+   "9:55 pm"
+  ]
+ },
+ {
+  "id": "reasoning-043",
+  "title": "Reasoning question 43",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "Five people each shake hands once with every other person. How many handshakes are there?",
+  "answer": [
+   "10"
+  ]
+ },
+ {
+  "id": "reasoning-044",
+  "title": "Reasoning question 44",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "Three siblings have consecutive ages that add up to 27. How old is the oldest?",
+  "answer": [
+   "10"
+  ]
+ },
+ {
+  "id": "reasoning-045",
+  "title": "Reasoning question 45",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "$200 is split in the ratio 3:1. How many dollars is the larger share?",
+  "answer": [
+   "150",
+   "$150"
+  ]
+ },
+ {
+  "id": "reasoning-046",
+  "title": "Reasoning question 46",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "8 workers build a wall in 6 days. How many days would 12 workers take at the same rate?",
+  "answer": [
+   "4"
+  ]
+ },
+ {
+  "id": "reasoning-047",
+  "title": "Reasoning question 47",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A phone battery at 90% drains 12% per hour. After how many hours does it reach 30%?",
+  "answer": [
+   "5"
+  ]
+ },
+ {
+  "id": "reasoning-048",
+  "title": "Reasoning question 48",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A car travels 300 km on 25 litres of fuel. How many km does it travel per litre?",
+  "answer": [
+   "12"
+  ]
+ },
+ {
+  "id": "reasoning-049",
+  "title": "Reasoning question 49",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "Alice has twice as many coins as Bob, and together they have 45. How many coins does Alice have?",
+  "answer": [
+   "30"
+  ]
+ },
+ {
+  "id": "reasoning-050",
+  "title": "Reasoning question 50",
+  "category": "Reasoning",
+  "difficulty": "Core",
+  "prompt": "A rope is cut into 4 equal pieces of 2.5 m each. How long was the rope in metres?",
+  "answer": [
+   "10"
+  ]
+ },
+ {
+  "id": "logic-001",
+  "title": "Logic question 1",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "All cats are mammals. Tom is a cat. Is Tom a mammal? Answer yes or no.",
+  "answer": [
+   "Yes"
+  ]
+ },
+ {
+  "id": "logic-002",
+  "title": "Logic question 2",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "All roses are flowers. Some flowers fade quickly. Can we conclude that some roses fade quickly? Answer yes or no.",
+  "answer": [
+   "No"
+  ]
+ },
+ {
+  "id": "logic-003",
+  "title": "Logic question 3",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "What is the next number: 1, 1, 2, 3, 5, 8, ...?",
+  "answer": [
+   "13"
+  ]
+ },
+ {
+  "id": "logic-004",
+  "title": "Logic question 4",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "What is the next number: 3, 6, 9, 12, ...?",
+  "answer": [
+   "15"
+  ]
+ },
+ {
+  "id": "logic-005",
+  "title": "Logic question 5",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "What is the next number: 1, 4, 9, 16, 25, ...?",
+  "answer": [
+   "36"
+  ]
+ },
+ {
+  "id": "logic-006",
+  "title": "Logic question 6",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "What is the next letter: A, C, E, G, ...?",
+  "answer": [
+   "I"
+  ]
+ },
+ {
+  "id": "logic-007",
+  "title": "Logic question 7",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "What is the next letter: Z, Y, X, W, ...?",
+  "answer": [
+   "V"
+  ]
+ },
+ {
+  "id": "logic-008",
+  "title": "Logic question 8",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "All bloops are razzies and all razzies are lazzies. Are all bloops lazzies? Answer yes or no.",
+  "answer": [
+   "Yes"
+  ]
+ },
+ {
+  "id": "logic-009",
+  "title": "Logic question 9",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "If it rains, the ground gets wet. The ground is not wet. Did it rain? Answer yes or no.",
+  "answer": [
+   "No"
+  ]
+ },
+ {
+  "id": "logic-010",
+  "title": "Logic question 10",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Mary is taller than Sue, and Sue is taller than Ann. Who is the shortest?",
+  "answer": [
+   "Ann"
+  ]
+ },
+ {
+  "id": "logic-011",
+  "title": "Logic question 11",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Mary is taller than Sue, and Sue is taller than Ann. Who is the tallest?",
+  "answer": [
+   "Mary"
+  ]
+ },
+ {
+  "id": "logic-012",
+  "title": "Logic question 12",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Which word does not belong: apple, banana, carrot, grape?",
+  "answer": [
+   "Carrot"
+  ]
+ },
+ {
+  "id": "logic-013",
+  "title": "Logic question 13",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Which animal does not belong: dog, cat, eagle, horse?",
+  "answer": [
+   "Eagle"
+  ]
+ },
+ {
+  "id": "logic-014",
+  "title": "Logic question 14",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "What is the opposite of \"always\"?",
+  "answer": [
+   "Never"
+  ]
+ },
+ {
+  "id": "logic-015",
+  "title": "Logic question 15",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "If A implies B, and B is false, is A true or false?",
+  "answer": [
+   "False"
+  ]
+ },
+ {
+  "id": "logic-016",
+  "title": "Logic question 16",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "A is B's father and C is A's father. What is C to B?",
+  "answer": [
+   "Grandfather",
+   "Grandparent"
+  ]
+ },
+ {
+  "id": "logic-017",
+  "title": "Logic question 17",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Some X are Y, and all Y are Z. Must some X be Z? Answer yes or no.",
+  "answer": [
+   "Yes"
+  ]
+ },
+ {
+  "id": "logic-018",
+  "title": "Logic question 18",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Which number does not belong: 2, 3, 5, 9, 11?",
+  "answer": [
+   "9"
+  ]
+ },
+ {
+  "id": "logic-019",
+  "title": "Logic question 19",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "How many sides do three triangles have in total?",
+  "answer": [
+   "9"
+  ]
+ },
+ {
+  "id": "logic-020",
+  "title": "Logic question 20",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "What is the next number: 100, 90, 81, 73, ...?",
+  "answer": [
+   "66"
+  ]
+ },
+ {
+  "id": "logic-021",
+  "title": "Logic question 21",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "What is the next number: 2, 6, 12, 20, 30, ...?",
+  "answer": [
+   "42"
+  ]
+ },
+ {
+  "id": "logic-022",
+  "title": "Logic question 22",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Which is heavier: a kilogram of feathers or a kilogram of steel?",
+  "answer": [
+   "Neither",
+   "Same",
+   "Equal",
+   "They weigh the same"
+  ]
+ },
+ {
+  "id": "logic-023",
+  "title": "Logic question 23",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "No fish are mammals. Whales are mammals. Are whales fish? Answer yes or no.",
+  "answer": [
+   "No"
+  ]
+ },
+ {
+  "id": "logic-024",
+  "title": "Logic question 24",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Is this sentence true or false: \"This sentence has five words.\"",
+  "answer": [
+   "True"
+  ]
+ },
+ {
+  "id": "logic-025",
+  "title": "Logic question 25",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "John is older than Pete, and Pete is older than Mark. Is Mark older than John? Answer yes or no.",
+  "answer": [
+   "No"
+  ]
+ },
+ {
+  "id": "logic-026",
+  "title": "Logic question 26",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "In a row of 5 people, Ana is second from the left. What is her position from the right?",
+  "answer": [
+   "4",
+   "4th",
+   "Fourth"
+  ]
+ },
+ {
+  "id": "logic-027",
+  "title": "Logic question 27",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "A is north of B, and C is south of B. Which point is furthest north?",
+  "answer": [
+   "A"
+  ]
+ },
+ {
+  "id": "logic-028",
+  "title": "Logic question 28",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "You face north and turn 90 degrees clockwise. Which direction do you face?",
+  "answer": [
+   "East"
+  ]
+ },
+ {
+  "id": "logic-029",
+  "title": "Logic question 29",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "You face north and turn 180 degrees. Which direction do you face?",
+  "answer": [
+   "South"
+  ]
+ },
+ {
+  "id": "logic-030",
+  "title": "Logic question 30",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "What comes next: Monday, Wednesday, Friday, ...?",
+  "answer": [
+   "Sunday"
+  ]
+ },
+ {
+  "id": "logic-031",
+  "title": "Logic question 31",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "What comes next in this sequence of month initials: J, F, M, A, M, J, ...?",
+  "answer": [
+   "J"
+  ]
+ },
+ {
+  "id": "logic-032",
+  "title": "Logic question 32",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "If CAT is coded as DBU by shifting each letter forward by one, how is DOG coded?",
+  "answer": [
+   "EPH"
+  ]
+ },
+ {
+  "id": "logic-033",
+  "title": "Logic question 33",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "If 1 = 5, 2 = 10 and 3 = 15, what does 4 equal?",
+  "answer": [
+   "20"
+  ]
+ },
+ {
+  "id": "logic-034",
+  "title": "Logic question 34",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Which number is larger: 0.5 or 0.45?",
+  "answer": [
+   "0.5"
+  ]
+ },
+ {
+  "id": "logic-035",
+  "title": "Logic question 35",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "A bat is to a cave as a bee is to a what?",
+  "answer": [
+   "Hive",
+   "Beehive"
+  ]
+ },
+ {
+  "id": "logic-036",
+  "title": "Logic question 36",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Hand is to glove as foot is to what?",
+  "answer": [
+   "Sock",
+   "Shoe"
+  ]
+ },
+ {
+  "id": "logic-037",
+  "title": "Logic question 37",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Book is to read as song is to what?",
+  "answer": [
+   "Listen",
+   "Sing",
+   "Hear"
+  ]
+ },
+ {
+  "id": "logic-038",
+  "title": "Logic question 38",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Three boxes hold one prize. Box 1 is empty and box 3 is empty. Which box holds the prize?",
+  "answer": [
+   "2",
+   "Box 2"
+  ]
+ },
+ {
+  "id": "logic-039",
+  "title": "Logic question 39",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "All squares are rectangles. Is every rectangle a square? Answer yes or no.",
+  "answer": [
+   "No"
+  ]
+ },
+ {
+  "id": "logic-040",
+  "title": "Logic question 40",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "What is the next number: 1, 3, 7, 15, 31, ...?",
+  "answer": [
+   "63"
+  ]
+ },
+ {
+  "id": "logic-041",
+  "title": "Logic question 41",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "What is the next number: 5, 10, 20, 40, ...?",
+  "answer": [
+   "80"
+  ]
+ },
+ {
+  "id": "logic-042",
+  "title": "Logic question 42",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "How many letters are in the word LOGIC?",
+  "answer": [
+   "5",
+   "five"
+  ]
+ },
+ {
+  "id": "logic-043",
+  "title": "Logic question 43",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "If yesterday was Friday, what day is tomorrow?",
+  "answer": [
+   "Sunday"
+  ]
+ },
+ {
+  "id": "logic-044",
+  "title": "Logic question 44",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Cara tells the truth. Ben says \"Cara is lying.\" Amy says \"Ben is lying.\" Which one of Amy and Ben is lying?",
+  "answer": [
+   "Ben"
+  ]
+ },
+ {
+  "id": "logic-045",
+  "title": "Logic question 45",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "How many different outcomes are there for one coin flip together with one roll of a six-sided die?",
+  "answer": [
+   "12"
+  ]
+ },
+ {
+  "id": "logic-046",
+  "title": "Logic question 46",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "If P then Q. P is true. Is Q true or false?",
+  "answer": [
+   "True"
+  ]
+ },
+ {
+  "id": "logic-047",
+  "title": "Logic question 47",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Which shape does not belong: circle, square, triangle, cube?",
+  "answer": [
+   "Cube"
+  ]
+ },
+ {
+  "id": "logic-048",
+  "title": "Logic question 48",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "A clock shows 6:00. What time will it show 7 hours later, on a 12-hour clock?",
+  "answer": [
+   "1:00",
+   "1"
+  ]
+ },
+ {
+  "id": "logic-049",
+  "title": "Logic question 49",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "Five friends finish a race. Ana beats Ben, Ben beats Cal, Cal beats Dee, and Dee beats Eve. Who finished last?",
+  "answer": [
+   "Eve"
+  ]
+ },
+ {
+  "id": "logic-050",
+  "title": "Logic question 50",
+  "category": "Logic",
+  "difficulty": "Core",
+  "prompt": "What is the next number: 81, 27, 9, 3, ...?",
+  "answer": [
+   "1"
+  ]
+ },
+ {
+  "id": "agentic-001",
+  "title": "Agentic Tool Calling question 1",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: What's the weather in Paris right now?",
+  "answer": [
+   "get_weather(city=\"Paris\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-002",
+  "title": "Agentic Tool Calling question 2",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Is it raining in London?",
+  "answer": [
+   "get_weather(city=\"London\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-003",
+  "title": "Agentic Tool Calling question 3",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: What time is it in Tokyo?",
+  "answer": [
+   "get_time(timezone=\"Asia/Tokyo\")",
+   "get_time(timezone=\"Tokyo\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-004",
+  "title": "Agentic Tool Calling question 4",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: What's the current time in New York?",
+  "answer": [
+   "get_time(timezone=\"America/New_York\")",
+   "get_time(timezone=\"New York\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-005",
+  "title": "Agentic Tool Calling question 5",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Email bob@example.com with subject \"Lunch\" and body \"Noon works for me.\"",
+  "answer": [
+   "send_email(to=\"bob@example.com\", subject=\"Lunch\", body=\"Noon works for me.\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-006",
+  "title": "Agentic Tool Calling question 6",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Send hr@acme.com an email titled \"Vacation request\" that says \"I would like Friday off.\"",
+  "answer": [
+   "send_email(to=\"hr@acme.com\", subject=\"Vacation request\", body=\"I would like Friday off.\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-007",
+  "title": "Agentic Tool Calling question 7",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Look up the latest news about the Mars rover online.",
+  "answer": [
+   "search_web(query=\"Mars rover\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-008",
+  "title": "Agentic Tool Calling question 8",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Find reviews of the Framework laptop on the web.",
+  "answer": [
+   "search_web(query=\"Framework laptop\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-009",
+  "title": "Agentic Tool Calling question 9",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: What is 1234 multiplied by 5678?",
+  "answer": [
+   "calculator(expression=\"1234 * 5678\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-010",
+  "title": "Agentic Tool Calling question 10",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Compute the square root of 2025.",
+  "answer": [
+   "calculator(expression=\"sqrt(2025)\")",
+   "calculator(expression=\"2025 ** 0.5\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-011",
+  "title": "Agentic Tool Calling question 11",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: What's 18% of 250?",
+  "answer": [
+   "calculator(expression=\"0.18 * 250\")",
+   "calculator(expression=\"250 * 0.18\")",
+   "calculator(expression=\"18 / 100 * 250\")",
+   "calculator(expression=\"18% of 250\")",
+   "calculator(expression=\"18% * 250\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-012",
+  "title": "Agentic Tool Calling question 12",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Add \"Dentist\" to my calendar on 2026-12-10 at 14:00.",
+  "answer": [
+   "create_event(title=\"Dentist\", date=\"2026-12-10\", time=\"14:00\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-013",
+  "title": "Agentic Tool Calling question 13",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Schedule \"Team sync\" for 2026-12-03 at 09:30.",
+  "answer": [
+   "create_event(title=\"Team sync\", date=\"2026-12-03\", time=\"09:30\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-014",
+  "title": "Agentic Tool Calling question 14",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Show me what's in notes/todo.txt.",
+  "answer": [
+   "read_file(path=\"notes/todo.txt\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-015",
+  "title": "Agentic Tool Calling question 15",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Open the config file at config/settings.yaml.",
+  "answer": [
+   "read_file(path=\"config/settings.yaml\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-016",
+  "title": "Agentic Tool Calling question 16",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Save the text \"Buy milk\" to a file called shopping.txt.",
+  "answer": [
+   "write_file(path=\"shopping.txt\", content=\"Buy milk\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-017",
+  "title": "Agentic Tool Calling question 17",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Write \"Hello world\" into hello.txt.",
+  "answer": [
+   "write_file(path=\"hello.txt\", content=\"Hello world\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-018",
+  "title": "Agentic Tool Calling question 18",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Translate \"Good morning\" into Spanish.",
+  "answer": [
+   "translate(text=\"Good morning\", target_language=\"Spanish\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-019",
+  "title": "Agentic Tool Calling question 19",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: How do you say \"thank you\" in Japanese?",
+  "answer": [
+   "translate(text=\"thank you\", target_language=\"Japanese\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-020",
+  "title": "Agentic Tool Calling question 20",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Convert 250 US dollars to euros.",
+  "answer": [
+   "convert_currency(amount=250, from_currency=\"USD\", to_currency=\"EUR\")",
+   "convert_currency(amount=250, from_currency=\"US dollars\", to_currency=\"euros\")",
+   "convert_currency(amount=250, from_currency=\"dollars\", to_currency=\"euros\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-021",
+  "title": "Agentic Tool Calling question 21",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: How many yen is 100 British pounds?",
+  "answer": [
+   "convert_currency(amount=100, from_currency=\"GBP\", to_currency=\"JPY\")",
+   "convert_currency(amount=100, from_currency=\"British pounds\", to_currency=\"yen\")",
+   "convert_currency(amount=100, from_currency=\"pounds\", to_currency=\"yen\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-022",
+  "title": "Agentic Tool Calling question 22",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: What's Apple's stock trading at?",
+  "answer": [
+   "get_stock_price(ticker=\"AAPL\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-023",
+  "title": "Agentic Tool Calling question 23",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Check the share price of Microsoft.",
+  "answer": [
+   "get_stock_price(ticker=\"MSFT\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-024",
+  "title": "Agentic Tool Calling question 24",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Set a timer for 10 minutes.",
+  "answer": [
+   "set_timer(minutes=10)"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-025",
+  "title": "Agentic Tool Calling question 25",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Remind me in half an hour with a timer.",
+  "answer": [
+   "set_timer(minutes=30)"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-026",
+  "title": "Agentic Tool Calling question 26",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Play \"Bohemian Rhapsody\".",
+  "answer": [
+   "play_music(song=\"Bohemian Rhapsody\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-027",
+  "title": "Agentic Tool Calling question 27",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Put on the song \"Clair de Lune\".",
+  "answer": [
+   "play_music(song=\"Clair de Lune\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-028",
+  "title": "Agentic Tool Calling question 28",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: How do I get from Boston to New York?",
+  "answer": [
+   "get_directions(origin=\"Boston\", destination=\"New York\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-029",
+  "title": "Agentic Tool Calling question 29",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Give me directions from the Louvre to the Eiffel Tower.",
+  "answer": [
+   "get_directions(origin=\"Louvre\", destination=\"Eiffel Tower\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-030",
+  "title": "Agentic Tool Calling question 30",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: What does \"ephemeral\" mean?",
+  "answer": [
+   "lookup_definition(word=\"ephemeral\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-031",
+  "title": "Agentic Tool Calling question 31",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Define the word \"ubiquitous\".",
+  "answer": [
+   "lookup_definition(word=\"ubiquitous\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-032",
+  "title": "Agentic Tool Calling question 32",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Will I need an umbrella in Seattle today?",
+  "answer": [
+   "get_weather(city=\"Seattle\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-033",
+  "title": "Agentic Tool Calling question 33",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: How hot is it in Dubai?",
+  "answer": [
+   "get_weather(city=\"Dubai\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-034",
+  "title": "Agentic Tool Calling question 34",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Email alice@example.org with subject \"Meeting time\" and body \"The meeting moved to 3pm.\"",
+  "answer": [
+   "send_email(to=\"alice@example.org\", subject=\"Meeting time\", body=\"The meeting moved to 3pm.\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-035",
+  "title": "Agentic Tool Calling question 35",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Search the web for vegan lasagna recipes.",
+  "answer": [
+   "search_web(query=\"vegan lasagna\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-036",
+  "title": "Agentic Tool Calling question 36",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: What is 15 factorial?",
+  "answer": [
+   "calculator(expression=\"15!\")",
+   "calculator(expression=\"factorial(15)\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-037",
+  "title": "Agentic Tool Calling question 37",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Convert 1,000 euros into Swiss francs.",
+  "answer": [
+   "convert_currency(amount=1000, from_currency=\"EUR\", to_currency=\"CHF\")",
+   "convert_currency(amount=1000, from_currency=\"euros\", to_currency=\"Swiss francs\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-038",
+  "title": "Agentic Tool Calling question 38",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Translate \"Where is the train station?\" into German.",
+  "answer": [
+   "translate(text=\"Where is the train station?\", target_language=\"German\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-039",
+  "title": "Agentic Tool Calling question 39",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Read the file logs/error.log.",
+  "answer": [
+   "read_file(path=\"logs/error.log\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-040",
+  "title": "Agentic Tool Calling question 40",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Start a 25-minute focus timer.",
+  "answer": [
+   "set_timer(minutes=25)"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-041",
+  "title": "Agentic Tool Calling question 41",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: What is Tesla's current stock price?",
+  "answer": [
+   "get_stock_price(ticker=\"TSLA\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-042",
+  "title": "Agentic Tool Calling question 42",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Book \"Project review\" on 2027-01-15 at 16:00.",
+  "answer": [
+   "create_event(title=\"Project review\", date=\"2027-01-15\", time=\"16:00\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-043",
+  "title": "Agentic Tool Calling question 43",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Route me from the airport to downtown Chicago.",
+  "answer": [
+   "get_directions(origin=\"airport\", destination=\"downtown Chicago\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-044",
+  "title": "Agentic Tool Calling question 44",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: What's the definition of \"serendipity\"?",
+  "answer": [
+   "lookup_definition(word=\"serendipity\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-045",
+  "title": "Agentic Tool Calling question 45",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: What's the weather forecast for Sydney?",
+  "answer": [
+   "get_weather(city=\"Sydney\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-046",
+  "title": "Agentic Tool Calling question 46",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: What time is it in London?",
+  "answer": [
+   "get_time(timezone=\"Europe/London\")",
+   "get_time(timezone=\"London\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-047",
+  "title": "Agentic Tool Calling question 47",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Save \"meeting notes: ship v2\" to notes.md.",
+  "answer": [
+   "write_file(path=\"notes.md\", content=\"meeting notes: ship v2\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-048",
+  "title": "Agentic Tool Calling question 48",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Play the song \"Imagine\" by John Lennon.",
+  "answer": [
+   "play_music(song=\"Imagine\")",
+   "play_music(song=\"Imagine by John Lennon\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-049",
+  "title": "Agentic Tool Calling question 49",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Search online for who won the 2022 World Cup.",
+  "answer": [
+   "search_web(query=\"2022 World Cup\")"
+  ],
+  "scoring": "tool"
+ },
+ {
+  "id": "agentic-050",
+  "title": "Agentic Tool Calling question 50",
+  "category": "Agentic Tool Calling",
+  "difficulty": "Core",
+  "prompt": "Available tools: get_weather(city), get_time(timezone), send_email(to, subject, body), search_web(query), calculator(expression), create_event(title, date, time), read_file(path), write_file(path, content), translate(text, target_language), convert_currency(amount, from_currency, to_currency), get_stock_price(ticker), set_timer(minutes), play_music(song), get_directions(origin, destination), lookup_definition(word). Reply with only the single tool call that handles the request, written as tool_name(arg=\"value\", ...). Request: Divide 987 by 21.",
+  "answer": [
+   "calculator(expression=\"987 / 21\")"
+  ],
+  "scoring": "tool"
+ }
 ]

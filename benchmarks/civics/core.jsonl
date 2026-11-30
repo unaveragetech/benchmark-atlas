@@ -1,50 +1,50 @@
-{"id": "civics-001", "title": "Civics fact 1", "category": "Civics", "difficulty": "Core", "prompt": "What is the supreme law of the United States?", "answer": ["Constitution"]}
-{"id": "civics-002", "title": "Civics fact 2", "category": "Civics", "difficulty": "Core", "prompt": "Name the supreme law of the United States.", "answer": ["Constitution"]}
-{"id": "civics-003", "title": "Civics fact 3", "category": "Civics", "difficulty": "Core", "prompt": "What is the number of federal government branches?", "answer": ["3"]}
-{"id": "civics-004", "title": "Civics fact 4", "category": "Civics", "difficulty": "Core", "prompt": "Name the number of federal government branches.", "answer": ["3"]}
-{"id": "civics-005", "title": "Civics fact 5", "category": "Civics", "difficulty": "Core", "prompt": "What is the branch that makes federal laws?", "answer": ["Legislative branch"]}
-{"id": "civics-006", "title": "Civics fact 6", "category": "Civics", "difficulty": "Core", "prompt": "Name the branch that makes federal laws.", "answer": ["Legislative branch"]}
-{"id": "civics-007", "title": "Civics fact 7", "category": "Civics", "difficulty": "Core", "prompt": "What is the branch that enforces federal laws?", "answer": ["Executive branch"]}
-{"id": "civics-008", "title": "Civics fact 8", "category": "Civics", "difficulty": "Core", "prompt": "Name the branch that enforces federal laws.", "answer": ["Executive branch"]}
-{"id": "civics-009", "title": "Civics fact 9", "category": "Civics", "difficulty": "Core", "prompt": "What is the branch that interprets laws?", "answer": ["Judicial branch"]}
-{"id": "civics-010", "title": "Civics fact 10", "category": "Civics", "difficulty": "Core", "prompt": "Name the branch that interprets laws.", "answer": ["Judicial branch"]}
-{"id": "civics-011", "title": "Civics fact 11", "category": "Civics", "difficulty": "Core", "prompt": "What is the head of the executive branch?", "answer": ["President"]}
-{"id": "civics-012", "title": "Civics fact 12", "category": "Civics", "difficulty": "Core", "prompt": "Name the head of the executive branch.", "answer": ["President"]}
-{"id": "civics-013", "title": "Civics fact 13", "category": "Civics", "difficulty": "Core", "prompt": "What is the senators per state?", "answer": ["2"]}
-{"id": "civics-014", "title": "Civics fact 14", "category": "Civics", "difficulty": "Core", "prompt": "Name the senators per state.", "answer": ["2"]}
-{"id": "civics-015", "title": "Civics fact 15", "category": "Civics", "difficulty": "Core", "prompt": "What is the voting House members?", "answer": ["435"]}
-{"id": "civics-016", "title": "Civics fact 16", "category": "Civics", "difficulty": "Core", "prompt": "Name the voting House members.", "answer": ["435"]}
-{"id": "civics-017", "title": "Civics fact 17", "category": "Civics", "difficulty": "Core", "prompt": "What is the Senate term length?", "answer": ["6 years"]}
-{"id": "civics-018", "title": "Civics fact 18", "category": "Civics", "difficulty": "Core", "prompt": "Name the Senate term length.", "answer": ["6 years"]}
-{"id": "civics-019", "title": "Civics fact 19", "category": "Civics", "difficulty": "Core", "prompt": "What is the House term length?", "answer": ["2 years"]}
-{"id": "civics-020", "title": "Civics fact 20", "category": "Civics", "difficulty": "Core", "prompt": "Name the House term length.", "answer": ["2 years"]}
-{"id": "civics-021", "title": "Civics fact 21", "category": "Civics", "difficulty": "Core", "prompt": "What is the presidential term length?", "answer": ["4 years"]}
-{"id": "civics-022", "title": "Civics fact 22", "category": "Civics", "difficulty": "Core", "prompt": "Name the presidential term length.", "answer": ["4 years"]}
-{"id": "civics-023", "title": "Civics fact 23", "category": "Civics", "difficulty": "Core", "prompt": "What is the minimum presidential age?", "answer": ["35"]}
-{"id": "civics-024", "title": "Civics fact 24", "category": "Civics", "difficulty": "Core", "prompt": "Name the minimum presidential age.", "answer": ["35"]}
-{"id": "civics-025", "title": "Civics fact 25", "category": "Civics", "difficulty": "Core", "prompt": "What is the minimum Senate age?", "answer": ["30"]}
-{"id": "civics-026", "title": "Civics fact 26", "category": "Civics", "difficulty": "Core", "prompt": "Name the minimum Senate age.", "answer": ["30"]}
-{"id": "civics-027", "title": "Civics fact 27", "category": "Civics", "difficulty": "Core", "prompt": "What is the highest U.S. court?", "answer": ["Supreme Court"]}
-{"id": "civics-028", "title": "Civics fact 28", "category": "Civics", "difficulty": "Core", "prompt": "Name the highest U.S. court.", "answer": ["Supreme Court"]}
-{"id": "civics-029", "title": "Civics fact 29", "category": "Civics", "difficulty": "Core", "prompt": "What is the Supreme Court justices?", "answer": ["9"]}
-{"id": "civics-030", "title": "Civics fact 30", "category": "Civics", "difficulty": "Core", "prompt": "Name the Supreme Court justices.", "answer": ["9"]}
-{"id": "civics-031", "title": "Civics fact 31", "category": "Civics", "difficulty": "Core", "prompt": "What is the amendment protecting free speech?", "answer": ["First Amendment"]}
-{"id": "civics-032", "title": "Civics fact 32", "category": "Civics", "difficulty": "Core", "prompt": "Name the amendment protecting free speech.", "answer": ["First Amendment"]}
-{"id": "civics-033", "title": "Civics fact 33", "category": "Civics", "difficulty": "Core", "prompt": "What is the amendment protecting the right to bear arms?", "answer": ["Second Amendment"]}
-{"id": "civics-034", "title": "Civics fact 34", "category": "Civics", "difficulty": "Core", "prompt": "Name the amendment protecting the right to bear arms.", "answer": ["Second Amendment"]}
-{"id": "civics-035", "title": "Civics fact 35", "category": "Civics", "difficulty": "Core", "prompt": "What is the amendment abolishing slavery?", "answer": ["Thirteenth Amendment"]}
-{"id": "civics-036", "title": "Civics fact 36", "category": "Civics", "difficulty": "Core", "prompt": "Name the amendment abolishing slavery.", "answer": ["Thirteenth Amendment"]}
-{"id": "civics-037", "title": "Civics fact 37", "category": "Civics", "difficulty": "Core", "prompt": "What is the amendment giving women the vote?", "answer": ["Nineteenth Amendment"]}
-{"id": "civics-038", "title": "Civics fact 38", "category": "Civics", "difficulty": "Core", "prompt": "Name the amendment giving women the vote.", "answer": ["Nineteenth Amendment"]}
-{"id": "civics-039", "title": "Civics fact 39", "category": "Civics", "difficulty": "Core", "prompt": "What is the amendment lowering voting age to 18?", "answer": ["Twenty-sixth Amendment"]}
-{"id": "civics-040", "title": "Civics fact 40", "category": "Civics", "difficulty": "Core", "prompt": "Name the amendment lowering voting age to 18.", "answer": ["Twenty-sixth Amendment"]}
-{"id": "civics-041", "title": "Civics fact 41", "category": "Civics", "difficulty": "Core", "prompt": "What is the name for the first ten amendments?", "answer": ["Bill of Rights"]}
-{"id": "civics-042", "title": "Civics fact 42", "category": "Civics", "difficulty": "Core", "prompt": "Name the name for the first ten amendments.", "answer": ["Bill of Rights"]}
-{"id": "civics-043", "title": "Civics fact 43", "category": "Civics", "difficulty": "Core", "prompt": "What is the presidential rejection of a bill?", "answer": ["Veto"]}
-{"id": "civics-044", "title": "Civics fact 44", "category": "Civics", "difficulty": "Core", "prompt": "Name the presidential rejection of a bill.", "answer": ["Veto"]}
-{"id": "civics-045", "title": "Civics fact 45", "category": "Civics", "difficulty": "Core", "prompt": "What is the division of national and state power?", "answer": ["Federalism"]}
-{"id": "civics-046", "title": "Civics fact 46", "category": "Civics", "difficulty": "Core", "prompt": "Name the division of national and state power.", "answer": ["Federalism"]}
-{"id": "civics-047", "title": "Civics fact 47", "category": "Civics", "difficulty": "Core", "prompt": "What is the population count?", "answer": ["Census"]}
-{"id": "civics-048", "title": "Civics fact 48", "category": "Civics", "difficulty": "Core", "prompt": "Name the population count.", "answer": ["Census"]}
-{"id": "civics-049", "title": "Civics fact 49", "category": "Civics", "difficulty": "Core", "prompt": "What is the process of becoming a U.S. citizen?", "answer": ["Naturalization"]}
-{"id": "civics-050", "title": "Civics fact 50", "category": "Civics", "difficulty": "Core", "prompt": "Name the process of becoming a U.S. citizen.", "answer": ["Naturalization"]}
+{"id": "civics-001", "title": "Civics question 1", "category": "Civics", "difficulty": "Core", "prompt": "What is the supreme law of the United States?", "answer": ["Constitution", "U.S. Constitution"]}
+{"id": "civics-002", "title": "Civics question 2", "category": "Civics", "difficulty": "Core", "prompt": "How many branches does the U.S. federal government have?", "answer": ["3", "three"]}
+{"id": "civics-003", "title": "Civics question 3", "category": "Civics", "difficulty": "Core", "prompt": "Which branch of the U.S. government makes federal laws?", "answer": ["Legislative", "Legislative branch", "Congress"]}
+{"id": "civics-004", "title": "Civics question 4", "category": "Civics", "difficulty": "Core", "prompt": "Which branch of the U.S. government enforces federal laws?", "answer": ["Executive", "Executive branch", "President"]}
+{"id": "civics-005", "title": "Civics question 5", "category": "Civics", "difficulty": "Core", "prompt": "Which branch of the U.S. government interprets the laws?", "answer": ["Judicial", "Judicial branch", "Supreme Court", "Courts"]}
+{"id": "civics-006", "title": "Civics question 6", "category": "Civics", "difficulty": "Core", "prompt": "Who is the head of the executive branch?", "answer": ["President", "The President"]}
+{"id": "civics-007", "title": "Civics question 7", "category": "Civics", "difficulty": "Core", "prompt": "What are the two chambers of the U.S. Congress?", "answer": ["Senate and House of Representatives", "House and Senate", "Senate and House"]}
+{"id": "civics-008", "title": "Civics question 8", "category": "Civics", "difficulty": "Core", "prompt": "How many voting members does the U.S. House of Representatives have?", "answer": ["435"]}
+{"id": "civics-009", "title": "Civics question 9", "category": "Civics", "difficulty": "Core", "prompt": "How many U.S. senators are there?", "answer": ["100"]}
+{"id": "civics-010", "title": "Civics question 10", "category": "Civics", "difficulty": "Core", "prompt": "How many years is a U.S. senator's term?", "answer": ["6", "six"]}
+{"id": "civics-011", "title": "Civics question 11", "category": "Civics", "difficulty": "Core", "prompt": "How many years is a U.S. representative's term?", "answer": ["2", "two"]}
+{"id": "civics-012", "title": "Civics question 12", "category": "Civics", "difficulty": "Core", "prompt": "How many years is a U.S. president's term?", "answer": ["4", "four"]}
+{"id": "civics-013", "title": "Civics question 13", "category": "Civics", "difficulty": "Core", "prompt": "What is the minimum age to be U.S. president?", "answer": ["35"]}
+{"id": "civics-014", "title": "Civics question 14", "category": "Civics", "difficulty": "Core", "prompt": "What is the minimum age to be a U.S. senator?", "answer": ["30"]}
+{"id": "civics-015", "title": "Civics question 15", "category": "Civics", "difficulty": "Core", "prompt": "What is the minimum age to be a U.S. representative?", "answer": ["25"]}
+{"id": "civics-016", "title": "Civics question 16", "category": "Civics", "difficulty": "Core", "prompt": "How many justices sit on the U.S. Supreme Court?", "answer": ["9", "nine"]}
+{"id": "civics-017", "title": "Civics question 17", "category": "Civics", "difficulty": "Core", "prompt": "What are the first ten amendments to the U.S. Constitution called?", "answer": ["Bill of Rights"]}
+{"id": "civics-018", "title": "Civics question 18", "category": "Civics", "difficulty": "Core", "prompt": "Which amendment protects freedom of speech?", "answer": ["First Amendment", "1st Amendment", "First"]}
+{"id": "civics-019", "title": "Civics question 19", "category": "Civics", "difficulty": "Core", "prompt": "Which amendment protects the right to keep and bear arms?", "answer": ["Second Amendment", "2nd Amendment", "Second"]}
+{"id": "civics-020", "title": "Civics question 20", "category": "Civics", "difficulty": "Core", "prompt": "Which amendment abolished slavery?", "answer": ["Thirteenth Amendment", "13th Amendment"]}
+{"id": "civics-021", "title": "Civics question 21", "category": "Civics", "difficulty": "Core", "prompt": "Which amendment gave women the right to vote?", "answer": ["Nineteenth Amendment", "19th Amendment"]}
+{"id": "civics-022", "title": "Civics question 22", "category": "Civics", "difficulty": "Core", "prompt": "Which amendment lowered the voting age to 18?", "answer": ["Twenty-sixth Amendment", "26th Amendment"]}
+{"id": "civics-023", "title": "Civics question 23", "category": "Civics", "difficulty": "Core", "prompt": "Who becomes president if the president can no longer serve?", "answer": ["Vice President", "The Vice President"]}
+{"id": "civics-024", "title": "Civics question 24", "category": "Civics", "difficulty": "Core", "prompt": "Who serves as president of the U.S. Senate?", "answer": ["Vice President", "The Vice President"]}
+{"id": "civics-025", "title": "Civics question 25", "category": "Civics", "difficulty": "Core", "prompt": "What is the system that lets each branch limit the others called?", "answer": ["Checks and balances"]}
+{"id": "civics-026", "title": "Civics question 26", "category": "Civics", "difficulty": "Core", "prompt": "What is the formal charging of a federal official with misconduct by the House called?", "answer": ["Impeachment"]}
+{"id": "civics-027", "title": "Civics question 27", "category": "Civics", "difficulty": "Core", "prompt": "Which chamber of Congress holds impeachment trials?", "answer": ["Senate"]}
+{"id": "civics-028", "title": "Civics question 28", "category": "Civics", "difficulty": "Core", "prompt": "How many electoral votes are needed to win the U.S. presidency?", "answer": ["270"]}
+{"id": "civics-029", "title": "Civics question 29", "category": "Civics", "difficulty": "Core", "prompt": "Which body formally elects the U.S. president?", "answer": ["Electoral College"]}
+{"id": "civics-030", "title": "Civics question 30", "category": "Civics", "difficulty": "Core", "prompt": "What is the official count of the U.S. population taken every ten years called?", "answer": ["Census"]}
+{"id": "civics-031", "title": "Civics question 31", "category": "Civics", "difficulty": "Core", "prompt": "Which office holds the role of commander in chief of the U.S. military?", "answer": ["President", "The President", "Presidency"]}
+{"id": "civics-032", "title": "Civics question 32", "category": "Civics", "difficulty": "Core", "prompt": "What can the president use to reject a bill passed by Congress?", "answer": ["Veto"]}
+{"id": "civics-033", "title": "Civics question 33", "category": "Civics", "difficulty": "Core", "prompt": "What fraction of both chambers is needed to override a presidential veto?", "answer": ["Two-thirds", "2/3"]}
+{"id": "civics-034", "title": "Civics question 34", "category": "Civics", "difficulty": "Core", "prompt": "What is the U.S. national anthem called?", "answer": ["The Star-Spangled Banner", "Star-Spangled Banner"]}
+{"id": "civics-035", "title": "Civics question 35", "category": "Civics", "difficulty": "Core", "prompt": "In which building does Congress meet?", "answer": ["Capitol", "U.S. Capitol", "Capitol Building"]}
+{"id": "civics-036", "title": "Civics question 36", "category": "Civics", "difficulty": "Core", "prompt": "What is the president's official residence called?", "answer": ["White House"]}
+{"id": "civics-037", "title": "Civics question 37", "category": "Civics", "difficulty": "Core", "prompt": "In what year was the U.S. Constitution signed?", "answer": ["1787"]}
+{"id": "civics-038", "title": "Civics question 38", "category": "Civics", "difficulty": "Core", "prompt": "What are the first three words of the U.S. Constitution?", "answer": ["We the People"]}
+{"id": "civics-039", "title": "Civics question 39", "category": "Civics", "difficulty": "Core", "prompt": "Who signs bills into law?", "answer": ["President", "The President"]}
+{"id": "civics-040", "title": "Civics question 40", "category": "Civics", "difficulty": "Core", "prompt": "Which chamber confirms Supreme Court justices?", "answer": ["Senate"]}
+{"id": "civics-041", "title": "Civics question 41", "category": "Civics", "difficulty": "Core", "prompt": "Who nominates federal judges?", "answer": ["President", "The President"]}
+{"id": "civics-042", "title": "Civics question 42", "category": "Civics", "difficulty": "Core", "prompt": "How many states are in the United States?", "answer": ["50", "fifty"]}
+{"id": "civics-043", "title": "Civics question 43", "category": "Civics", "difficulty": "Core", "prompt": "What is the capital of the United States?", "answer": ["Washington, D.C.", "Washington DC", "Washington"]}
+{"id": "civics-044", "title": "Civics question 44", "category": "Civics", "difficulty": "Core", "prompt": "Which document declared American independence from Britain?", "answer": ["Declaration of Independence"]}
+{"id": "civics-045", "title": "Civics question 45", "category": "Civics", "difficulty": "Core", "prompt": "What is the sharing of power between the national and state governments called?", "answer": ["Federalism"]}
+{"id": "civics-046", "title": "Civics question 46", "category": "Civics", "difficulty": "Core", "prompt": "What is the elected head of a U.S. state government called?", "answer": ["Governor"]}
+{"id": "civics-047", "title": "Civics question 47", "category": "Civics", "difficulty": "Core", "prompt": "What was the first constitution of the United States, replaced in 1789?", "answer": ["Articles of Confederation"]}
+{"id": "civics-048", "title": "Civics question 48", "category": "Civics", "difficulty": "Core", "prompt": "How often are elections for the U.S. House held?", "answer": ["Every two years", "Every 2 years", "2 years"]}
+{"id": "civics-049", "title": "Civics question 49", "category": "Civics", "difficulty": "Core", "prompt": "Which U.S. court is the highest in the land?", "answer": ["Supreme Court", "U.S. Supreme Court"]}
+{"id": "civics-050", "title": "Civics question 50", "category": "Civics", "difficulty": "Core", "prompt": "How many amendments does the U.S. Constitution have?", "answer": ["27", "twenty-seven"]}
